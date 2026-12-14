@@ -4,7 +4,7 @@
 
 import { Product } from './products'
 
-const DB_NAME = 'mercatum_catalog_v33'
+const DB_NAME = 'mercatum_catalog_v34'
 const STORE_NAME = 'products'
 const KEY = 'catalog_items'
 const TIMESTAMP_KEY = 'catalog_timestamp'
@@ -70,7 +70,7 @@ export async function getClientCachedProducts(): Promise<Product[] | null> {
   }
 }
 
-const SYNC_CACHE_KEY = 'mercatum_sync_catalog'
+const SYNC_CACHE_KEY = `mercatum_sync_${DB_NAME}`
 
 export function getSyncCachedProducts(): Product[] | null {
   if (typeof window === 'undefined') return null

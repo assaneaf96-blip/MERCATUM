@@ -96,7 +96,7 @@ export default function BoutiquePage() {
 
     // 2. Hydratation immédiate depuis /products.json (pré-chargé dans le HTML par le CDN Edge Vercel)
     // Permet un rendu en moins de 30ms même pour un nouvel utilisateur sans cache préalable
-    fetch('/products.json', { cache: 'force-cache' })
+    fetch('/products.json', { cache: 'default' })
       .then((res) => (res.ok ? res.json() : null))
       .then((bundled) => {
         if (Array.isArray(bundled) && bundled.length > 0) {
