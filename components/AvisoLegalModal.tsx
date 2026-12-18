@@ -653,7 +653,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   </div>
                 </div>
                 <div style={{ fontSize: '12px', color: '#64748b', marginTop: '10px' }}>
-                  Verificación del registro oficial: <a href="https://www.mercatum-shop.app/legal/certificacion" target="_blank" rel="noopener noreferrer" style={{ color: '#2563eb', fontWeight: '600' }}>https://www.mercatum-shop.app/legal/certificacion</a>
+                  Verificación del registro oficial: <a href="/legal/certificacion" target="_blank" rel="noopener noreferrer" style={{ color: '#2563eb', fontWeight: '600' }}>https://www.mercatum-shop.app/legal/certificacion</a>
                 </div>
               </div>
             </div>
