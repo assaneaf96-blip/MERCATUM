@@ -1678,7 +1678,7 @@ export default function HomePage() {
         <button
           type="button"
           onClick={scrollToTop}
-          className="fixed right-4 sm:right-6 bottom-6 z-40 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white text-stone-900 shadow-xl border border-stone-200/90 flex items-center justify-center transition-all duration-300 hover:bg-stone-50 hover:scale-110 active:scale-95 cursor-pointer"
+          className="fixed right-6 sm:right-7 bottom-24 z-40 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white text-stone-900 shadow-xl border border-stone-200/90 flex items-center justify-center transition-all duration-300 hover:bg-stone-50 hover:scale-110 active:scale-95 cursor-pointer"
           aria-label="Volver arriba"
           title="Volver arriba"
         >
