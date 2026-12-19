@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react'
 import { getSiteSettings, saveSiteSettings, DEFAULT_SETTINGS, type SiteSettings } from '@/lib/store'
 import { fetchSettingsFromDb } from '@/lib/supabaseService'
 import AvisoLegalModal from './AvisoLegalModal'
+import { ChristmasMercatumLogo } from './ChristmasBrand'
 
 export default function Footer() {
   const [settings, setSettings] = useState<SiteSettings>(DEFAULT_SETTINGS)
@@ -40,8 +41,8 @@ export default function Footer() {
     <>
       <footer className="site-footer">
         <div className="footer-brand-block">
-          <Link href="/" className="brand-footer" style={{ display: 'flex', alignItems: 'center' }}>
-            <img src="/logo.jpg" alt="MERCATUM Logo" style={{ height: '40px', objectFit: 'contain' }} />
+          <Link href="/" className="brand-footer" style={{ display: 'inline-flex', alignItems: 'center' }}>
+            <ChristmasMercatumLogo height={42} showWordmark />
           </Link>
           <p>Arte de Vivir, mobiliario de excepción y rituales de bienestar para el cuerpo y el hogar. Diseñado para enriquecer su día a día.</p>
         </div>

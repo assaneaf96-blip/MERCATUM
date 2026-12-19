@@ -10,6 +10,7 @@ import { fetchProductsFromDb, fetchSettingsFromDb, subscribeToProductsChanges } 
 import { getCartCount, clearCart } from '@/lib/cart'
 import CartModal from '@/components/CartModal'
 import CheckoutModal from '@/components/CheckoutModal'
+import { ChristmasMercatumLogo, ChristmasMercatumText } from '@/components/ChristmasBrand'
 
 interface NavbarProps {
   cartCount?: number
@@ -237,10 +238,8 @@ export default function Navbar({ cartCount, onOpenCart }: NavbarProps) {
                 {menuOpen ? <X className="w-6 h-6 text-stone-900 stroke-[2]" /> : <Menu className="w-6 h-6 text-stone-900 stroke-[2]" />}
               </button>
 
-              <Link href="/" className="brand-home flex items-center">
-                <span className="font-serif italic font-bold tracking-widest text-xl sm:text-2xl text-stone-950 select-none drop-shadow-none">
-                  MERCATUM
-                </span>
+              <Link href="/" className="brand-home flex items-center pt-1">
+                <ChristmasMercatumText />
               </Link>
 
               <div className="flex items-center gap-3 sm:gap-4 text-stone-900">
@@ -305,7 +304,7 @@ export default function Navbar({ cartCount, onOpenCart }: NavbarProps) {
           </button>
 
           <Link href="/" className="brand" style={{ display: 'flex', alignItems: 'center' }}>
-            <img src="/logo.jpg" alt="MERCATUM Logo" style={{ height: '40px', objectFit: 'contain' }} />
+            <ChristmasMercatumLogo height={38} />
           </Link>
 
           <nav className={`nav ${menuOpen ? 'nav-open' : ''}`} aria-label="Navegación principal">
@@ -396,9 +395,9 @@ export default function Navbar({ cartCount, onOpenCart }: NavbarProps) {
                 <Link
                   href="/"
                   onClick={() => setMenuOpen(false)}
-                  className="font-serif italic font-bold tracking-widest text-xl text-white select-none"
+                  className="inline-flex items-center pt-1"
                 >
-                  MERCATUM
+                  <ChristmasMercatumText darkBg />
                 </Link>
                 <button
                   type="button"
