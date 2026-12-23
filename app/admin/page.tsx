@@ -3647,6 +3647,18 @@ export default function AdminPage() {
                   </div>
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      N.º de expediente / Hoja registral
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalRegistry || ''}
+                      onChange={(e) => setSettings({ ...settings, legalRegistry: e.target.value })}
+                      placeholder="[N.º de expediente / Hoja registral]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
                       Adresse fiscale (Domicilio fiscal)
                     </label>
                     <input

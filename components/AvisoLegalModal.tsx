@@ -39,6 +39,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
   const legalCif = settings.legalCif?.trim() || '[CIF/NIF]'
   const legalDuns = settings.legalDuns?.trim() || '[Número D-U-N-S]'
   const legalForm = settings.legalForm?.trim() || '[Forma jurídica]'
+  const legalRegistry = settings.legalRegistry?.trim() || '[N.º de expediente / Hoja registral]'
   const legalAddress =
     settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
   const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
@@ -602,7 +603,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid #e2e8f0', paddingBottom: '14px', marginBottom: '16px' }}>
                   <div>
                     <span style={{ fontSize: '11px', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.05em' }}>N.º DE EXPEDIENTE REGISTRADO</span>
-                    <div style={{ fontSize: '16px', fontWeight: '800', color: '#0f172a', fontFamily: 'monospace' }}>ES-MERC-2026-0929</div>
+                    <div style={{ fontSize: '16px', fontWeight: '800', color: '#0f172a', fontFamily: 'monospace' }}>{legalRegistry}</div>
                   </div>
                   <div style={{ textAlign: 'right' }}>
                     <span style={{ fontSize: '11px', color: '#64748b', textTransform: 'uppercase', letterSpacing: '0.05em' }}>ESTADO DE REGISTRO</span>

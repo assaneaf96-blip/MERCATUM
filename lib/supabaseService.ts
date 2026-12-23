@@ -615,6 +615,7 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
     let legalCif = ''
     let legalDuns = ''
     let legalForm = ''
+    let legalRegistry = ''
     let legalAddress = ''
     let contactHours = data.contact_hours || ''
 
@@ -639,6 +640,7 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
           if (typeof parsed.cif === 'string') legalCif = parsed.cif
           if (typeof parsed.duns === 'string') legalDuns = parsed.duns
           if (typeof parsed.form === 'string') legalForm = parsed.form
+          if (typeof parsed.registry === 'string') legalRegistry = parsed.registry
           if (typeof parsed.address === 'string') legalAddress = parsed.address
         }
       } catch {}
@@ -662,6 +664,7 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
       legalCif,
       legalDuns,
       legalForm,
+      legalRegistry,
       legalAddress,
       bizumPhone,
       bizumHolder,
@@ -692,6 +695,7 @@ export async function saveSettingsToDb(settings: SiteSettings): Promise<boolean>
       cif: settings.legalCif || '',
       duns: settings.legalDuns || '',
       form: settings.legalForm || '',
+      registry: settings.legalRegistry || '',
       address: settings.legalAddress || '',
     })
     const encodedHours = `${rawHours} <!--BIZUM:${bizumPayload}--> <!--LEGAL:${legalPayload}-->`.trim()

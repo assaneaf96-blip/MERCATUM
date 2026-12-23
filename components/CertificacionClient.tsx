@@ -39,6 +39,7 @@ export default function CertificacionClient() {
   const legalCif = settings.legalCif?.trim() || '[CIF/NIF]'
   const legalDuns = settings.legalDuns?.trim() || '[Número D-U-N-S]'
   const legalForm = settings.legalForm?.trim() || '[Forma jurídica]'
+  const legalRegistry = settings.legalRegistry?.trim() || '[N.º de expediente / Hoja registral]'
   const legalAddress =
     settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
   const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
@@ -89,7 +90,7 @@ export default function CertificacionClient() {
               N.º DE EXPEDIENTE REGISTRADO
             </span>
             <span className="mt-0.5 block text-xl font-extrabold text-slate-900 font-mono">
-              ES-MERC-2026-0929
+              {legalRegistry}
             </span>
           </div>
           <div className="sm:text-right">
