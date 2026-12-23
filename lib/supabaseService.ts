@@ -617,6 +617,8 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
     let legalForm = ''
     let legalRegistry = ''
     let legalAddress = ''
+    let legalConstitutionDate = ''
+    let legalLastUpdateDate = ''
     let contactHours = data.contact_hours || ''
 
     if (contactHours.includes('<!--BIZUM:')) {
@@ -642,6 +644,8 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
           if (typeof parsed.form === 'string') legalForm = parsed.form
           if (typeof parsed.registry === 'string') legalRegistry = parsed.registry
           if (typeof parsed.address === 'string') legalAddress = parsed.address
+          if (typeof parsed.constitutionDate === 'string') legalConstitutionDate = parsed.constitutionDate
+          if (typeof parsed.lastUpdateDate === 'string') legalLastUpdateDate = parsed.lastUpdateDate
         }
       } catch {}
       contactHours = contactHours.replace(/<!--LEGAL:.*?-->/, '').trim()
@@ -666,6 +670,8 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
       legalForm,
       legalRegistry,
       legalAddress,
+      legalConstitutionDate,
+      legalLastUpdateDate,
       bizumPhone,
       bizumHolder,
       facebookPixelId: data.meta_pixel_id || '',
@@ -697,6 +703,8 @@ export async function saveSettingsToDb(settings: SiteSettings): Promise<boolean>
       form: settings.legalForm || '',
       registry: settings.legalRegistry || '',
       address: settings.legalAddress || '',
+      constitutionDate: settings.legalConstitutionDate || '',
+      lastUpdateDate: settings.legalLastUpdateDate || '',
     })
     const encodedHours = `${rawHours} <!--BIZUM:${bizumPayload}--> <!--LEGAL:${legalPayload}-->`.trim()
 

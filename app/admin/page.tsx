@@ -3669,6 +3669,30 @@ export default function AdminPage() {
                       className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
                     />
                   </div>
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      Fecha de constitución
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalConstitutionDate || ''}
+                      onChange={(e) => setSettings({ ...settings, legalConstitutionDate: e.target.value })}
+                      placeholder="[Fecha de constitución]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      Fecha último cambio
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalLastUpdateDate || ''}
+                      onChange={(e) => setSettings({ ...settings, legalLastUpdateDate: e.target.value })}
+                      placeholder="[Fecha último cambio]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
                 </div>
               </div>
 

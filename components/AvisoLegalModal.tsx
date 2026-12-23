@@ -40,6 +40,9 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
   const legalDuns = settings.legalDuns?.trim() || '[Número D-U-N-S]'
   const legalForm = settings.legalForm?.trim() || '[Forma jurídica]'
   const legalRegistry = settings.legalRegistry?.trim() || '[N.º de expediente / Hoja registral]'
+  const legalConstitutionDate =
+    settings.legalConstitutionDate?.trim() || '[Fecha de constitución]'
+  const legalLastUpdateDate = settings.legalLastUpdateDate?.trim() || '[Fecha último cambio]'
   const legalAddress =
     settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
   const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
@@ -633,12 +636,12 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                     <span style={{ color: '#0f172a', fontSize: '12px' }}>{legalEmail}</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                    <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>FECHA DE EMISIÓN</strong>
-                    <span style={{ color: '#0f172a', fontWeight: '600' }}>29 de septiembre de 2026</span>
+                    <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>FECHA DE CONSTITUCIÓN</strong>
+                    <span style={{ color: '#0f172a', fontWeight: '600' }}>{legalConstitutionDate}</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                    <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>FECHA DE VENCIMIENTO</strong>
-                    <span style={{ color: '#0f172a', fontWeight: '600' }}>29 de septiembre de 2029</span>
+                    <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>FECHA ÚLTIMO CAMBIO</strong>
+                    <span style={{ color: '#0f172a', fontWeight: '600' }}>{legalLastUpdateDate}</span>
                   </div>
                 </div>
 

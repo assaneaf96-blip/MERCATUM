@@ -40,6 +40,9 @@ export default function CertificacionClient() {
   const legalDuns = settings.legalDuns?.trim() || '[Número D-U-N-S]'
   const legalForm = settings.legalForm?.trim() || '[Forma jurídica]'
   const legalRegistry = settings.legalRegistry?.trim() || '[N.º de expediente / Hoja registral]'
+  const legalConstitutionDate =
+    settings.legalConstitutionDate?.trim() || '[Fecha de constitución]'
+  const legalLastUpdateDate = settings.legalLastUpdateDate?.trim() || '[Fecha último cambio]'
   const legalAddress =
     settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
   const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
@@ -53,8 +56,8 @@ export default function CertificacionClient() {
     { label: 'SITIO WEB OFICIAL', value: 'www.beckenhogar.com', highlight: true },
     { label: 'DOMICILIO FISCAL', value: legalAddress },
     { label: 'CORREO ARCO & CONTACTO', value: legalEmail },
-    { label: 'FECHA DE EMISIÓN', value: '29 de septiembre de 2026', bold: true },
-    { label: 'FECHA DE VENCIMIENTO', value: '29 de septiembre de 2029', bold: true },
+    { label: 'FECHA DE CONSTITUCIÓN', value: legalConstitutionDate, bold: true },
+    { label: 'FECHA ÚLTIMO CAMBIO', value: legalLastUpdateDate, bold: true },
   ]
 
   return (

@@ -30,6 +30,8 @@ export interface SiteSettings {
   legalForm?: string
   legalRegistry?: string
   legalAddress?: string
+  legalConstitutionDate?: string
+  legalLastUpdateDate?: string
   // Coordonnées Bizum
   bizumPhone?: string
   bizumHolder?: string
@@ -90,6 +92,8 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   legalForm: '',
   legalRegistry: '',
   legalAddress: '',
+  legalConstitutionDate: '',
+  legalLastUpdateDate: '',
   bizumPhone: '631 974 038',
   bizumHolder: 'MARIA LLANOS GALLEGO MEDINA',
   facebookPixelId: '1629592038644959',
