@@ -26,6 +26,7 @@ export interface SiteSettings {
   // Mentions légales (modifiables depuis /admin)
   legalCompanyName?: string
   legalCif?: string
+  legalDuns?: string
   legalAddress?: string
   // Coordonnées Bizum
   bizumPhone?: string
@@ -83,6 +84,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   bankInstructions: 'Por favor, seleccione obligatoriamente "Transferencia Inmediata" en su banca online e indique la referencia de su pedido como concepto.',
   legalCompanyName: '',
   legalCif: '',
+  legalDuns: '',
   legalAddress: '',
   bizumPhone: '631 974 038',
   bizumHolder: 'MARIA LLANOS GALLEGO MEDINA',

@@ -3621,7 +3621,19 @@ export default function AdminPage() {
                       className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
                     />
                   </div>
-                  <div className="md:col-span-2">
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      Número D-U-N-S
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalDuns || ''}
+                      onChange={(e) => setSettings({ ...settings, legalDuns: e.target.value })}
+                      placeholder="[Número D-U-N-S]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                  <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
                       Adresse fiscale (Domicilio fiscal)
                     </label>
