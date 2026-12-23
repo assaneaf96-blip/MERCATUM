@@ -2919,3 +2919,73 @@ footer { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 25px; padding: 
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+
+/* Festive Christmas falling snow bubbles overlay */
+.snowfall-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 35;
+  pointer-events: none;
+  overflow: hidden;
+  user-select: none;
+}
+
+.snow-bubble,
+.snow-flake {
+  position: absolute;
+  top: -24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+  animation-name: snowfall-drift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.snow-bubble {
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 35% 30%,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(219, 234, 254, 0.88) 55%,
+    rgba(147, 197, 253, 0.52) 100%
+  );
+  border: 1px solid rgba(191, 219, 254, 0.85);
+  box-shadow:
+    0 0 8px rgba(147, 197, 253, 0.55),
+    0 0 2px rgba(255, 255, 255, 0.9) inset;
+}
+
+.snow-flake {
+  line-height: 1;
+  color: #93c5fd;
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.95),
+    0 0 10px rgba(96, 165, 250, 0.45);
+}
+
+@keyframes snowfall-drift {
+  0% {
+    transform: translate3d(0, -5vh, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(calc(var(--snow-drift, 20px) * 0.5), 24vh, 0) rotate(90deg);
+  }
+  50% {
+    transform: translate3d(calc(var(--snow-drift, 20px) * -0.4), 52vh, 0) rotate(180deg);
+  }
+  75% {
+    transform: translate3d(calc(var(--snow-drift, 20px) * 0.8), 78vh, 0) rotate(270deg);
+  }
+  100% {
+    transform: translate3d(0, 108vh, 0) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall-overlay {
+    display: none;
+  }
+}

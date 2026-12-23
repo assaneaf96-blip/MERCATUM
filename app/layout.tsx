@@ -3,6 +3,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import type { Metadata, Viewport } from 'next'
 import FloatingWhatsApp from '@/components/FloatingWhatsApp'
 import PixelTracker from '@/components/PixelTracker'
+import SnowfallOverlay from '@/components/SnowfallOverlay'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -88,6 +89,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="antialiased">
         <PixelTracker />
+        <SnowfallOverlay />
         {children}
         <FloatingWhatsApp />
         {process.env.NODE_ENV === 'production' && <Analytics />}
