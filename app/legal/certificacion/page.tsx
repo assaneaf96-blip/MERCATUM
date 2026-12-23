@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 
 const REGISTRATION_FIELDS = [
   { label: 'NOMBRE COMERCIAL', value: 'BECKENHOGAR', bold: true },
+  { label: 'RAZÓN SOCIAL', value: 'Becken Electrodomesticos Iberia S.A.', bold: true },
   { label: 'SITIO WEB OFICIAL', value: 'www.beckenhogar.com', highlight: true },
   { label: 'DOMICILIO FISCAL', value: 'Paseo de la Castellana, 28046 Madrid, España' },
   { label: 'CORREO ARCO & CONTACTO', value: 'contacto@beckenhogar.com' },

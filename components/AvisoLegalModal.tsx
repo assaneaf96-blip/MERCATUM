@@ -199,6 +199,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 </p>
                 <ul style={{ margin: '0 0 10px', paddingLeft: '20px' }}>
                   <li><strong>Nombre comercial:</strong> BECKENHOGAR</li>
+                  <li><strong>Razón social:</strong> Becken Electrodomesticos Iberia S.A.</li>
                   <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
                   <li><strong>Dirección fiscal:</strong> Paseo de la Castellana, 28046 Madrid, España</li>
                   <li><strong>Correo electrónico de contacto y atención al cliente:</strong> contacto@beckenhogar.com</li>
@@ -317,6 +318,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <p style={{ margin: '0 0 8px' }}>El responsable del tratamiento de los datos recabados a través del sitio web es:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
                   <li><strong>Denominación comercial:</strong> BECKENHOGAR</li>
+                  <li><strong>Razón social:</strong> Becken Electrodomesticos Iberia S.A.</li>
                   <li><strong>Sitio web:</strong> www.beckenhogar.com</li>
                   <li><strong>Domicilio:</strong> Paseo de la Castellana, 28046 Madrid, España</li>
                   <li><strong>Correo electrónico de contacto y privacidad:</strong> contacto@beckenhogar.com</li>
@@ -438,6 +440,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <p style={{ margin: '0 0 8px' }}>El presente documento regula el uso de cookies en el sitio web:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
                   <li><strong>Titular comercial:</strong> BECKENHOGAR</li>
+                  <li><strong>Razón social:</strong> Becken Electrodomesticos Iberia S.A.</li>
                   <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
                   <li><strong>Domicilio fiscal:</strong> Paseo de la Castellana, 28046 Madrid, España</li>
                   <li><strong>Correo electrónico de contacto:</strong> contacto@beckenhogar.com</li>
@@ -573,7 +576,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '20px' }}>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>NOMBRE COMERCIAL</strong>
-                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span>
+                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span><span style={{ color: '#475569', fontSize: '11px', display: 'block', marginTop: '2px' }}>Becken Electrodomesticos Iberia S.A.</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>SITIO WEB OFICIAL</strong>
@@ -746,7 +749,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
           color: '#64748b'
         }}>
           <div>
-            © 2026 BECKENHOGAR — Todos los derechos reservados.
+            © 2026 BECKENHOGAR (Becken Electrodomesticos Iberia S.A.) — Todos los derechos reservados.
           </div>
           <button
             onClick={onClose}
