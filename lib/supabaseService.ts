@@ -611,6 +611,9 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
 
     let bizumPhone = '631 974 038'
     let bizumHolder = 'MARIA LLANOS GALLEGO MEDINA'
+    let legalCompanyName = ''
+    let legalCif = ''
+    let legalAddress = ''
     let contactHours = data.contact_hours || ''
 
     if (contactHours.includes('<!--BIZUM:')) {
@@ -623,6 +626,19 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
         }
       } catch {}
       contactHours = contactHours.replace(/<!--BIZUM:.*?-->/, '').trim()
+    }
+
+    if (contactHours.includes('<!--LEGAL:')) {
+      try {
+        const m = contactHours.match(/<!--LEGAL:(.*?)-->/)
+        if (m) {
+          const parsed = JSON.parse(m[1])
+          if (typeof parsed.companyName === 'string') legalCompanyName = parsed.companyName
+          if (typeof parsed.cif === 'string') legalCif = parsed.cif
+          if (typeof parsed.address === 'string') legalAddress = parsed.address
+        }
+      } catch {}
+      contactHours = contactHours.replace(/<!--LEGAL:.*?-->/, '').trim()
     }
 
     return {
@@ -638,6 +654,9 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
       bankAccountHolder: data.account_holder || '',
       bankIban: data.iban || '',
       bankSwift: data.bic || '',
+      legalCompanyName,
+      legalCif,
+      legalAddress,
       bizumPhone,
       bizumHolder,
       facebookPixelId: data.meta_pixel_id || '',
@@ -654,12 +673,20 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
 
 export async function saveSettingsToDb(settings: SiteSettings): Promise<boolean> {
   try {
-    const rawHours = (settings.contactHours || '').replace(/<!--BIZUM:.*?-->/, '').trim()
+    const rawHours = (settings.contactHours || '')
+      .replace(/<!--BIZUM:.*?-->/g, '')
+      .replace(/<!--LEGAL:.*?-->/g, '')
+      .trim()
     const bizumPayload = JSON.stringify({
       phone: settings.bizumPhone || '631 974 038',
       holder: settings.bizumHolder || 'MARIA LLANOS GALLEGO MEDINA',
     })
-    const encodedHours = `${rawHours} <!--BIZUM:${bizumPayload}-->`.trim()
+    const legalPayload = JSON.stringify({
+      companyName: settings.legalCompanyName || '',
+      cif: settings.legalCif || '',
+      address: settings.legalAddress || '',
+    })
+    const encodedHours = `${rawHours} <!--BIZUM:${bizumPayload}--> <!--LEGAL:${legalPayload}-->`.trim()
 
     const { error } = await supabase.from('site_settings').upsert({
       id: 1,

@@ -3589,6 +3589,53 @@ export default function AdminPage() {
                 </div>
               </div>
 
+              <div className="bg-white p-6 rounded-xl border border-[#d8d3c5] shadow-sm space-y-4">
+                <h2 className="font-serif text-lg font-bold text-[#1c221d] pb-2 border-b border-stone-200">
+                  ⚖️ Mentions légales &amp; Aviso Legal
+                </h2>
+                <p className="text-xs text-stone-500">
+                  Ces champs alimentent automatiquement l&apos;Aviso Legal, le certificat et la page <code>/legal/certificacion</code>.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      Raison sociale (Razón social)
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalCompanyName || ''}
+                      onChange={(e) => setSettings({ ...settings, legalCompanyName: e.target.value })}
+                      placeholder="[Razón social]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      CIF / NIF
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalCif || ''}
+                      onChange={(e) => setSettings({ ...settings, legalCif: e.target.value })}
+                      placeholder="[CIF/NIF]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                  <div className="md:col-span-2">
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      Adresse fiscale (Domicilio fiscal)
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalAddress || ''}
+                      onChange={(e) => setSettings({ ...settings, legalAddress: e.target.value })}
+                      placeholder="[Domicilio fiscal]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                </div>
+              </div>
+
               <div className="flex justify-end pt-2">
                 <button
                   type="submit"

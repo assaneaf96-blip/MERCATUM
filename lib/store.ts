@@ -23,6 +23,10 @@ export interface SiteSettings {
   bankIban: string
   bankSwift: string
   bankInstructions?: string
+  // Mentions légales (modifiables depuis /admin)
+  legalCompanyName?: string
+  legalCif?: string
+  legalAddress?: string
   // Coordonnées Bizum
   bizumPhone?: string
   bizumHolder?: string
@@ -77,6 +81,9 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   bankIban: 'ES15 0049 5368 0020 1639 8471',
   bankSwift: 'BSCHESMMXXX',
   bankInstructions: 'Por favor, seleccione obligatoriamente "Transferencia Inmediata" en su banca online e indique la referencia de su pedido como concepto.',
+  legalCompanyName: '',
+  legalCif: '',
+  legalAddress: '',
   bizumPhone: '631 974 038',
   bizumHolder: 'MARIA LLANOS GALLEGO MEDINA',
   facebookPixelId: '1629592038644959',

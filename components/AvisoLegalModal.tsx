@@ -1,6 +1,8 @@
 'use client'
 
 import React, { useState, useEffect } from 'react'
+import { DEFAULT_SETTINGS, getSiteSettings, saveSiteSettings, type SiteSettings } from '@/lib/store'
+import { fetchSettingsFromDb } from '@/lib/supabaseService'
 
 interface AvisoLegalModalProps {
   isOpen: boolean
@@ -10,6 +12,34 @@ interface AvisoLegalModalProps {
 
 export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: AvisoLegalModalProps) {
   const [activeTab, setActiveTab] = useState<number>(initialTab)
+  const [settings, setSettings] = useState<SiteSettings>(DEFAULT_SETTINGS)
+
+  useEffect(() => {
+    setSettings(getSiteSettings())
+    fetchSettingsFromDb()
+      .then((remote) => {
+        if (remote) {
+          setSettings(remote)
+          saveSiteSettings(remote)
+        }
+      })
+      .catch(() => {})
+
+    const handleUpdate = () => setSettings(getSiteSettings())
+    window.addEventListener('storage', handleUpdate)
+    window.addEventListener('mercatum:settings_updated', handleUpdate)
+    return () => {
+      window.removeEventListener('storage', handleUpdate)
+      window.removeEventListener('mercatum:settings_updated', handleUpdate)
+    }
+  }, [isOpen])
+
+  const siteName = settings.siteName?.trim() || 'BECKENHOGAR'
+  const legalCompanyName = settings.legalCompanyName?.trim() || '[Razón social]'
+  const legalCif = settings.legalCif?.trim() || '[CIF/NIF]'
+  const legalAddress =
+    settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
+  const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
 
   useEffect(() => {
     setActiveTab(initialTab)
@@ -199,10 +229,11 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 </p>
                 <ul style={{ margin: '0 0 10px', paddingLeft: '20px' }}>
                   <li><strong>Nombre comercial:</strong> BECKENHOGAR</li>
-                  <li><strong>Razón social:</strong> [Razón social]</li>
+                  <li><strong>Razón social:</strong> {legalCompanyName}</li>
+                  <li><strong>CIF / NIF:</strong> {legalCif}</li>
                   <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
-                  <li><strong>Dirección fiscal:</strong> [Domicilio fiscal]</li>
-                  <li><strong>Correo electrónico de contacto y atención al cliente:</strong> contacto@beckenhogar.com</li>
+                  <li><strong>Dirección fiscal:</strong> {legalAddress}</li>
+                  <li><strong>Correo electrónico de contacto y atención al cliente:</strong> {legalEmail}</li>
                 </ul>
                 <p style={{ margin: 0 }}>
                   La realización de cualquier pedido a través de www.beckenhogar.com implica la aceptación plena y sin reservas de los presentes términos por parte del usuario.
@@ -257,7 +288,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <ul style={{ margin: '0 0 10px', paddingLeft: '20px' }}>
                   <li style={{ marginBottom: '6px' }}><strong>Plazo:</strong> El comprador dispone de un plazo de 14 días naturales a partir de la recepción del producto para ejercer su derecho de desistimiento sin necesidad de justificación.</li>
                   <li style={{ marginBottom: '6px' }}><strong>Condiciones del artículo:</strong> Para admitir la devolución, el producto debe hallarse en perfecto estado, sin utilizar, con su embalaje original, accesorios, manuales y precintos intactos.</li>
-                  <li><strong>Trámite:</strong> Para tramitar una devolución, el cliente debe remitir un mensaje a contacto@beckenhogar.com señalando el número de pedido. Los costes directos de retorno del producto correrán a cargo del comprador, salvo en caso de defecto de origen o equivocación atribuible a la tienda. En caso de reembolso, este se efectuará mediante transferencia bancaria a la cuenta indicada por el cliente.</li>
+                  <li><strong>Trámite:</strong> Para tramitar una devolución, el cliente debe remitir un mensaje a {legalEmail} señalando el número de pedido. Los costes directos de retorno del producto correrán a cargo del comprador, salvo en caso de defecto de origen o equivocación atribuible a la tienda. En caso de reembolso, este se efectuará mediante transferencia bancaria a la cuenta indicada por el cliente.</li>
                 </ul>
               </div>
 
@@ -269,7 +300,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   Todos los productos distribuidos por BECKENHOGAR gozan de la garantía legal de conformidad estipulada por la legislación aplicable a bienes de consumo.
                 </p>
                 <p style={{ margin: 0 }}>
-                  En caso de recibir un artículo con defectos o vicios de fabricación, el cliente tiene derecho a la reparación, sustitución, rebaja de precio o resolución de la compra conforme a derecho, notificándolo a contacto@beckenhogar.com con evidencias o fotografías del estado del producto.
+                  En caso de recibir un artículo con defectos o vicios de fabricación, el cliente tiene derecho a la reparación, sustitución, rebaja de precio o resolución de la compra conforme a derecho, notificándolo a {legalEmail} con evidencias o fotografías del estado del producto.
                 </p>
               </div>
 
@@ -278,7 +309,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   7. PROTECCIÓN DE DATOS PERSONALES
                 </h4>
                 <p style={{ margin: 0 }}>
-                  Los datos personales recabados durante el proceso de compra son tratados con estricta confidencialidad de acuerdo con el Aviso de Privacidad de la tienda y las leyes de privacidad vigentes, garantizando el ejercicio de los derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) a través del canal: contacto@beckenhogar.com.
+                  Los datos personales recabados durante el proceso de compra son tratados con estricta confidencialidad de acuerdo con el Aviso de Privacidad de la tienda y las leyes de privacidad vigentes, garantizando el ejercicio de los derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) a través del canal: {legalEmail}.
                 </p>
               </div>
 
@@ -318,10 +349,11 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <p style={{ margin: '0 0 8px' }}>El responsable del tratamiento de los datos recabados a través del sitio web es:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
                   <li><strong>Denominación comercial:</strong> BECKENHOGAR</li>
-                  <li><strong>Razón social:</strong> [Razón social]</li>
+                  <li><strong>Razón social:</strong> {legalCompanyName}</li>
+                  <li><strong>CIF / NIF:</strong> {legalCif}</li>
                   <li><strong>Sitio web:</strong> www.beckenhogar.com</li>
-                  <li><strong>Domicilio:</strong> [Domicilio fiscal]</li>
-                  <li><strong>Correo electrónico de contacto y privacidad:</strong> contacto@beckenhogar.com</li>
+                  <li><strong>Domicilio:</strong> {legalAddress}</li>
+                  <li><strong>Correo electrónico de contacto y privacidad:</strong> {legalEmail}</li>
                 </ul>
               </div>
 
@@ -394,7 +426,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   <li><strong>Limitación y Portabilidad:</strong> Restringir su uso o solicitar una copia de los mismos.</li>
                 </ul>
                 <p style={{ margin: 0 }}>
-                  Para ejercer cualquiera de estos derechos, el titular debe enviar una solicitud por correo electrónico a: <strong>contacto@beckenhogar.com</strong> indicando como asunto "Ejercicio de Derechos ARCO / Datos Personales" e incluyendo una copia de documento acreditativo de su identidad.
+                  Para ejercer cualquiera de estos derechos, el titular debe enviar una solicitud por correo electrónico a: <strong>{legalEmail}</strong> indicando como asunto "Ejercicio de Derechos ARCO / Datos Personales" e incluyendo una copia de documento acreditativo de su identidad.
                 </p>
               </div>
 
@@ -440,10 +472,11 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <p style={{ margin: '0 0 8px' }}>El presente documento regula el uso de cookies en el sitio web:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
                   <li><strong>Titular comercial:</strong> BECKENHOGAR</li>
-                  <li><strong>Razón social:</strong> [Razón social]</li>
+                  <li><strong>Razón social:</strong> {legalCompanyName}</li>
+                  <li><strong>CIF / NIF:</strong> {legalCif}</li>
                   <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
-                  <li><strong>Domicilio fiscal:</strong> [Domicilio fiscal]</li>
-                  <li><strong>Correo electrónico de contacto:</strong> contacto@beckenhogar.com</li>
+                  <li><strong>Domicilio fiscal:</strong> {legalAddress}</li>
+                  <li><strong>Correo electrónico de contacto:</strong> {legalEmail}</li>
                 </ul>
               </div>
 
@@ -496,7 +529,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   6. DERECHOS Y PROTECCIÓN DE DATOS
                 </h4>
                 <p style={{ margin: 0 }}>
-                  Para obtener más información sobre el tratamiento de sus datos personales y el ejercicio de los derechos ARCO, consulte nuestro Aviso de Privacidad o contacte directamente a través de: <strong>contacto@beckenhogar.com</strong>.
+                  Para obtener más información sobre el tratamiento de sus datos personales y el ejercicio de los derechos ARCO, consulte nuestro Aviso de Privacidad o contacte directamente a través de: <strong>{legalEmail}</strong>.
                 </p>
               </div>
 
@@ -576,7 +609,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '20px' }}>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>NOMBRE COMERCIAL</strong>
-                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span><span style={{ color: '#475569', fontSize: '11px', display: 'block', marginTop: '2px' }}>[Razón social]</span>
+                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span><span style={{ color: '#475569', fontSize: '11px', display: 'block', marginTop: '2px' }}>{legalCompanyName} · CIF: {legalCif}</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>SITIO WEB OFICIAL</strong>
@@ -584,11 +617,11 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>DOMICILIO FISCAL</strong>
-                    <span style={{ color: '#0f172a', fontSize: '12px' }}>[Domicilio fiscal]</span>
+                    <span style={{ color: '#0f172a', fontSize: '12px' }}>{legalAddress}</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>CORREO ARCO &amp; CONTACTO</strong>
-                    <span style={{ color: '#0f172a', fontSize: '12px' }}>contacto@beckenhogar.com</span>
+                    <span style={{ color: '#0f172a', fontSize: '12px' }}>{legalEmail}</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>FECHA DE EMISIÓN</strong>
@@ -700,7 +733,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   Qué hacer si recibe bienes no conformes:
                 </h4>
                 <ol style={{ margin: 0, paddingLeft: '20px', fontSize: '13px', color: '#334155' }}>
-                  <li style={{ marginBottom: '6px' }}><strong>Póngase en contacto con el vendedor:</strong> remita un correo a <code>contacto@beckenhogar.com</code> notificando el problema.</li>
+                  <li style={{ marginBottom: '6px' }}><strong>Póngase en contacto con el vendedor:</strong> remita un correo a <code>{legalEmail}</code> notificando el problema.</li>
                   <li><strong>Aporte pruebas de la compra:</strong> incluya un comprobante como el número de pedido, factura o justificante bancario.</li>
                 </ol>
               </div>
@@ -749,7 +782,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
           color: '#64748b'
         }}>
           <div>
-            © 2026 BECKENHOGAR ([Razón social]) — Todos los derechos reservados.
+            © 2026 BECKENHOGAR ({legalCompanyName}) — Todos los derechos reservados.
           </div>
           <button
             onClick={onClose}
