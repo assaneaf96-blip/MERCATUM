@@ -3635,6 +3635,18 @@ export default function AdminPage() {
                   </div>
                   <div>
                     <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
+                      Forma jurídica
+                    </label>
+                    <input
+                      type="text"
+                      value={settings.legalForm || ''}
+                      onChange={(e) => setSettings({ ...settings, legalForm: e.target.value })}
+                      placeholder="[Forma jurídica]"
+                      className="w-full px-3 py-2 border border-stone-300 rounded-lg text-sm focus:ring-2 focus:ring-[#b8c8a6] outline-none"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1">
                       Adresse fiscale (Domicilio fiscal)
                     </label>
                     <input

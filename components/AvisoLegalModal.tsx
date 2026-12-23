@@ -38,6 +38,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
   const legalCompanyName = settings.legalCompanyName?.trim() || '[Razón social]'
   const legalCif = settings.legalCif?.trim() || '[CIF/NIF]'
   const legalDuns = settings.legalDuns?.trim() || '[Número D-U-N-S]'
+  const legalForm = settings.legalForm?.trim() || '[Forma jurídica]'
   const legalAddress =
     settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
   const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
@@ -233,6 +234,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   <li><strong>Razón social:</strong> {legalCompanyName}</li>
                   <li><strong>CIF / NIF:</strong> {legalCif}</li>
                   <li><strong>Número D-U-N-S:</strong> {legalDuns}</li>
+                  <li><strong>Forma jurídica:</strong> {legalForm}</li>
                   <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
                   <li><strong>Dirección fiscal:</strong> {legalAddress}</li>
                   <li><strong>Correo electrónico de contacto y atención al cliente:</strong> {legalEmail}</li>
@@ -354,6 +356,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   <li><strong>Razón social:</strong> {legalCompanyName}</li>
                   <li><strong>CIF / NIF:</strong> {legalCif}</li>
                   <li><strong>Número D-U-N-S:</strong> {legalDuns}</li>
+                  <li><strong>Forma jurídica:</strong> {legalForm}</li>
                   <li><strong>Sitio web:</strong> www.beckenhogar.com</li>
                   <li><strong>Domicilio:</strong> {legalAddress}</li>
                   <li><strong>Correo electrónico de contacto y privacidad:</strong> {legalEmail}</li>
@@ -478,6 +481,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   <li><strong>Razón social:</strong> {legalCompanyName}</li>
                   <li><strong>CIF / NIF:</strong> {legalCif}</li>
                   <li><strong>Número D-U-N-S:</strong> {legalDuns}</li>
+                  <li><strong>Forma jurídica:</strong> {legalForm}</li>
                   <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
                   <li><strong>Domicilio fiscal:</strong> {legalAddress}</li>
                   <li><strong>Correo electrónico de contacto:</strong> {legalEmail}</li>
@@ -613,7 +617,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '20px' }}>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>NOMBRE COMERCIAL</strong>
-                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span><span style={{ color: '#475569', fontSize: '11px', display: 'block', marginTop: '2px' }}>{legalCompanyName} · CIF: {legalCif} · D-U-N-S: {legalDuns}</span>
+                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span><span style={{ color: '#475569', fontSize: '11px', display: 'block', marginTop: '2px' }}>{legalCompanyName} ({legalForm}) · CIF: {legalCif} · D-U-N-S: {legalDuns}</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>SITIO WEB OFICIAL</strong>

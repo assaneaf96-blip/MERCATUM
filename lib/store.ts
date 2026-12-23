@@ -27,6 +27,7 @@ export interface SiteSettings {
   legalCompanyName?: string
   legalCif?: string
   legalDuns?: string
+  legalForm?: string
   legalAddress?: string
   // Coordonnées Bizum
   bizumPhone?: string
@@ -85,6 +86,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   legalCompanyName: '',
   legalCif: '',
   legalDuns: '',
+  legalForm: '',
   legalAddress: '',
   bizumPhone: '631 974 038',
   bizumHolder: 'MARIA LLANOS GALLEGO MEDINA',

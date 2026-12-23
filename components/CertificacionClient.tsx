@@ -38,6 +38,7 @@ export default function CertificacionClient() {
   const legalCompanyName = settings.legalCompanyName?.trim() || '[Razón social]'
   const legalCif = settings.legalCif?.trim() || '[CIF/NIF]'
   const legalDuns = settings.legalDuns?.trim() || '[Número D-U-N-S]'
+  const legalForm = settings.legalForm?.trim() || '[Forma jurídica]'
   const legalAddress =
     settings.legalAddress?.trim() || settings.contactAddress?.trim() || '[Domicilio fiscal]'
   const legalEmail = settings.contactEmail?.trim() || 'contacto@beckenhogar.com'
@@ -45,6 +46,7 @@ export default function CertificacionClient() {
   const registrationFields = [
     { label: 'NOMBRE COMERCIAL', value: siteName, bold: true },
     { label: 'RAZÓN SOCIAL', value: legalCompanyName, bold: true },
+    { label: 'FORMA JURÍDICA', value: legalForm, bold: true },
     { label: 'CIF / NIF', value: legalCif, bold: true },
     { label: 'NÚMERO D-U-N-S', value: legalDuns, bold: true },
     { label: 'SITIO WEB OFICIAL', value: 'www.beckenhogar.com', highlight: true },
