@@ -11,9 +11,10 @@ export const metadata: Metadata = {
 
 const REGISTRATION_FIELDS = [
   { label: 'NOMBRE COMERCIAL', value: 'BECKENHOGAR', bold: true },
-  { label: 'RAZÓN SOCIAL', value: 'Becken Electrodomesticos Iberia S.A.', bold: true },
+  { label: 'RAZÓN SOCIAL', value: '[Razón social]', bold: true },
+  { label: 'CIF / NIF', value: '[CIF/NIF]', bold: true },
   { label: 'SITIO WEB OFICIAL', value: 'www.beckenhogar.com', highlight: true },
-  { label: 'DOMICILIO FISCAL', value: 'Paseo de la Castellana, 28046 Madrid, España' },
+  { label: 'DOMICILIO FISCAL', value: '[Domicilio fiscal]' },
   { label: 'CORREO ARCO & CONTACTO', value: 'contacto@beckenhogar.com' },
   { label: 'FECHA DE EMISIÓN', value: '29 de septiembre de 2026', bold: true },
   { label: 'FECHA DE VENCIMIENTO', value: '29 de septiembre de 2029', bold: true },

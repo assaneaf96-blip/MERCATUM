@@ -77,7 +77,7 @@ export default function Footer() {
 
         <div className="footer-bottom" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '12px' }}>
           <div>
-            <small>© 2026 {settings.siteName || 'BECKENHOGAR'} · Becken Electrodomesticos Iberia S.A. — Todos los derechos reservados.</small>
+            <small>© 2026 {settings.siteName || 'BECKENHOGAR'}. Todos los derechos reservados.</small>
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', flexWrap: 'wrap', gap: '12px', fontSize: '11px' }}>
