@@ -119,7 +119,7 @@ function getCategoryQualityBadge(catRaw = '', nameRaw = '') {
     }
   }
 
-  // 6. Par défaut pour toute création MERCATUM
+  // 6. Par défaut pour toute création BECKENHOGAR
   return {
     icon: '✨',
     title: 'Selección & Diseño de Excepción',
@@ -737,7 +737,7 @@ export default function ProductDetailPage() {
           <div className="pdp-container">
             <div className="pdp-gallery-col">
               <div className="pdp-main-visual-wrapper bg-[#fffcf7] animate-pulse rounded-xl flex items-center justify-center border border-stone-200 aspect-square">
-                <span className="text-stone-400 font-serif italic text-sm">MERCATUM · El Arte de Vivir</span>
+                <span className="text-stone-400 font-serif italic text-sm">BECKENHOGAR · El Arte de Vivir</span>
               </div>
             </div>
             <div className="pdp-info-col space-y-4 pt-4">
@@ -906,7 +906,7 @@ export default function ProductDetailPage() {
                         const target = e.currentTarget
                         if (target && !target.dataset.fallback) {
                           target.dataset.fallback = 'true'
-                          target.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' fill='none'%3E%3Crect width='400' height='400' fill='%23f5f5f4'/%3E%3Ccircle cx='200' cy='180' r='28' fill='%23e7e5e4'/%3E%3Cpath d='M140 255l38-46 28 32 32-38 42 52H140z' fill='%23d6d3d1'/%3E%3Ctext x='200' y='292' text-anchor='middle' font-family='sans-serif' font-size='11' font-weight='600' fill='%23a8a29e' letter-spacing='3'%3EMERCATUM%3C/text%3E%3C/svg%3E"
+                          target.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' fill='none'%3E%3Crect width='400' height='400' fill='%23f5f5f4'/%3E%3Ccircle cx='200' cy='180' r='28' fill='%23e7e5e4'/%3E%3Cpath d='M140 255l38-46 28 32 32-38 42 52H140z' fill='%23d6d3d1'/%3E%3Ctext x='200' y='292' text-anchor='middle' font-family='sans-serif' font-size='11' font-weight='600' fill='%23a8a29e' letter-spacing='3'%3EBECKENHOGAR%3C/text%3E%3C/svg%3E"
                         }
                       }}
                       style={{
@@ -1071,7 +1071,7 @@ export default function ProductDetailPage() {
           <div className="pdp-info-col">
             <div className="pdp-info-header">
               <span className="pdp-brand-eyebrow">
-                MERCATUM Madrid · {product.category}
+                BECKENHOGAR Madrid · {product.category}
               </span>
               <h1 className="pdp-title">{product.name}</h1>
               <p className="pdp-type-sub">{product.type}</p>
@@ -1226,7 +1226,7 @@ export default function ProductDetailPage() {
                 <span className="pdp-badge-icon">🎁</span>
                 <div>
                   <strong>Embalaje Premium Protegido</strong>
-                  <p>Preparado con la máxima protección y precinto oficial MERCATUM.</p>
+                  <p>Preparado con la máxima protección y precinto oficial BECKENHOGAR.</p>
                 </div>
               </div>
               <div className="pdp-badge-item">
@@ -1413,7 +1413,7 @@ export default function ProductDetailPage() {
             <div>
               <h3 className="font-serif text-base sm:text-lg text-stone-100 font-semibold">{product.name}</h3>
               <p className="text-xs text-stone-400">
-                Vista {activeImageIndex + 1} de {galleryImages.length} · MERCATUM
+                Vista {activeImageIndex + 1} de {galleryImages.length} · BECKENHOGAR
               </p>
             </div>
 

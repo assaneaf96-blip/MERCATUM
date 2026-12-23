@@ -1498,10 +1498,10 @@ export default function HomePage() {
 
       {/* Manifesto */}
       <section className="manifesto">
-        <p className="eyebrow">{settings.siteName || 'MERCATUM'} · El Equilibrio Perfecto</p>
+        <p className="eyebrow">{settings.siteName || 'BECKENHOGAR'} · El Equilibrio Perfecto</p>
         <h2>La armonía entre<br /><em>su espacio y usted.</em></h2>
         <p>
-          Su hogar es su refugio y el corazón de su descanso. En MERCATUM aunamos el diseño más refinado con la máxima exigencia de calidad para celebrar el arte de vivir en toda su plenitud.
+          Su hogar es su refugio y el corazón de su descanso. En BECKENHOGAR aunamos el diseño más refinado con la máxima exigencia de calidad para celebrar el arte de vivir en toda su plenitud.
         </p>
         <Link className="text-link" href="/tienda">Explorar todas nuestras colecciones <span>↗</span></Link>
       </section>
@@ -1530,7 +1530,7 @@ export default function HomePage() {
         <div className="section-heading">
           <div>
             <p className="eyebrow">Opiniones verificadas de nuestros clientes</p>
-            <h2>La experiencia MERCATUM</h2>
+            <h2>La experiencia BECKENHOGAR</h2>
           </div>
         </div>
         <div className="testimonials-grid">
@@ -1623,7 +1623,7 @@ export default function HomePage() {
       {/* Contact Section (Dynamique via les paramètres Admin) */}
       <section className="newsletter" style={{ background: '#20251f', color: '#f4f0e9' }}>
         <p className="eyebrow" style={{ color: '#b8c8a6' }}>Contacto</p>
-        <h2 style={{ color: '#f4f0e9' }}>{settings.siteName || 'MERCATUM'} Madrid</h2>
+        <h2 style={{ color: '#f4f0e9' }}>{settings.siteName || 'BECKENHOGAR'} Madrid</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', alignItems: 'center', marginTop: '1.5rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.875rem' }}>
             <span style={{ fontSize: '1.25rem' }}>📍</span>
@@ -1649,7 +1649,7 @@ export default function HomePage() {
 
       {/* Newsletter */}
       <section className="newsletter">
-        <p className="eyebrow">El Círculo Privilegiado {settings.siteName || 'MERCATUM'}</p>
+        <p className="eyebrow">El Círculo Privilegiado {settings.siteName || 'BECKENHOGAR'}</p>
         <h2>Reciba nuestras novedades de diseño<br /><em>e invitaciones exclusivas.</em></h2>
         <form onSubmit={(e) => { e.preventDefault(); setSubmitted(true) }}>
           <input

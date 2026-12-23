@@ -15,13 +15,13 @@ const CACHE_HEADERS = {
   'Vercel-CDN-Cache-Control': 'public, max-age=31536000',
 }
 
-// Fallback SVG haute fidélité MERCATUM renvoyé directement avec statut 200 (évite le [?] cassé sur iOS Safari)
+// Fallback SVG haute fidélité BECKENHOGAR renvoyé directement avec statut 200 (évite le [?] cassé sur iOS Safari)
 const PLACEHOLDER_SVG = Buffer.from(
   `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
     <rect width="400" height="400" fill="#f5f5f4"/>
     <circle cx="200" cy="180" r="28" fill="#e7e5e4"/>
     <path d="M140 255l38-46 28 32 32-38 42 52H140z" fill="#d6d3d1"/>
-    <text x="200" y="292" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#a8a29e" letter-spacing="3">MERCATUM</text>
+    <text x="200" y="292" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#a8a29e" letter-spacing="3">BECKENHOGAR</text>
   </svg>`,
   'utf-8'
 )

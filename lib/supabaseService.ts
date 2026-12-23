@@ -626,7 +626,7 @@ export async function fetchSettingsFromDb(): Promise<SiteSettings | null> {
     }
 
     return {
-      siteName: data.site_name || 'MERCATUM',
+      siteName: data.site_name || 'BECKENHOGAR',
       announcement: data.announcement || '',
       heroTitle: data.hero_title || '',
       heroSubtitle: data.hero_subtitle || '',

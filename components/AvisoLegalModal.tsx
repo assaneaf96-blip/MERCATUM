@@ -92,7 +92,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 AVISO LEGAL Y MARCO NORMATIVO
               </h3>
               <p style={{ margin: '2px 0 0', fontSize: '12px', color: '#64748b' }}>
-                MERCATUM — Información Legal, Términos de Venta, Privacidad y Garantías
+                BECKENHOGAR — Información Legal, Términos de Venta, Privacidad y Garantías
               </p>
             </div>
           </div>
@@ -198,13 +198,13 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   El presente documento regula las Condiciones Generales de Venta aplicables a la adquisición de productos físicos a través de la plataforma web:
                 </p>
                 <ul style={{ margin: '0 0 10px', paddingLeft: '20px' }}>
-                  <li><strong>Nombre comercial:</strong> MERCATUM</li>
-                  <li><strong>Sitio web oficial:</strong> www.mercatum-shop.app</li>
+                  <li><strong>Nombre comercial:</strong> BECKENHOGAR</li>
+                  <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
                   <li><strong>Dirección fiscal:</strong> Paseo de la Castellana, 28046 Madrid, España</li>
-                  <li><strong>Correo electrónico de contacto y atención al cliente:</strong> contacto@mercatum-shop.app</li>
+                  <li><strong>Correo electrónico de contacto y atención al cliente:</strong> contacto@beckenhogar.com</li>
                 </ul>
                 <p style={{ margin: 0 }}>
-                  La realización de cualquier pedido a través de www.mercatum-shop.app implica la aceptación plena y sin reservas de los presentes términos por parte del usuario.
+                  La realización de cualquier pedido a través de www.beckenhogar.com implica la aceptación plena y sin reservas de los presentes términos por parte del usuario.
                 </p>
               </div>
 
@@ -213,7 +213,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   2. OBJETO Y DISPONIBILIDAD
                 </h4>
                 <p style={{ margin: '0 0 10px' }}>
-                  Las presentes condiciones tienen por objeto regular los términos de compraventa de los productos físicos ofrecidos en el catálogo virtual de MERCATUM.
+                  Las presentes condiciones tienen por objeto regular los términos de compraventa de los productos físicos ofrecidos en el catálogo virtual de BECKENHOGAR.
                 </p>
                 <p style={{ margin: 0 }}>
                   Todos los pedidos están sujetos a la disponibilidad de existencias. En caso de rotura de stock sobrevenida o imposibilidad de suministro de un artículo adquirido, se notificará de inmediato al cliente y se procederá al reembolso íntegro de la cantidad abonada mediante el mismo método de pago empleado en la compra.
@@ -226,7 +226,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 </h4>
                 <ul style={{ margin: '0 0 10px', paddingLeft: '20px' }}>
                   <li style={{ marginBottom: '8px' }}>
-                    <strong>Precios finales "todo incluido":</strong> Todos los precios exhibidos en el catálogo de www.mercatum-shop.app están expresados en Euros (€) y constituyen el importe total y final a pagar. En dicho precio se encuentran ya integrados los impuestos legalmente aplicables (como el IVA) y el coste total del transporte (ENVÍO GRATUITO en todos los pedidos, sin costes ocultos ni suplementos al finalizar la compra).
+                    <strong>Precios finales "todo incluido":</strong> Todos los precios exhibidos en el catálogo de www.beckenhogar.com están expresados en Euros (€) y constituyen el importe total y final a pagar. En dicho precio se encuentran ya integrados los impuestos legalmente aplicables (como el IVA) y el coste total del transporte (ENVÍO GRATUITO en todos los pedidos, sin costes ocultos ni suplementos al finalizar la compra).
                   </li>
                   <li style={{ marginBottom: '8px' }}>
                     <strong>Método de pago aceptado:</strong> El abono de los pedidos se realiza exclusivamente mediante TRANSFERENCIA BANCARIA SEGURA. Al confirmar la solicitud de compra, se facilitarán al cliente los datos de la cuenta bancaria de la empresa y la referencia única que deberá indicar en el concepto del traspaso.
@@ -256,7 +256,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <ul style={{ margin: '0 0 10px', paddingLeft: '20px' }}>
                   <li style={{ marginBottom: '6px' }}><strong>Plazo:</strong> El comprador dispone de un plazo de 14 días naturales a partir de la recepción del producto para ejercer su derecho de desistimiento sin necesidad de justificación.</li>
                   <li style={{ marginBottom: '6px' }}><strong>Condiciones del artículo:</strong> Para admitir la devolución, el producto debe hallarse en perfecto estado, sin utilizar, con su embalaje original, accesorios, manuales y precintos intactos.</li>
-                  <li><strong>Trámite:</strong> Para tramitar una devolución, el cliente debe remitir un mensaje a contacto@mercatum-shop.app señalando el número de pedido. Los costes directos de retorno del producto correrán a cargo del comprador, salvo en caso de defecto de origen o equivocación atribuible a la tienda. En caso de reembolso, este se efectuará mediante transferencia bancaria a la cuenta indicada por el cliente.</li>
+                  <li><strong>Trámite:</strong> Para tramitar una devolución, el cliente debe remitir un mensaje a contacto@beckenhogar.com señalando el número de pedido. Los costes directos de retorno del producto correrán a cargo del comprador, salvo en caso de defecto de origen o equivocación atribuible a la tienda. En caso de reembolso, este se efectuará mediante transferencia bancaria a la cuenta indicada por el cliente.</li>
                 </ul>
               </div>
 
@@ -265,10 +265,10 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   6. GARANTÍA LEGAL Y CONFORMIDAD
                 </h4>
                 <p style={{ margin: '0 0 8px' }}>
-                  Todos los productos distribuidos por MERCATUM gozan de la garantía legal de conformidad estipulada por la legislación aplicable a bienes de consumo.
+                  Todos los productos distribuidos por BECKENHOGAR gozan de la garantía legal de conformidad estipulada por la legislación aplicable a bienes de consumo.
                 </p>
                 <p style={{ margin: 0 }}>
-                  En caso de recibir un artículo con defectos o vicios de fabricación, el cliente tiene derecho a la reparación, sustitución, rebaja de precio o resolución de la compra conforme a derecho, notificándolo a contacto@mercatum-shop.app con evidencias o fotografías del estado del producto.
+                  En caso de recibir un artículo con defectos o vicios de fabricación, el cliente tiene derecho a la reparación, sustitución, rebaja de precio o resolución de la compra conforme a derecho, notificándolo a contacto@beckenhogar.com con evidencias o fotografías del estado del producto.
                 </p>
               </div>
 
@@ -277,7 +277,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   7. PROTECCIÓN DE DATOS PERSONALES
                 </h4>
                 <p style={{ margin: 0 }}>
-                  Los datos personales recabados durante el proceso de compra son tratados con estricta confidencialidad de acuerdo con el Aviso de Privacidad de la tienda y las leyes de privacidad vigentes, garantizando el ejercicio de los derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) a través del canal: contacto@mercatum-shop.app.
+                  Los datos personales recabados durante el proceso de compra son tratados con estricta confidencialidad de acuerdo con el Aviso de Privacidad de la tienda y las leyes de privacidad vigentes, garantizando el ejercicio de los derechos ARCO (Acceso, Rectificación, Cancelación y Oposición) a través del canal: contacto@beckenhogar.com.
                 </p>
               </div>
 
@@ -286,7 +286,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   8. LEGISLACIÓN APLICABLE Y RESOLUCIÓN DE CONFLICTOS
                 </h4>
                 <p style={{ margin: '0 0 8px' }}>
-                  Las relaciones comerciales efectuadas mediante www.mercatum-shop.app se rigen por la legislación aplicable en España y la Unión Europea relativa al comercio electrónico y defensa de los consumidores.
+                  Las relaciones comerciales efectuadas mediante www.beckenhogar.com se rigen por la legislación aplicable en España y la Unión Europea relativa al comercio electrónico y defensa de los consumidores.
                 </p>
                 <p style={{ margin: 0 }}>
                   Para la resolución de cualquier litigio derivado de la interpretación o ejecución de estas condiciones, ambas partes se someterán a los juzgados y tribunales que correspondan al fuero del consumidor o a los legalmente determinados.
@@ -316,10 +316,10 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 </h4>
                 <p style={{ margin: '0 0 8px' }}>El responsable del tratamiento de los datos recabados a través del sitio web es:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
-                  <li><strong>Denominación comercial:</strong> MERCATUM</li>
-                  <li><strong>Sitio web:</strong> www.mercatum-shop.app</li>
+                  <li><strong>Denominación comercial:</strong> BECKENHOGAR</li>
+                  <li><strong>Sitio web:</strong> www.beckenhogar.com</li>
                   <li><strong>Domicilio:</strong> Paseo de la Castellana, 28046 Madrid, España</li>
-                  <li><strong>Correo electrónico de contacto y privacidad:</strong> contacto@mercatum-shop.app</li>
+                  <li><strong>Correo electrónico de contacto y privacidad:</strong> contacto@beckenhogar.com</li>
                 </ul>
               </div>
 
@@ -345,7 +345,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 </h4>
                 <p style={{ margin: '0 0 8px' }}>Los datos proporcionados por el usuario serán utilizados para los siguientes fines indispensables:</p>
                 <ol type="a" style={{ margin: 0, paddingLeft: '20px' }}>
-                  <li style={{ marginBottom: '4px' }}>Procesar, gestionar, facturar y enviar los pedidos solicitados a través de www.mercatum-shop.app.</li>
+                  <li style={{ marginBottom: '4px' }}>Procesar, gestionar, facturar y enviar los pedidos solicitados a través de www.beckenhogar.com.</li>
                   <li style={{ marginBottom: '4px' }}>Proveer servicio de atención al cliente, soporte postventa y seguimiento logístico de los envíos.</li>
                   <li style={{ marginBottom: '4px' }}>Dar cumplimiento a las obligaciones legales, contables, fiscales y normativas aplicables al comercio electrónico.</li>
                   <li style={{ marginBottom: '4px' }}>Enviar comunicaciones operativas sobre el estado de las transacciones.</li>
@@ -392,7 +392,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   <li><strong>Limitación y Portabilidad:</strong> Restringir su uso o solicitar una copia de los mismos.</li>
                 </ul>
                 <p style={{ margin: 0 }}>
-                  Para ejercer cualquiera de estos derechos, el titular debe enviar una solicitud por correo electrónico a: <strong>contacto@mercatum-shop.app</strong> indicando como asunto "Ejercicio de Derechos ARCO / Datos Personales" e incluyendo una copia de documento acreditativo de su identidad.
+                  Para ejercer cualquiera de estos derechos, el titular debe enviar una solicitud por correo electrónico a: <strong>contacto@beckenhogar.com</strong> indicando como asunto "Ejercicio de Derechos ARCO / Datos Personales" e incluyendo una copia de documento acreditativo de su identidad.
                 </p>
               </div>
 
@@ -401,7 +401,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   7. MEDIDAS DE SEGURIDAD
                 </h4>
                 <p style={{ margin: 0 }}>
-                  MERCATUM implementa medidas de seguridad técnicas y organizativas para evitar el acceso no autorizado, alteración, pérdida o tratamiento no consentido de los datos personales, utilizando estándares de cifrado y conexiones protegidas.
+                  BECKENHOGAR implementa medidas de seguridad técnicas y organizativas para evitar el acceso no autorizado, alteración, pérdida o tratamiento no consentido de los datos personales, utilizando estándares de cifrado y conexiones protegidas.
                 </p>
               </div>
 
@@ -410,7 +410,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   8. MODIFICACIONES AL AVISO DE PRIVACIDAD
                 </h4>
                 <p style={{ margin: 0 }}>
-                  MERCATUM se reserva el derecho de actualizar el presente documento para adaptarlo a novedades legislativas o cambios operativos. Cualquier actualización será publicada en esta misma sección del sitio web.
+                  BECKENHOGAR se reserva el derecho de actualizar el presente documento para adaptarlo a novedades legislativas o cambios operativos. Cualquier actualización será publicada en esta misma sección del sitio web.
                 </p>
               </div>
             </div>
@@ -437,10 +437,10 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 </h4>
                 <p style={{ margin: '0 0 8px' }}>El presente documento regula el uso de cookies en el sitio web:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
-                  <li><strong>Titular comercial:</strong> MERCATUM</li>
-                  <li><strong>Sitio web oficial:</strong> www.mercatum-shop.app</li>
+                  <li><strong>Titular comercial:</strong> BECKENHOGAR</li>
+                  <li><strong>Sitio web oficial:</strong> www.beckenhogar.com</li>
                   <li><strong>Domicilio fiscal:</strong> Paseo de la Castellana, 28046 Madrid, España</li>
-                  <li><strong>Correo electrónico de contacto:</strong> contacto@mercatum-shop.app</li>
+                  <li><strong>Correo electrónico de contacto:</strong> contacto@beckenhogar.com</li>
                 </ul>
               </div>
 
@@ -457,7 +457,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <h4 style={{ color: '#0f172a', fontSize: '15px', fontWeight: '700', margin: '0 0 8px' }}>
                   3. TIPOS DE COOKIES UTILIZADAS EN ESTE SITIO WEB
                 </h4>
-                <p style={{ margin: '0 0 8px' }}>En www.mercatum-shop.app se emplean las siguientes categorías de cookies:</p>
+                <p style={{ margin: '0 0 8px' }}>En www.beckenhogar.com se emplean las siguientes categorías de cookies:</p>
                 <ul style={{ margin: 0, paddingLeft: '20px' }}>
                   <li style={{ marginBottom: '6px' }}><strong>a) Cookies Técnicas y Estrictamente Necesarias:</strong> Indispensables para el funcionamiento correcto de la tienda online. Permiten la navegación fluida, la gestión de la cesta de compras y la comunicación de datos.</li>
                   <li style={{ marginBottom: '6px' }}><strong>b) Cookies de Preferencias o Personalización:</strong> Permiten recordar información para que el usuario acceda con características personalizadas (como idioma o moneda).</li>
@@ -471,7 +471,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   4. GESTIÓN Y CONFIGURACIÓN DEL CONSENTIMIENTO
                 </h4>
                 <p style={{ margin: 0 }}>
-                  Al acceder por primera vez a www.mercatum-shop.app, se muestra un banner informativo que permite aceptar todas las cookies, rechazar las cookies no esenciales o configurar de manera personalizada sus preferencias en cualquier momento.
+                  Al acceder por primera vez a www.beckenhogar.com, se muestra un banner informativo que permite aceptar todas las cookies, rechazar las cookies no esenciales o configurar de manera personalizada sus preferencias en cualquier momento.
                 </p>
               </div>
 
@@ -493,7 +493,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   6. DERECHOS Y PROTECCIÓN DE DATOS
                 </h4>
                 <p style={{ margin: 0 }}>
-                  Para obtener más información sobre el tratamiento de sus datos personales y el ejercicio de los derechos ARCO, consulte nuestro Aviso de Privacidad o contacte directamente a través de: <strong>contacto@mercatum-shop.app</strong>.
+                  Para obtener más información sobre el tratamiento de sus datos personales y el ejercicio de los derechos ARCO, consulte nuestro Aviso de Privacidad o contacte directamente a través de: <strong>contacto@beckenhogar.com</strong>.
                 </p>
               </div>
 
@@ -502,7 +502,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   7. ACTUALIZACIÓN DE LA POLÍTICA DE COOKIES
                 </h4>
                 <p style={{ margin: 0 }}>
-                  MERCATUM puede modificar la presente Política de Cookies en función de nuevas exigencias legislativas, reglamentarias o técnicas. Se recomienda revisar este documento periódicamente.
+                  BECKENHOGAR puede modificar la presente Política de Cookies en función de nuevas exigencias legislativas, reglamentarias o técnicas. Se recomienda revisar este documento periódicamente.
                 </p>
               </div>
             </div>
@@ -573,11 +573,11 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px', marginBottom: '20px' }}>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>NOMBRE COMERCIAL</strong>
-                    <span style={{ color: '#0f172a', fontWeight: '700' }}>MERCATUM</span>
+                    <span style={{ color: '#0f172a', fontWeight: '700' }}>BECKENHOGAR</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>SITIO WEB OFICIAL</strong>
-                    <span style={{ color: '#2563eb', fontWeight: '700' }}>www.mercatum-shop.app</span>
+                    <span style={{ color: '#2563eb', fontWeight: '700' }}>www.beckenhogar.com</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>DOMICILIO FISCAL</strong>
@@ -585,7 +585,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>CORREO ARCO &amp; CONTACTO</strong>
-                    <span style={{ color: '#0f172a', fontSize: '12px' }}>contacto@mercatum-shop.app</span>
+                    <span style={{ color: '#0f172a', fontSize: '12px' }}>contacto@beckenhogar.com</span>
                   </div>
                   <div style={{ background: '#ffffff', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                     <strong style={{ color: '#64748b', fontSize: '11px', display: 'block' }}>FECHA DE EMISIÓN</strong>
@@ -602,7 +602,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                     2. DECLARACIÓN DE CONFORMIDAD Y CUMPLIMIENTO LEGAL
                   </h4>
                   <p style={{ margin: '0 0 10px', fontSize: '13px' }}>
-                    Por medio del presente documento, se certifica que la plataforma digital MERCATUM ha suscrito y adoptado los protocolos normativos correspondientes a las operaciones comerciales en línea:
+                    Por medio del presente documento, se certifica que la plataforma digital BECKENHOGAR ha suscrito y adoptado los protocolos normativos correspondientes a las operaciones comerciales en línea:
                   </p>
                   <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '13px' }}>
                     <li style={{ marginBottom: '6px' }}>
@@ -622,7 +622,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                     3. CONSTANCIA DE VALIDEZ
                   </h4>
                   <p style={{ margin: 0, fontSize: '13px' }}>
-                    El titular del dominio www.mercatum-shop.app asume la titularidad de los servicios comercializados y la conformidad operativa frente a los usuarios.
+                    El titular del dominio www.beckenhogar.com asume la titularidad de los servicios comercializados y la conformidad operativa frente a los usuarios.
                   </p>
                 </div>
               </div>
@@ -653,7 +653,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   </div>
                 </div>
                 <div style={{ fontSize: '12px', color: '#64748b', marginTop: '10px' }}>
-                  Verificación del registro oficial: <a href="/legal/certificacion" target="_blank" rel="noopener noreferrer" style={{ color: '#2563eb', fontWeight: '600' }}>https://www.mercatum-shop.app/legal/certificacion</a>
+                  Verificación del registro oficial: <a href="/legal/certificacion" target="_blank" rel="noopener noreferrer" style={{ color: '#2563eb', fontWeight: '600' }}>https://www.beckenhogar.com/legal/certificacion</a>
                 </div>
               </div>
             </div>
@@ -697,7 +697,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
                   Qué hacer si recibe bienes no conformes:
                 </h4>
                 <ol style={{ margin: 0, paddingLeft: '20px', fontSize: '13px', color: '#334155' }}>
-                  <li style={{ marginBottom: '6px' }}><strong>Póngase en contacto con el vendedor:</strong> remita un correo a <code>contacto@mercatum-shop.app</code> notificando el problema.</li>
+                  <li style={{ marginBottom: '6px' }}><strong>Póngase en contacto con el vendedor:</strong> remita un correo a <code>contacto@beckenhogar.com</code> notificando el problema.</li>
                   <li><strong>Aporte pruebas de la compra:</strong> incluya un comprobante como el número de pedido, factura o justificante bancario.</li>
                 </ol>
               </div>
@@ -746,7 +746,7 @@ export default function AvisoLegalModal({ isOpen, onClose, initialTab = 0 }: Avi
           color: '#64748b'
         }}>
           <div>
-            © 2026 MERCATUM — Todos los derechos reservados.
+            © 2026 BECKENHOGAR — Todos los derechos reservados.
           </div>
           <button
             onClick={onClose}

@@ -4,16 +4,16 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Verificación de Registro Oficial y Certificación — MERCATUM',
+  title: 'Verificación de Registro Oficial y Certificación — BECKENHOGAR',
   description:
-    'Verificación oficial del Certificado de Operaciones Comerciales de MERCATUM (Expediente ES-MERC-2026-0929). Conformidad operativa, protección de datos y seguridad SSL.',
+    'Verificación oficial del Certificado de Operaciones Comerciales de BECKENHOGAR (Expediente ES-MERC-2026-0929). Conformidad operativa, protección de datos y seguridad SSL.',
 }
 
 const REGISTRATION_FIELDS = [
-  { label: 'NOMBRE COMERCIAL', value: 'MERCATUM', bold: true },
-  { label: 'SITIO WEB OFICIAL', value: 'www.mercatum-shop.app', highlight: true },
+  { label: 'NOMBRE COMERCIAL', value: 'BECKENHOGAR', bold: true },
+  { label: 'SITIO WEB OFICIAL', value: 'www.beckenhogar.com', highlight: true },
   { label: 'DOMICILIO FISCAL', value: 'Paseo de la Castellana, 28046 Madrid, España' },
-  { label: 'CORREO ARCO & CONTACTO', value: 'contacto@mercatum-shop.app' },
+  { label: 'CORREO ARCO & CONTACTO', value: 'contacto@beckenhogar.com' },
   { label: 'FECHA DE EMISIÓN', value: '29 de septiembre de 2026', bold: true },
   { label: 'FECHA DE VENCIMIENTO', value: '29 de septiembre de 2029', bold: true },
 ]
@@ -124,7 +124,7 @@ export default function CertificacionPage() {
                 </h2>
                 <p className="text-sm text-slate-700 leading-relaxed mb-3">
                   Por medio del presente registro público, se verifica que la plataforma digital{' '}
-                  <strong>MERCATUM</strong> cumple los protocolos normativos aplicables a las operaciones
+                  <strong>BECKENHOGAR</strong> cumple los protocolos normativos aplicables a las operaciones
                   comerciales en línea en España y la Unión Europea:
                 </p>
                 <ul className="space-y-2 text-sm text-slate-700 list-disc pl-5">
@@ -147,7 +147,7 @@ export default function CertificacionPage() {
               <div className="pt-3 border-t border-slate-200">
                 <h3 className="text-sm font-bold text-slate-900 mb-1">Constancia de Validez</h3>
                 <p className="text-sm text-slate-600">
-                  El titular del dominio <strong>www.mercatum-shop.app</strong> asume la titularidad de los
+                  El titular del dominio <strong>www.beckenhogar.com</strong> asume la titularidad de los
                   servicios comercializados y la conformidad operativa frente a los usuarios durante todo el
                   período de vigencia del certificado.
                 </p>
@@ -173,7 +173,7 @@ export default function CertificacionPage() {
               <p className="mt-4 text-xs text-slate-500 break-all">
                 URL de verificación oficial:{' '}
                 <span className="font-semibold text-blue-600">
-                  https://www.mercatum-shop.app/legal/certificacion
+                  https://www.beckenhogar.com/legal/certificacion
                 </span>
               </p>
             </div>

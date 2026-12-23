@@ -52,7 +52,7 @@ export function SantaHatSvg({ className = 'w-6 h-6' }: { className?: string }) {
 }
 
 /**
- * Cheerful Santa Claus (Papa Noel) mascot icon for the MERCATUM brand.
+ * Cheerful Santa Claus (Papa Noel) mascot icon for the BECKENHOGAR brand.
  */
 export function PapaNoelSvg({ className = 'w-7 h-7' }: { className?: string }) {
   return (
@@ -115,7 +115,7 @@ export function PapaNoelSvg({ className = 'w-7 h-7' }: { className?: string }) {
 }
 
 /**
- * Brand wordmark "MERCATUM" decorated with a Santa hat on the "M" and a Papa Noel icon.
+ * Brand wordmark "BECKENHOGAR" decorated with a Santa hat on the "M" and a Papa Noel icon.
  */
 export function ChristmasMercatumText({
   darkBg = false,
@@ -134,7 +134,7 @@ export function ChristmasMercatumText({
             darkBg ? 'text-white' : 'text-stone-950'
           }`}
         >
-          MERCATUM
+          BECKENHOGAR
         </span>
       </span>
       <span className="text-xs sm:text-sm leading-none" aria-hidden="true">
@@ -145,7 +145,7 @@ export function ChristmasMercatumText({
 }
 
 /**
- * Official MERCATUM image logo decorated with a Santa hat and Papa Noel badge.
+ * Official BECKENHOGAR image logo decorated with a Santa hat and Papa Noel badge.
  */
 export function ChristmasMercatumLogo({
   height = 40,
@@ -160,7 +160,7 @@ export function ChristmasMercatumLogo({
         <SantaHatSvg className="w-6 h-5 absolute -top-2.5 -left-2 -rotate-12 pointer-events-none z-10 drop-shadow-sm" />
         <img
           src="/logo.jpg"
-          alt="MERCATUM Logo Navidad"
+          alt="BECKENHOGAR Logo Navidad"
           style={{ height: `${height}px`, objectFit: 'contain' }}
           className="rounded-md shadow-sm"
         />
@@ -168,7 +168,7 @@ export function ChristmasMercatumLogo({
       <PapaNoelSvg className="w-7 h-7 sm:w-8 sm:h-8 shrink-0 drop-shadow-sm" />
       {showWordmark && (
         <span className="font-serif italic font-bold tracking-widest text-lg text-[#f4f0e9]">
-          MERCATUM
+          BECKENHOGAR
         </span>
       )}
     </span>

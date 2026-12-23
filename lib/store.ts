@@ -64,13 +64,13 @@ const STORAGE_KEYS = {
 }
 
 export const DEFAULT_SETTINGS: SiteSettings = {
-  siteName: 'MERCATUM',
-  announcement: 'MERCATUM — El Arte de Vivir · Compra electrodomésticos, cosméticos, muebles, aparatos electrónicos',
-  heroTitle: "MERCATUM — El Arte de Vivir",
+  siteName: 'BECKENHOGAR',
+  announcement: 'BECKENHOGAR — El Arte de Vivir · Compra electrodomésticos, cosméticos, muebles, aparatos electrónicos',
+  heroTitle: "BECKENHOGAR — El Arte de Vivir",
   heroSubtitle: "Compra electrodomésticos, cosméticos, muebles, aparatos electrónicos",
   contactPhone: '+34 691 34 98 40',
   contactAddress: 'Paseo de la Castellana, 28046 Madrid, España',
-  contactEmail: 'contacto@mercatum-shop.app',
+  contactEmail: 'contacto@beckenhogar.com',
   contactHours: 'Lunes a Viernes: 10:00 – 19:00 · Sábados: 10:00 – 17:00',
   bankName: 'SANTANDER',
   bankAccountHolder: 'JUAN JOSE VALLAVERDE',
@@ -307,7 +307,10 @@ export function getSiteSettings(): SiteSettings {
   if (!settings.contactPhone || settings.contactPhone.includes('910') || settings.contactPhone.includes('00 00 00')) {
     settings.contactPhone = DEFAULT_SETTINGS.contactPhone
   }
-  if (!settings.contactEmail || settings.contactEmail.includes('mercatum.fr') || !settings.contactEmail.includes('@mercatum-shop.app')) {
+  if (!settings.siteName || settings.siteName === 'MERCATUM') {
+    settings.siteName = DEFAULT_SETTINGS.siteName
+  }
+  if (!settings.contactEmail || settings.contactEmail.includes('mercatum.fr') || settings.contactEmail.includes('mercatum-shop.app')) {
     settings.contactEmail = DEFAULT_SETTINGS.contactEmail
   }
   return settings

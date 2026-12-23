@@ -144,7 +144,7 @@ export default function AdminPage() {
 
   // Settings state (incluant coordonnées bancaires et pixels)
   const [settings, setSettings] = useState<SiteSettings>({
-    siteName: 'MERCATUM',
+    siteName: 'BECKENHOGAR',
     announcement: '',
     heroTitle: '',
     heroSubtitle: '',
@@ -1260,7 +1260,7 @@ export default function AdminPage() {
             <span className="text-xl">✨</span>
             <div>
               <span className="font-serif text-lg tracking-wider font-semibold text-[#f4f0e9] group-hover:text-[#b8c8a6] transition">
-                {settings.siteName || 'MERCATUM'}
+                {settings.siteName || 'BECKENHOGAR'}
               </span>
               <span className="ml-2 text-xs bg-[#b8c8a6] text-[#1c221d] font-bold uppercase px-2 py-0.5 rounded tracking-wider">
                 Admin
@@ -3329,7 +3329,7 @@ export default function AdminPage() {
                       required
                       value={settings.bankAccountHolder || ''}
                       onChange={(e) => setSettings({ ...settings, bankAccountHolder: e.target.value })}
-                      placeholder="ex: MERCATUM SAS"
+                      placeholder="ex: BECKENHOGAR"
                       className="w-full px-3 py-2.5 border border-stone-300 rounded-lg text-sm bg-white focus:ring-2 focus:ring-[#b8c8a6] outline-none"
                     />
                   </div>

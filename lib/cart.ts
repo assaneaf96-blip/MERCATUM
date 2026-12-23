@@ -142,7 +142,7 @@ export function getCartConsolidatedProduct(): Product | null {
 
   return {
     id: `cart_${Date.now()}`,
-    name: `Cesta MERCATUM (${items.length} artículos): ${namesSummary.slice(0, 100)}${namesSummary.length > 100 ? '...' : ''}`,
+    name: `Cesta BECKENHOGAR (${items.length} artículos): ${namesSummary.slice(0, 100)}${namesSummary.length > 100 ? '...' : ''}`,
     category: 'Cesta de compra',
     type: `${items.length} artículos`,
     price: `${totalRaw.toFixed(2).replace('.', ',')} €`,

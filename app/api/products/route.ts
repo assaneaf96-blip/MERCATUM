@@ -323,7 +323,7 @@ async function seedDefaultProductsToSupabase() {
       const chunk = PRODUCTS.slice(i, i + batchSize).map((p) => ({
         id: String(p.id),
         name: String(p.name),
-        category: p.category || 'MERCATUM',
+        category: p.category || 'BECKENHOGAR',
         type: p.type || '',
         price: p.price || '0 €',
         raw_price: Number(p.rawPrice) || 0,

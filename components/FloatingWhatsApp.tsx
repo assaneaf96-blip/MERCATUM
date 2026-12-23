@@ -41,7 +41,7 @@ export default function FloatingWhatsApp() {
 
   const whatsappPhone = (contactPhone || '+34691349840').replace(/[^0-9]/g, '')
   const message = encodeURIComponent(
-    'Hola, me gustaría obtener más información sobre los productos de MERCATUM.'
+    'Hola, me gustaría obtener más información sobre los productos de BECKENHOGAR.'
   )
 
   return (

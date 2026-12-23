@@ -696,7 +696,7 @@ export default function BoutiquePage() {
             <div className="eci-product-grid">
               {displayedProducts.map((product, idx) => {
                 const isFavorite = favorites.has(product.id)
-                const brand = product.type || product.category || 'MERCATUM'
+                const brand = product.type || product.category || 'BECKENHOGAR'
                 const isAireAcondicionado =
                   product.category === 'Aire acondicionado' ||
                   (typeof product.category === 'string' && product.category.toLowerCase().includes('aire acondicionado'))

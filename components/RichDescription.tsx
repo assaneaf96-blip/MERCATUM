@@ -92,7 +92,7 @@ export default function RichDescription({ content, className = '' }: RichDescrip
             >
               <img
                 src={seg.src}
-                alt={seg.alt || 'Ilustración del producto MERCATUM'}
+                alt={seg.alt || 'Ilustración del producto BECKENHOGAR'}
                 className="w-full h-auto object-cover max-h-[500px] rounded-lg"
                 loading="lazy"
               />

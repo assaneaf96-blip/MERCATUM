@@ -77,7 +77,7 @@ export async function POST(req: NextRequest) {
       event_name: eventName,
       event_time: Math.floor(Date.now() / 1000),
       event_id: eventId || `ev_${Date.now()}_${Math.random().toString(36).substring(2, 8)}`,
-      event_source_url: eventSourceUrl || 'https://www.mercatum-shop.app',
+      event_source_url: eventSourceUrl || 'https://www.beckenhogar.com',
       action_source: 'website',
       user_data: hashedUserData,
       custom_data: {
