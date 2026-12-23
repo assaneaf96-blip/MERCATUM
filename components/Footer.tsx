@@ -51,7 +51,7 @@ export default function Footer() {
           <h4>Navegación</h4>
           <Link href="/">Inicio</Link>
           <Link href="/tienda">La Tienda</Link>
-          <Link href="/#histoire">Nuestra Filosofía</Link>
+          <Link href="/filosofia">Nuestra Filosofía</Link>
           <Link href="/#nouveautes">Novedades</Link>
         </div>
 

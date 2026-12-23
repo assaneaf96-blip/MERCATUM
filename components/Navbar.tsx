@@ -324,7 +324,7 @@ export default function Navbar({ cartCount, onOpenCart }: NavbarProps) {
                 La Tienda
               </Link>
               <Link
-                href="/#histoire"
+                href="/filosofia"
                 className="nav-link"
                 onClick={() => setMenuOpen(false)}
               >
@@ -489,7 +489,7 @@ export default function Navbar({ cartCount, onOpenCart }: NavbarProps) {
                   <span className="text-xs text-white/50">→</span>
                 </Link>
                 <Link
-                  href="/#histoire"
+                  href="/filosofia"
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-medium text-stone-200 hover:bg-white/10 hover:text-white transition"
                 >
