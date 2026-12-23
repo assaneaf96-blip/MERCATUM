@@ -69,7 +69,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   heroTitle: "BECKENHOGAR — El Arte de Vivir",
   heroSubtitle: "Compra electrodomésticos, cosméticos, muebles, aparatos electrónicos",
   contactPhone: '+34 691 34 98 40',
-  contactAddress: 'Paseo de la Castellana, 28046 Madrid, España',
+  contactAddress: 'Calle Ramón Luján, 91 - Loc Bj, 28026 Madrid, España',
   contactEmail: 'contacto@beckenhogar.com',
   contactHours: 'Lunes a Viernes: 10:00 – 19:00 · Sábados: 10:00 – 17:00',
   bankName: 'SANTANDER',
@@ -309,6 +309,9 @@ export function getSiteSettings(): SiteSettings {
   }
   if (!settings.siteName || settings.siteName === 'MERCATUM') {
     settings.siteName = DEFAULT_SETTINGS.siteName
+  }
+  if (!settings.contactAddress || settings.contactAddress.includes('Paseo de la Castellana')) {
+    settings.contactAddress = DEFAULT_SETTINGS.contactAddress
   }
   if (!settings.contactEmail || settings.contactEmail.includes('mercatum.fr') || settings.contactEmail.includes('mercatum-shop.app')) {
     settings.contactEmail = DEFAULT_SETTINGS.contactEmail
