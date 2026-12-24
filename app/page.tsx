@@ -659,6 +659,16 @@ export default function HomePage() {
   const [isMuted, setIsMuted] = useState(true)
   const [showScrollTop, setShowScrollTop] = useState(false)
   const [visibleNovedades, setVisibleNovedades] = useState(4)
+  const [favorites, setFavorites] = useState<Set<string>>(() => new Set())
+
+  const toggleFavorite = (id: string) => {
+    setFavorites((prev) => {
+      const next = new Set(prev)
+      if (next.has(id)) next.delete(id)
+      else next.add(id)
+      return next
+    })
+  }
   const catCarouselRef = useRef<HTMLDivElement>(null)
 
   const scrollCatCarousel = (direction: 'left' | 'right') => {
@@ -1514,58 +1524,95 @@ export default function HomePage() {
         </div>
 
         {/* Grille verticale 4 produits par rangée */}
-        <div className="novedades-grid-wrapper">
-          <div className="novedades-products-track">
-            {noveltyItems.slice(0, visibleNovedades).map(({ product, customLabel }, nIdx) => (
-              <article key={product.id} className="novedades-product-card">
-                <Link href={`/produit/${product.id}`} className="block" style={{ cursor: 'pointer' }}>
-                  <ProductMediaCarousel
-                    media={product.media}
-                    images={product.images}
-                    fallbackImage={product.image}
-                    alt={product.name}
-                    aspectRatio="16 / 11"
-                    priority={nIdx < 4}
-                    className="rounded-lg mb-3"
-                  />
-                </Link>
-                <div className="novedades-card-body">
-                  <p className="eyebrow" style={{ marginBottom: '6px' }}>{customLabel}</p>
-                  <h3 className="novedades-card-title">
-                    <Link href={`/produit/${product.id}`} style={{ color: 'inherit', textDecoration: 'none' }}>
+        <div className="eci-product-grid">
+          {noveltyItems.slice(0, visibleNovedades).map(({ product, customLabel }, nIdx) => {
+            const isFavorite = favorites.has(product.id)
+            const brand = product.type || product.category || 'BECKENHOGAR'
+            const isAireAcondicionado =
+              product.category === 'Aire acondicionado' ||
+              (typeof product.category === 'string' &&
+                product.category.toLowerCase().includes('aire acondicionado'))
+
+            return (
+              <article className="eci-product-card" key={product.id}>
+                {/* Conteneur Image avec favori et tag */}
+                <div className="eci-image-container">
+                  <Link href={`/produit/${product.id}`} className="block relative w-full h-full" style={{ cursor: 'pointer' }}>
+                    <ProductMediaCarousel
+                      media={product.media}
+                      images={product.images}
+                      fallbackImage={product.image}
+                      alt={product.name}
+                      aspectRatio="1 / 1"
+                      className="w-full h-full"
+                      priority={nIdx < 4}
+                      showArrows={!isAireAcondicionado}
+                      showDots={!isAireAcondicionado}
+                    />
+                  </Link>
+
+                  <button
+                    type="button"
+                    className={`eci-wishlist-btn ${isFavorite ? 'active' : ''}`}
+                    onClick={(e) => {
+                      e.preventDefault()
+                      e.stopPropagation()
+                      toggleFavorite(product.id)
+                    }}
+                    aria-label="Añadir a favoritos"
+                    title={isFavorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
+                  >
+                    {isFavorite ? '❤️' : '♡'}
+                  </button>
+
+                  {(product.tag || customLabel) && (
+                    <div className="eci-tag-badge">
+                      {product.tag || customLabel}
+                    </div>
+                  )}
+                </div>
+
+                {/* Informations produit */}
+                <div className="eci-card-info">
+                  <div className="eci-brand" title={brand}>
+                    {brand}
+                  </div>
+
+                  <h3 className="eci-title">
+                    <Link href={`/produit/${product.id}`} title={product.name}>
                       {product.name}
                     </Link>
                   </h3>
-                  <p className="novedades-card-desc">
-                    {stripImagesFromDescription(product.type || product.description)}
-                  </p>
-                  <div style={{ marginTop: 'auto', paddingTop: '10px' }}>
-                    <div style={{ marginBottom: '0.6rem' }}>
-                      <strong className="product-price-tag">{product.price}</strong>
-                    </div>
-                    <div style={{ display: 'flex', gap: '8px' }}>
-                      <Link
-                        href={`/produit/${product.id}`}
-                        className="buy-now-card-btn"
-                        style={{ textAlign: 'center', flex: 1, background: 'var(--foreground)', color: 'var(--background)', whiteSpace: 'nowrap' }}
-                      >
-                        Comprar ahora ⚡
-                      </Link>
-                      <button
-                        type="button"
-                        className="add-cart-outline-btn"
-                        onClick={() => handleAddToCart(product)}
-                        style={{ padding: '8px 12px', whiteSpace: 'nowrap' }}
-                        title="Añadir a la cesta"
-                      >
-                        🛒 Cesta +
-                      </button>
-                    </div>
+
+                  <div className="eci-price-row">
+                    <strong className="eci-price">{product.price}</strong>
+                  </div>
+
+                  <div className="eci-promo-line">
+                    Días de Oferta · 20% de regalo*
+                  </div>
+
+                  <div className="eci-shipping-line">
+                    → Envío rápido
+                  </div>
+
+                  <div className="eci-rating-line">
+                    <span className="eci-stars">★★★★★</span>
+                    <span className="eci-reviews-count">({product.reviewsCount || 1})</span>
                   </div>
                 </div>
+
+                <button
+                  type="button"
+                  className="eci-add-to-cart-btn"
+                  onClick={() => handleAddToCart(product)}
+                  aria-label={`Añadir ${product.name} a la cesta`}
+                >
+                  Añadir
+                </button>
               </article>
-            ))}
-          </div>
+            )
+          })}
         </div>
 
         {noveltyItems.length > 4 && (
