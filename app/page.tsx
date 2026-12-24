@@ -658,6 +658,7 @@ export default function HomePage() {
   const [excelenciaSlideIdx, setExcelenciaSlideIdx] = useState(0)
   const [isMuted, setIsMuted] = useState(true)
   const [showScrollTop, setShowScrollTop] = useState(false)
+  const [visibleNovedades, setVisibleNovedades] = useState(4)
   const catCarouselRef = useRef<HTMLDivElement>(null)
 
   const scrollCatCarousel = (direction: 'left' | 'right') => {
@@ -1515,7 +1516,7 @@ export default function HomePage() {
         {/* Grille verticale 4 produits par rangée */}
         <div className="novedades-grid-wrapper">
           <div className="novedades-products-track">
-            {noveltyItems.map(({ product, customLabel }, nIdx) => (
+            {noveltyItems.slice(0, visibleNovedades).map(({ product, customLabel }, nIdx) => (
               <article key={product.id} className="novedades-product-card">
                 <Link href={`/produit/${product.id}`} className="block" style={{ cursor: 'pointer' }}>
                   <ProductMediaCarousel
@@ -1566,6 +1567,32 @@ export default function HomePage() {
             ))}
           </div>
         </div>
+
+        {noveltyItems.length > 4 && (
+          <div className="mt-8 flex flex-col items-center gap-2.5">
+            <p className="text-xs text-stone-500">
+              Mostrando <strong>{Math.min(visibleNovedades, noveltyItems.length)}</strong> de{' '}
+              <strong>{noveltyItems.length}</strong> novedades
+            </p>
+            {visibleNovedades < noveltyItems.length ? (
+              <button
+                type="button"
+                onClick={() => setVisibleNovedades((prev) => prev + 4)}
+                className="px-7 py-2.5 bg-[#1c221d] text-[#f4f0e9] rounded-xl text-xs font-bold uppercase tracking-wider hover:bg-stone-800 active:scale-95 transition-all shadow-md hover:shadow-lg cursor-pointer border-0"
+              >
+                Ver más ({Math.min(4, noveltyItems.length - visibleNovedades)} más) ↓
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setVisibleNovedades(4)}
+                className="px-6 py-2 bg-white text-stone-800 border border-stone-300 rounded-xl text-xs font-bold uppercase tracking-wider hover:bg-stone-100 active:scale-95 transition-all cursor-pointer"
+              >
+                Ver menos ↑
+              </button>
+            )}
+          </div>
+        )}
       </section>
 
       {/* Newsletter */}
