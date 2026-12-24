@@ -21161,5 +21161,27 @@
       }
     ],
     "description": "DJI Inspire 3\nDominar lo invisible\nEn la cima de la cinematografía aérea, DJI Inspire 3 ofrece una eficiencia de flujo de trabajo, un lenguaje de cámara y una libertad creativa sin precedentes. Este dron con cámara 8K todo en uno permite a los cineastas profesionales maximizar el potencial de cualquier toma y dominar lo invisible.\n\nDefinición de potencia y rendimiento\nDiseño elegante e integrado\nInspire 3 es un dron con cámara profesional que adopta un nuevo y fluido diseño que tiene plenamente en cuenta la aerodinámica para reducir la resistencia al aire.\n\nLa velocidad máxima de inmersión ha aumentado de los 9 m/s del Inspire 2 a 10 m/s, mientras que la velocidad de ascenso/descenso vertical ha aumentado de 6 m/s y 4 m/s a 8 m/s. [1]\n\nSu potente maniobrabilidad ofrece un control preciso y sensible y un tiempo de vuelo ampliado de hasta 28 minutos. [2]\n\nLa cámara FPV, los sensores visuales, las antenas de posicionamiento y la ranura para tarjetas de almacenamiento adoptan diseños que se integran a la perfección en el fuselaje para ofrecer un aspecto minimalista y una estética industrial moderna.\n\nHeredando la clásica configuración transformable de la serie Inspire, el Inspire 3 utiliza un diseño totalmente nuevo que admite estructuras Pan y Tilt Boost de 360°. Cuando el tren de aterrizaje está bajado, el cardán admite tomas en ángulo ascendente de 80° sin obstrucciones [3], lo que permite a los directores de fotografía capturar tomas sorprendentemente innovadoras.\n\nAumento de la inclinación | 360° Pan | Modo viaje\nDesde el diseño exterior hasta la estructura interna, cada detalle del Inspire 3 ha sido cuidadosamente considerado y optimizado.\n\nInteligencia espacial más allá de las fronteras\nSistema de vuelo de precisión de alta movilidad\nPosicionamiento RTK al centímetro\nInspire 3 integra la tecnología de posicionamiento RTK de alta precisión utilizada en sectores como la arquitectura y la topografía para ofrecer una precisión a nivel centimétrico. [4] En comparación con el posicionamiento tradicional a nivel de metros de los Sistemas Globales de Navegación por Satélite (GNSS), RTK no sólo hace que el vuelo sea más estable, sino que también hace que la planificación de la ruta de vuelo sea más precisa, mejorando significativamente la eficiencia creativa.\n\nLas antenas RTK se han integrado en el fuselaje con un nuevo diseño cerámico apilado, que permite tres tipos de GNSS (GPS, BeiDou y Galileo) y ofrece posicionamiento de doble frecuencia hasta el nivel centimétrico. Activando una red RTK [5] o configurando una estación móvil D-RTK 2, [6] los usuarios pueden lograr un posicionamiento de gran precisión sin necesidad de montar ningún módulo adicional.\n\nRed RTK personalizada\nEstación base RTK\nUtiliza RTK de red personalizado directamente en áreas cubiertas por RTK. Solo tienes que habilitar el acceso a Internet en DJI RC Plus y conectarte a un servidor NTRIP para que Inspire 3 reciba datos completos para un posicionamiento rápido y preciso. In environments without network RTK coverage, the RTK function can be used by setting up a D-RTK 2 Mobile Station. Then, Inspire 3 can receive comprehensive data from the mobile station for accurate positioning.\n\nOrientación de doble antena\nTanto la parte delantera como la trasera del Inspire 3 incorporan una antena cerámica apilada, que proporciona una potente capacidad antiinterferencias magnéticas para mejorar aún más la precisión y la seguridad del vuelo.\n\nUGS: 8763"
+  },
+  {
+    "id": "dji-ronin-4d-8k",
+    "name": "DJI Ronin 4D-8K",
+    "category": "Drones",
+    "type": "Drones · UGS: 246413",
+    "price": "5 860,00 €",
+    "rawPrice": 5860,
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviewsCount": 1,
+    "image": "/uploads/drones/dji-ronin-4d-8k-1.jpg",
+    "images": [
+      "/uploads/drones/dji-ronin-4d-8k-1.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/drones/dji-ronin-4d-8k-1.jpg",
+        "type": "image"
+      }
+    ],
+    "description": "DJI Ronin 4D-8K\n8K/60 fps y 4K/120 fps en fotograma completo\nLa Zenmuse X9 admite grabación interna de vídeo en Apple ProRes RAW, ProRes 4444 XQ, ProRes 422 HQ, ProRes 422 LT y H.264, y grabación de vídeo de fotograma completo en hasta 8K/60 fps and 4K/120 fps. También es compatible con el flujo de trabajo ACES.\n\nLa X9-8K usa por defecto EI 320/1600. Con la expansión del rango dinámico activada, la X9-8K puede admitir EI 800/4000, mientras que la X9-6K admite EI 800/5000, lo que le permite capturar vídeos con exquisitos detalles y mínimo ruido.\n\nLa X9 cuenta con filtros ND físicos de 9 pasos integrados (de ND 2 a ND 512, o de ND 0.3 a ND 2.7) que pueden cambiarse de forma fácil y rápida gracias a un sistema interno motorizado.\nLa X9 es compatible con la montura DL de DJI y con monturas Leica L, Leica M, Sony E, ARRI PL, etc. Los objetivos compatibles con estas monturas también se pueden usar con la X9.\n\nCon el sistema de enfoque LiDAR y el motor de enfoque, el enfoque automático está disponible incluso en objetivos manuales.\n\nEl eje Z elimina de forma eficaz el temblor vertical de la cámara y funciona con sensores visuales y ActiveTrack Pro, para que puedas crear vídeos fluidos y estables sin esfuerzo.\n\nUGS: 246413"
   }
 ]
