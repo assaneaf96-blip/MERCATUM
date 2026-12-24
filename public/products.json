@@ -1,5 +1,266 @@
 [
   {
+    "id": "zotac-geforce-rtx-3090-trinity-oc2",
+    "name": "Zotac Geforce RTX 3090 Trinity oc2",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "RTX 3090: lista para jugar en 8K La RTX 3090 es la tarjeta gráfica más potente de la última serie RTX 3000 de NVIDIA. La Zotac GeForce RTX 3090 TRINITY OC ofrece un rendimiento extremo gracias a Ampere, una arquitectura RTX de segunda generación que aporta su cuota de optimizaciones a las tecnologías ray. tracing y DLSS para lograr una inmersión aún mayor y una alta velocidad de fotogramas.  UGS : 1925",
+    "price": "1514,00 €",
+    "raw_price": 1514,
+    "image": "/api/product-image?id=zotac-geforce-rtx-3090-trinity-oc2&index=0",
+    "tag": "Oferta!",
+    "rating": 5,
+    "reviews_count": 3,
+    "images": [
+      "/api/product-image?id=zotac-geforce-rtx-3090-trinity-oc2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=zotac-geforce-rtx-3090-trinity-oc2&index=0",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 1514
+  },
+  {
+    "id": "zotac-geforce-rtx-3090-arcticstorm-2",
+    "name": "Zotac Geforce RTX 3090 Arcticstorm-2",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "UGS : 9612 RTX 3090: lista para jugar en 8K La RTX 3090 es la tarjeta gráfica más potente de la última serie RTX 3000 de NVIDIA. La Zotac GeForce RTX 3090 AMP Core HOLO ofrece un rendimiento extremo gracias a Ampere, una arquitectura RTX de segunda generación que aporta su cuota de optimizaciones a las tecnologías de trazado de rayos y DLSS para lograr una inmersión aún mayor y una alta velocidad de fotogramas.",
+    "price": "1235,00 €",
+    "raw_price": 1235,
+    "image": "/api/product-image?id=zotac-geforce-rtx-3090-arcticstorm-2&index=0",
+    "tag": "Oferta",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/api/product-image?id=zotac-geforce-rtx-3090-arcticstorm-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=zotac-geforce-rtx-3090-arcticstorm-2&index=0",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 1235
+  },
+  {
+    "id": "zotac-geforce-rtx-3090-amp-extreme-holo",
+    "name": "Zotac Geforce RTX 3090 Amp Extreme Holo",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "RTX 3090: lista para jugar en 8K La RTX 3090 es la tarjeta gráfica más potente de la última serie RTX 3000 de NVIDIA. La Zotac GeForce RTX 3090 AMP Core HOLO ofrece un rendimiento extremo gracias a Ampere, una arquitectura RTX de segunda generación que aporta su cuota de optimizaciones a las tecnologías de trazado de rayos y DLSS para lograr una inmersión aún mayor y una alta velocidad de fotogramas. UGS : 626965",
+    "price": "1760,00 €",
+    "raw_price": 1760,
+    "image": "/api/product-image?id=zotac-geforce-rtx-3090-amp-extreme-holo&index=0",
+    "tag": "Oferta",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/api/product-image?id=zotac-geforce-rtx-3090-amp-extreme-holo&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=zotac-geforce-rtx-3090-amp-extreme-holo&index=0",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 1760
+  },
+  {
+    "id": "zotac-geforce-rtx-3090-amp-core-holo",
+    "name": "Zotac Geforce RTX 3090 Amp Core holo",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "RTX 3090: lista para jugar en 8K La RTX 3090 es la tarjeta gráfica más potente de la última serie RTX 3000 de NVIDIA. La Zotac GeForce RTX 3090 AMP Core HOLO ofrece un rendimiento extremo gracias a Ampere, una arquitectura RTX de segunda generación que aporta su cuota de optimizaciones a las tecnologías de trazado de rayos y DLSS para lograr una inmersión aún mayor y una alta velocidad de fotogramas. UGS : 9839",
+    "price": "1050,00 €",
+    "raw_price": 1050,
+    "image": "/api/product-image?id=zotac-geforce-rtx-3090-amp-core-holo&index=0",
+    "tag": "Oferta",
+    "rating": 5,
+    "reviews_count": 16,
+    "images": [
+      "/api/product-image?id=zotac-geforce-rtx-3090-amp-core-holo&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=zotac-geforce-rtx-3090-amp-core-holo&index=0",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 1050
+  },
+  {
+    "id": "zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3",
+    "name": "Zotac Gaming RTX 4080 Super Trinity Black 16GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Características de Zotac Gaming RTX 4080 Super Trinity Black  La ZOTAC GAMING GeForce RTX 4080 SUPER Trinity Black 16GB GDDR6X fusiona un diseño aerodinámico con el poder innovador de la arquitectura NVIDIA y DLSS 3.5. Experimenta un rendimiento de vanguardia respaldado por el avanzado sistema de refrigeración IceStorm 2.0. Resaltando características como FREEZE Fan Stop, control activo de ventiladores y una cautivadora iluminación RGB SPECTRA, la Trinity Black deslumbra con su rendimiento excepcional en los títulos más recientes. ¡Sumérgete en la excelencia gráfica y en una experiencia de juego inigualable!  UGS : 61554",
+    "price": "650,00 €",
+    "raw_price": 650,
+    "image": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=0",
+    "tag": "Oferta!",
+    "rating": 5,
+    "reviews_count": 10,
+    "images": [
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=0",
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=1",
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=2",
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=3",
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=4",
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=5",
+      "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=6"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=5",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=zotac-gaming-rtx-4080-super-trinity-black-16gb-gddr6x-dlss3&index=6",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 650
+  },
+  {
+    "id": "pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3",
+    "name": "PNY GeForce RTX 4070 Ti Super VERTO OC 16GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "La tarjeta gráfica PNY GeForce RTX 4070 Ti Super VERTO OC 16GB GDDR6X DLSS3 ofrece un rendimiento y velocidad supercargados para gamers y creadores. Impulsada por la arquitectura ultraeficiente NVIDIA Ada Lovelace, esta GPU proporciona un salto cuántico en rendimiento y gráficos potenciados por IA. Con hasta 16GB de memoria G6X superrápida, experimenta mundos virtuales realistas con trazado de rayos y juegos de ultra alta FPS con la menor latencia.  La arquitectura NVIDIA Ada Lovelace incluye Multiprocesadores de Transmisión de nueva generación, núcleos de Trazado de Rayos de tercera generación y núcleos Tensor de cuarta generación, construidos en un nuevo proceso personalizado TSMC 4N, ofreciendo trazado de rayos rápido y nuevas formas de creación. Mejora tu PC con esta GPU y disfruta del rendimiento acelerado por IA de DLSS 3 y una mayor eficiencia en tus procesos creativos. UGS : 656557",
+    "price": "475,00 €",
+    "raw_price": 475,
+    "image": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=0",
+    "tag": "Oferta!",
+    "rating": 5,
+    "reviews_count": 21,
+    "images": [
+      "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=0",
+      "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=1",
+      "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=2",
+      "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=3",
+      "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=4",
+      "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=5"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=pny-geforce-rtx-4070-ti-super-verto-oc-16gb-gddr6x-dlss3&index=5",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 475
+  },
+  {
+    "id": "palit-geforce-rtx-3060-dual-oc",
+    "name": "Palit Geforce RTX 3060 Dual Oc",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Reproducción a 1080p, compatible con RTX y DLSS La Palit GeForce RTX 3060 Dual OC se une a la serie RTX 3000 de tarjetas gráficas con arquitectura NVIDIA Ampere. Las tarjetas RTX de segunda generación vienen con su propio conjunto de optimizaciones, y la RTX 3060 incluso se permite el lujo de contar con 12 GB de memoria GDDR6 (más que la 3060 Ti), pero en un bus de memoria más pequeño y, por tanto, con un ancho de banda menor. Por último, sus 3584 núcleos CUDA y sus núcleos RT y Tensor te permitirán aprovechar al máximo las últimas tecnologías RTX y DLSS.      UGS : 816699",
+    "price": "350,00 €",
+    "raw_price": 350,
+    "image": "/api/product-image?id=palit-geforce-rtx-3060-dual-oc&index=0",
+    "tag": "Oferta!",
+    "rating": 5,
+    "reviews_count": 19,
+    "images": [
+      "/api/product-image?id=palit-geforce-rtx-3060-dual-oc&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=palit-geforce-rtx-3060-dual-oc&index=0",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 350
+  },
+  {
+    "id": "msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3",
+    "name": "MSI RTX 4080 Super Gaming X Slim White 16GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "UGS : 793284  Adéntrate en una nueva dimensión de juego con la MSI RTX 4080 Super Gaming X Slim White 16GB GDDR6X DLSS3. Parte de la serie GAMING X SLIM, esta tarjeta redefine el rendimiento en espacios compactos. Su sistema de refrigeración TRI FROZR 3, con características como TORX FAN 5.0, Core Pipe y Airflow Control, garantiza un rendimiento eficiente en un diseño delgado. Disfruta de una experiencia gaming silenciosa gracias a rodamientos de bolas dobles, tecnología Zero Frozr y un soporte adicional para la estabilidad. Descubre el futuro del gaming con este componente innovador que desafía las expectativas.",
+    "price": "615,00 €",
+    "raw_price": 615,
+    "image": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=0",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 11,
+    "images": [
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=0",
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=1",
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=2",
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=3",
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=4",
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=5",
+      "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=6"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=5",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=msi-rtx-4080-super-gaming-x-slim-white-16gb-gddr6x-dlss3&index=6",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 615
+  },
+  {
     "id": "nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb",
     "name": "NVIDIA Tesla M10 – procesador de cálculo – 4 GPU – Tesla M10 – 32 GB",
     "category": "TARJETAS GRÁFICAS",
