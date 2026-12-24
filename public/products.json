@@ -1,5 +1,27 @@
 [
   {
+    "id": "msi-geforce-rtx-4070-ventus-3x-oc-12gb-gddr6x-dlss3",
+    "name": "MSI GeForce RTX 4070 VENTUS 3X OC 12GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Extreme Performance: 2520 MHz (MSI Center) · Boost: 2505 MHz · 21 Gbps · 12GB GDDR6X · DisplayPort x 3 (v1.4a) · HDMI 2.1a x 1 (4K@120Hz / 8K@60Hz HDR) · TORX Fan 4.0 · Core Pipe · Zero Frozr · Consumo: 200W (1x 8-pin) · 308 x 120 x 43 mm. UGS: 972745",
+    "price": "285,00 €",
+    "raw_price": 285,
+    "image": "/uploads/tarjetas-graficas/msi-geforce-rtx-4070-ventus-3x-oc-12gb-gddr6x-dlss3_1.webp",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/msi-geforce-rtx-4070-ventus-3x-oc-12gb-gddr6x-dlss3_1.webp"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/msi-geforce-rtx-4070-ventus-3x-oc-12gb-gddr6x-dlss3_1.webp",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 285
+  },
+  {
     "id": "gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3",
     "name": "Gigabyte RTX 4090 Aero OC 24GB GDDR6X DLSS3",
     "category": "TARJETAS GRÁFICAS",
