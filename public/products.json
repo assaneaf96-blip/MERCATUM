@@ -1,5 +1,27 @@
 [
   {
+    "id": "asus-geforce-rtx-3060-dual-lhr",
+    "name": "Asus Geforce RTX 3060",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Reproducción a 1080p, compatible con RTX y DLSS. La Asus GeForce RTX 3060 DUAL LHR se une a la serie RTX 3000 de tarjetas gráficas con arquitectura NVIDIA Ampere. Las tarjetas RTX de segunda generación vienen con su propio conjunto de optimizaciones, y la RTX 3060 incluso se permite el lujo de contar con 12 GB de memoria GDDR6 (más que la 3060 Ti) pero en un bus de memoria más pequeño y, por tanto, con un ancho de banda menor. Por último, sus 3584 núcleos CUDA y sus núcleos RT y Tensor te permitirán aprovechar al máximo las últimas tecnologías RTX y DLSS. UGS: 2443",
+    "price": "250,00 €",
+    "raw_price": 250,
+    "image": "/uploads/tarjetas-graficas/asus-geforce-rtx-3060-dual-lhr_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/asus-geforce-rtx-3060-dual-lhr_1.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/asus-geforce-rtx-3060-dual-lhr_1.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 250
+  },
+  {
     "id": "asus-geforce-rtx-3060",
     "name": "Asus Geforce RTX 3060",
     "category": "TARJETAS GRÁFICAS",
