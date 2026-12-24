@@ -1,5 +1,203 @@
 [
   {
+    "id": "gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3",
+    "name": "Gigabyte RTX 4090 Aero OC 24GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "UGS : 6555638  La tarjeta gráfica Gigabyte RTX 4090 Aero OC 24GB GDDR6X DLSS3 presenta la arquitectura Ada Lovelace de NVIDIA, ofreciendo hasta 2 veces más rendimiento y eficiencia energética. Equipada con la 4.ª generación de Tensor Cores, proporciona hasta 4 veces más rendimiento con DLSS 3 en comparación con el renderizado por fuerza bruta, y la 3.ª generación de RT Cores brinda hasta 2 veces más rendimiento en el trazado de rayos. Ésta tarjeta GeForce RTX 4090, cuenta con 24GB de memoria GDDR6X con interfaz de memoria de 384 bits. Su sistema de refrigeración WINDFORCE presenta tres ventiladores únicos de cuchilla de 110 mm, giro alternado, 10 tubos de calor compuestos de cobre, una gran cámara de vapor en contacto directo con la GPU, ventiladores activos 3D y refrigeración de pantalla para una disipación eficiente del calor.  Características adicionales incluyen giro alternado para reducir la turbulencia de los ventiladores adyacentes, ventiladores activos 3D para una refrigeración semipasiva, tecnología de lubricante nano de grafeno para una vida útil extendida del ventilador y mejor rendimiento acústico, y un diseño de PCB amigable que elimina protuberancias afiladas para facilitar la construcción. Además, cuenta con iluminación RGB Fusion personalizable con 16.7 millones de opciones de color y varios efectos de iluminación, junto con respaldo metálico de protección, soporte anti-sag y una garantía de 4 años (registro en línea requerido).",
+    "price": "1150,00 €",
+    "raw_price": 1150,
+    "image": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=0",
+    "tag": "Promos",
+    "rating": 5,
+    "reviews_count": 3,
+    "images": [
+      "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=0",
+      "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=1",
+      "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=2",
+      "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=3",
+      "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=4",
+      "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=5"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3&index=5",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 1150
+  },
+  {
+    "id": "gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3",
+    "name": "Gigabyte RTX 4070 Gaming OC v2 12GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "UGS : 267246 Características de Gigabyte RTX 4070 Gaming OC v2 12GB GDDR6X DLSS3  La Gigabyte RTX 4070 Gaming OC v2 12GB GDDR6X DLSS3 es la elección definitiva para jugadores y creadores de contenido que buscan un rendimiento excepcional. Equipada con la arquitectura NVIDIA Ada Lovelace, ofrece un salto impresionante en rendimiento y gráficos, respaldado por tecnología de IA para mundos virtuales realistas con trazado de rayos y altos FPS. Con núcleos RT de 3ª generación, experimentarás detalles espectaculares en universos virtuales. El DLSS 3, con Tensor Cores de 4ª generación, utiliza la IA para aumentar drásticamente el rendimiento, mientras que NVIDIA Reflex proporciona la menor latencia y la mejor capacidad de respuesta para una ventaja competitiva. Con la RTX 4070 Gaming OC v2, sumérgete en nuevas formas de crear contenido y experimenta un rendimiento sin igual en tus juegos favoritos.",
+    "price": "350,00 €",
+    "raw_price": 350,
+    "image": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=0",
+    "tag": "Promos ",
+    "rating": 5,
+    "reviews_count": 16,
+    "images": [
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=0",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=1",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=2",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=3",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=4",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=5",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=6",
+      "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=7"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=5",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=6",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4070-gaming-oc-v2-12gb-gddr6x-dlss3&index=7",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 350
+  },
+  {
+    "id": "gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3",
+    "name": "Gigabyte RTX 4060 Ti WindForce OC 16GB GDDR6 DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "La Gigabyte GeForce RTX 4060 Ti WINDFORCE OC 16G ofrece un rendimiento potente con NVIDIA DLSS 3 y la arquitectura Ada Lovelace para trazado de rayos. Con 16GB de memoria GDDR6, su sistema de refrigeración WINDFORCE con ventiladores únicos, tubos de calor y pantalla de enfriamiento garantiza una disipación eficiente del calor. La placa trasera de metal proporciona protección estructural. Su diseño, con producción automatizada, asegura calidad y seguridad durante la construcción del sistema. Una solución robusta y eficaz para experiencias de juego avanzadas. UGS : 4898",
+    "price": "305,00 €",
+    "raw_price": 305,
+    "image": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=0",
+    "tag": "Promos ",
+    "rating": 5,
+    "reviews_count": 11,
+    "images": [
+      "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=0",
+      "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=1",
+      "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=2",
+      "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=3",
+      "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=4",
+      "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=5"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=gigabyte-rtx-4060-ti-windforce-oc-16gb-gddr6-dlss3&index=5",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 305
+  },
+  {
+    "id": "asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x",
+    "name": "ASUS TUF Gaming GeForce RTX 3060 Ti OC Edition 8GB GDDR6X",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Características:  Multiprocesadores NVIDIA Ampere Streaming: los componentes básicos de las GPU más rápidas y eficientes del mundo, el nuevo Ampere SM ofrece el doble de rendimiento que el FP32 y una eficiencia energética mejorada. Núcleos RT de 2.ª generación: experimente el doble de rendimiento que los núcleos RT de 1.ª generación, además de RT y sombreado simultáneos para un nivel completamente nuevo de rendimiento de trazado de rayos. Núcleos tensoriales de tercera generación: obtenga hasta el doble de rendimiento con escasez estructural y algoritmos de IA avanzados como DLSS. Estos núcleos brindan un impulso masivo en el rendimiento del juego y capacidades de IA completamente nuevas. Edición OC: reloj Boost 1785 MHz (modo OC)/ 1755 MHz (modo predeterminado) El diseño del ventilador de tecnología axial se ha ajustado recientemente con una dirección del ventilador central invertida para reducir las turbulencias. Los rodamientos de doble bola en ventilador pueden durar hasta el doble que los diseños de rodamientos de manguito. Los condensadores de grado militar y otros componentes TUF mejoran la durabilidad y el rendimiento. GPU Tweak III proporciona ajustes de rendimiento intuitivos, controles térmicos y monitoreo del sistema. Especificaciones:  Procesador CUDA: Si Núcleos CUDA: 4864 Familia de procesadores de gráficos: NVIDIA Procesador gráfico: GeForce RTX 3060 Ti Aumento de la velocidad de reloj del procesador: 1755 MHz Velocidad de aceleración del reloj del procesador (modo OC): 1785 MHz Máxima resolución: 7680 x 4320 Pixeles Soporte para proceso paralelo: No compatible Máximas pantallas por tarjeta de video: 4 Memoria Capacidad memoria de adaptador gráfico: 8 GB Tipo de memoria de adaptador gráfico: GDDR6X Ancho de datos: 256 bit Velocidad de transferencia de datos: 19 Gbit/s Puertos e Interfaces Tipo de interfaz: PCI Express 4.0 Número de puertos HDMI: 2 Versión HDMI: 2.1 Cantidad de DisplayPorts: 3 Versión de DisplayPort: 1.4a Desempeño Sintonizador de TV integrado: No Versión DirectX: 12.0 Versión OpenGL: 4.6 HDCP: Si Dual Link DVI: No NVIDIA G-SYNC: Si NVIDIA Ansel: Si Diseño Tipo de enfriamiento: Activo Tecnología de enfriamiento: ASUS Axial-tech Número de ventiladores: 3 Ventilador(es) Factor de forma: Full-Height/Full-Length (FH/FL) Número de ranuras: 2,7 Iluminación: Si Iluminación de color: Multi Color del producto: Negro Control de energía Suministro de energía al sistema mínimo: 750 W Conectores de energia suplementario: 2x 8-pin Peso y dimensiones Peso: 1,35 kg Profundidad: 302 mm Altura: 142 mm Ancho: 54 mm Empaquetado Ancho del paquete: 405 mm Profundidad del paquete: 54 mm Altura del paquete: 142 mm Peso del paquete: 1,95 kg Tipo de embalaje: Caja Comprar ASUS TUF Gaming GeForce RTX 3060 Ti OC Edition 8GB GDDR6X",
+    "price": "205,00 €",
+    "raw_price": 205,
+    "image": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=0",
+    "tag": "Oferta ",
+    "rating": 5,
+    "reviews_count": 12,
+    "images": [
+      "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=0",
+      "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=1",
+      "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=2",
+      "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=3",
+      "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=4",
+      "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=5"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=0",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=1",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=2",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=3",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=4",
+        "type": "image"
+      },
+      {
+        "url": "/api/product-image?id=asus-tuf-gaming-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x&index=5",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 205
+  },
+  {
     "id": "inno3d-geforce-rtx-3060-ichill-x3-red-lhr",
     "name": "Inno3d Geforce RTX 3060 Ichill x3 Red lhr",
     "category": "TARJETAS GRÁFICAS",
