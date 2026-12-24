@@ -1,5 +1,27 @@
 [
   {
+    "id": "inno3d-geforce-rtx-3060-ichill-x3-red-lhr",
+    "name": "Inno3d Geforce RTX 3060 Ichill x3 Red lhr",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Reproducción a 1080p, compatible con RTX y DLSS. La Inno3D GeForce RTX 3060 iCHILL X3 Red se une a la serie RTX 3000 de tarjetas gráficas con arquitectura NVIDIA Ampere. Las tarjetas RTX de segunda generación vienen con su propio conjunto de optimizaciones, y la RTX 3060 incluso se permite el lujo de contar con 12 GB de memoria GDDR6 (más que la 3060 Ti), pero en un bus de memoria más pequeño y, por tanto, con un ancho de banda menor. Por último, sus 3584 núcleos CUDA y sus núcleos RT y Tensor te permitirán aprovechar al máximo las últimas tecnologías RTX y DLSS. UGS: 71788",
+    "price": "255,00 €",
+    "raw_price": 255,
+    "image": "/uploads/tarjetas-graficas/inno3d-geforce-rtx-3060-ichill-x3-red-lhr_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/inno3d-geforce-rtx-3060-ichill-x3-red-lhr_1.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/inno3d-geforce-rtx-3060-ichill-x3-red-lhr_1.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 255
+  },
+  {
     "id": "gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3",
     "name": "Gigabyte RTX 4070 Ti Super Gaming OC 16GB GDDR6X DLSS3",
     "category": "TARJETAS GRÁFICAS",
