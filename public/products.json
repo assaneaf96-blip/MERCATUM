@@ -1,5 +1,67 @@
 [
   {
+    "id": "gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3",
+    "name": "Gigabyte RTX 4070 Ti Super Gaming OC 16GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Experimenta el poder del futuro con la Gigabyte RTX 4070 Ti Super Gaming OC. Equipada con memoria de 16GB GDDR6X, arquitectura Ada Lovelace y tecnología DLSS 3, Tensor cores de 4ª generación, Cores RT de 3ª generación, refrigeración WINDFORCE, placa trasera de metal y PCB Ultra Durable. UGS: 771798",
+    "price": "480,00 €",
+    "raw_price": 480,
+    "image": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_1.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_2.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_3.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_4.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_5.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_6.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_7.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_8.jpg",
+      "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_9.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_1.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_2.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_3.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_4.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_5.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_6.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_7.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_8.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/gigabyte-rtx-4070-ti-super-gaming-oc-16gb-gddr6x-dlss3_9.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 480
+  },
+  {
     "id": "asus-rog-strix-rtx-4080-super-oc-edition-16gb-gddr6x-dlss3",
     "name": "Asus ROG Strix RTX 4080 Super OC Edition 16GB GDDR6X DLSS3",
     "category": "TARJETAS GRÁFICAS",
