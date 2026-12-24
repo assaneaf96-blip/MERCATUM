@@ -1568,33 +1568,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Contact Section (Dynamique via les paramètres Admin) */}
-      <section className="newsletter" style={{ background: '#20251f', color: '#f4f0e9' }}>
-        <p className="eyebrow" style={{ color: '#b8c8a6' }}>Contacto</p>
-        <h2 style={{ color: '#f4f0e9' }}>{settings.siteName || 'BECKENHOGAR'} Madrid</h2>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', alignItems: 'center', marginTop: '1.5rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.875rem' }}>
-            <span style={{ fontSize: '1.25rem' }}>📍</span>
-            <span>{settings.contactAddress}</span>
-          </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.875rem' }}>
-            <span style={{ fontSize: '1.25rem' }}>📞</span>
-            <a href={`tel:${settings.contactPhone.replace(/\s+/g, '')}`} style={{ color: '#b8c8a6', textDecoration: 'none' }}>
-              {settings.contactPhone}
-            </a>
-          </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontSize: '0.875rem' }}>
-            <span style={{ fontSize: '1.25rem' }}>✉️</span>
-            <a href={`mailto:${settings.contactEmail}`} style={{ color: '#b8c8a6', textDecoration: 'none' }}>
-              {settings.contactEmail}
-            </a>
-          </div>
-          <div style={{ marginTop: '0.5rem', fontSize: '0.7rem', color: '#888', textAlign: 'center' }}>
-            {settings.contactHours}
-          </div>
-        </div>
-      </section>
-
       {/* Newsletter */}
       <section className="newsletter">
         <p className="eyebrow">El Círculo Privilegiado {settings.siteName || 'BECKENHOGAR'}</p>
