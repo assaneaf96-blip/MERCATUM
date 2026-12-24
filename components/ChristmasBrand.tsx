@@ -125,21 +125,23 @@ export function ChristmasMercatumText({
   className?: string
 }) {
   return (
-    <span className={`relative inline-flex items-center gap-1.5 select-none ${className}`}>
-      <PapaNoelSvg className="w-7 h-7 sm:w-8 sm:h-8 shrink-0 drop-shadow-sm" />
-      <span className="relative inline-flex items-center">
-        <SantaHatSvg className="w-6 h-5 sm:w-7 sm:h-6 absolute -top-3 -left-2.5 -rotate-12 pointer-events-none drop-shadow-sm" />
-        <span
-          className={`font-serif italic font-bold tracking-widest text-xl sm:text-2xl ${
-            darkBg ? 'text-white' : 'text-stone-950'
-          }`}
-        >
-          BECKENHOGAR
-        </span>
+    <span className={`relative inline-flex items-center gap-1.5 sm:gap-2 select-none ${className}`}>
+      <span className="relative inline-flex items-center shrink-0">
+        <SantaHatSvg className="w-5 h-4 sm:w-6 sm:h-5 absolute -top-2.5 -left-2 -rotate-12 pointer-events-none z-10 drop-shadow-sm" />
+        <img
+          src="/logo.jpg"
+          alt="BECKENHOGAR Logo"
+          className="w-8 h-8 sm:w-9 sm:h-9 rounded-md object-contain shadow-sm bg-white"
+        />
       </span>
-      <span className="text-xs sm:text-sm leading-none" aria-hidden="true">
-        🎄
+      <span
+        className={`font-serif italic font-bold tracking-wider sm:tracking-widest text-lg sm:text-2xl leading-none ${
+          darkBg ? 'text-white' : 'text-stone-950'
+        }`}
+      >
+        BECKENHOGAR
       </span>
+      <PapaNoelSvg className="w-6 h-6 sm:w-7 sm:h-7 shrink-0 drop-shadow-sm" />
     </span>
   )
 }
