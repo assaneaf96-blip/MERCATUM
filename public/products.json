@@ -1,5 +1,27 @@
 [
   {
+    "id": "asus-geforce-rtx-3070-rog-strix-v2-lhr",
+    "name": "Asus Geforce RTX 3070 Rog Strix v2 lhr",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "RTX 3070: Control total a 1440p. La Asus GeForce RTX 3070 ROG STRIX V2 es una de las primeras tarjetas gráficas basadas en la arquitectura Ampere de NVIDIA. Esta arquitectura RTX de segunda generación trae consigo una serie de optimizaciones, de las que la RTX 3070 se beneficiará de la mejor forma posible gracias a sus 8 GB de memoria GDDR6 y 5888 núcleos CUDA. UGS: 51277",
+    "price": "480,00 €",
+    "raw_price": 480,
+    "image": "/uploads/tarjetas-graficas/asus-geforce-rtx-3070-rog-strix-v2-lhr_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/asus-geforce-rtx-3070-rog-strix-v2-lhr_1.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/asus-geforce-rtx-3070-rog-strix-v2-lhr_1.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 480
+  },
+  {
     "id": "asus-geforce-rtx-3070-rog-strix-oc-white-v2-lhr",
     "name": "Asus Geforce RTX 3070 Rog Strix Oc White V2 Lhr",
     "category": "TARJETAS GRÁFICAS",
