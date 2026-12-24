@@ -17,6 +17,7 @@ import {
   saveSiteSettings,
   saveProductsBulk,
   DEFAULT_SETTINGS,
+  DEFAULT_NOUVEAUTES,
   type SiteSettings,
   type NewItem,
 } from '@/lib/store'
@@ -698,10 +699,7 @@ export default function HomePage() {
       const local = getNouveautes()
       if (local && local.length > 0) return local
     }
-    return [
-      { productId: 'idole-now-lancome', customLabel: 'Parfumerie · Nouveau' },
-      { productId: 'creme-supreme-anti-age', customLabel: 'Soins Anti-Âge · N°1 des Ventes' },
-    ]
+    return DEFAULT_NOUVEAUTES
   })
   const [settings, setSettings] = useState<SiteSettings>(() => getSiteSettings())
 
@@ -934,9 +932,23 @@ export default function HomePage() {
       })
       .filter(Boolean) as { product: Product; customLabel: string }[]
 
-    // Fallback si la liste est vide
+    // Completar con productos estrella curados si la lista está vacía o incompleta
+    if (items.length < 4 && productsList.length > 0) {
+      for (const def of DEFAULT_NOUVEAUTES) {
+        if (seen.has(def.productId)) continue
+        const prod = productsList.find((p) => p.id === def.productId)
+        if (!prod) continue
+        seen.add(def.productId)
+        items.push({
+          product: prod,
+          customLabel: def.customLabel || prod.tag || prod.type || 'Destacado',
+        })
+      }
+    }
+
+    // Fallback final si aucun ID curé n'est trouvé
     if (items.length === 0 && productsList.length > 0) {
-      return productsList.slice(0, 8).map((p) => ({
+      return productsList.slice(0, 12).map((p) => ({
         product: p,
         customLabel: p.tag || 'Novedad',
       }))

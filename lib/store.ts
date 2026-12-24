@@ -300,13 +300,31 @@ export function isDefaultProduct(id: string): boolean {
 // NOUVEAUTÉS
 // ─────────────────────────────────────────────
 
-const DEFAULT_NOUVEAUTES: NewItem[] = [
-  { productId: 'idole-now-lancome', customLabel: 'Parfumerie · Nouveau' },
-  { productId: 'creme-supreme-anti-age', customLabel: 'Soins Anti-Âge · N°1 des Ventes' },
+export const DEFAULT_NOUVEAUTES: NewItem[] = [
+  // 1.ª fila: Productos estrella (siempre visibles primero)
+  { productId: 'palet-de-70-sacos-de-naturpellet', customLabel: 'Top Ventas · Invierno' },
+  { productId: 'consola-playstation-5-pro', customLabel: 'Destacado · Gaming' },
+  { productId: 'asus-rog-strix-rtx-4080-super-oc-edition-16gb-gddr6x-dlss3', customLabel: 'Nuevo · Tarjetas Gráficas' },
+  { productId: 'tv-55-sony-bravia-2-ii-55s25m2-uhd-4k-hdr-direct-led-dolby-vision-atmos-google-tv-cast-apple-airplay-eco-dashboard-game-menu-ideal-ps5-50-hz-negro', customLabel: 'Destacado · TV 4K' },
+  // 2.ª fila: Ver más
+  { productId: 'consola-nintendo-switch-2', customLabel: 'Novedad · Consolas' },
+  { productId: 'alpha-frigorifico-americano-pegasus-elite-pro-83-cristal-negro-4-puertas', customLabel: 'Hogar · Frigoríficos' },
+  { productId: 'gigabyte-rtx-4090-aero-oc-24gb-gddr6x-dlss3', customLabel: 'Alta Gama · GPU' },
+  { productId: 'caldera-de-pellets-corina-24-iside-para-calefaccion-por-agua-de-25-8-kw', customLabel: 'Calefacción · Invierno' },
+  // 3.ª fila: Ver más
+  { productId: 'nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb', customLabel: 'Profesional · GPU' },
+  { productId: 'alpha-horno-electrico-neptuno-elite-con-funcion-airfryer', customLabel: 'Cocina · Hornos' },
+  { productId: 'cafetera-automatica-integrable-hisense-cm4h8bg-negro', customLabel: 'Premium · Café' },
+  { productId: 'cavo-chimenea-de-suelo-electrica-independiente-con-led-blanca-107-x-101-x-30-28', customLabel: 'Hogar · Chimeneas' },
 ]
 
+const LEGACY_NOUVEAUTE_IDS = new Set(['idole-now-lancome', 'creme-supreme-anti-age'])
+
 export function getNouveautes(): NewItem[] {
-  return safeRead<NewItem[]>(STORAGE_KEYS.NOUVEAUTES, DEFAULT_NOUVEAUTES)
+  const saved = safeRead<NewItem[]>(STORAGE_KEYS.NOUVEAUTES, [])
+  if (!Array.isArray(saved) || saved.length === 0) return DEFAULT_NOUVEAUTES
+  const hasOnlyLegacy = saved.every((item) => item && LEGACY_NOUVEAUTE_IDS.has(item.productId))
+  return hasOnlyLegacy ? DEFAULT_NOUVEAUTES : saved
 }
 
 export function saveNouveautes(items: NewItem[]): void {
