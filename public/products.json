@@ -1,5 +1,32 @@
 [
   {
+    "id": "nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb",
+    "name": "NVIDIA Tesla M10 – procesador de cálculo – 4 GPU – Tesla M10 – 32 GB",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Totalmente compatible con la tecnología NVIDIA GRID, el acelerador de GPU NVIDIA Tesla M10 proporciona la máxima densidad de usuarios para aplicaciones de centros de datos y escritorios virtuales. Permite gestionar hasta 64 usuarios por placa o 128 usuarios por servidor. 4 GPU · 32 GB GDDR5 · 2560 núcleos CUDA. UGS: 723338",
+    "price": "3 100,00 €",
+    "raw_price": 3100,
+    "image": "/uploads/tarjetas-graficas/nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb_1.jpg",
+      "/uploads/tarjetas-graficas/nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb_2.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb_1.jpg",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/tarjetas-graficas/nvidia-tesla-m10-procesador-de-calculo-4-gpu-32gb_2.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 3100
+  },
+  {
     "id": "msi-geforce-rtx-4070-ventus-3x-oc-12gb-gddr6x-dlss3",
     "name": "MSI GeForce RTX 4070 VENTUS 3X OC 12GB GDDR6X DLSS3",
     "category": "TARJETAS GRÁFICAS",
