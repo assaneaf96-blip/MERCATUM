@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { Volume2, VolumeX, ArrowUp } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import TestimonialsCarousel from '@/components/TestimonialsCarousel'
 import CheckoutModal from '@/components/CheckoutModal'
 import ProductMediaCarousel from '@/components/ProductMediaCarousel'
 import { PRODUCTS, CATEGORIES, Product, stripImagesFromDescription, isVideoUrl } from '@/lib/products'
@@ -1497,33 +1498,9 @@ export default function HomePage() {
       </section>
 
       {/* Customer Reviews Section */}
-      <section className="testimonials-section">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">Opiniones verificadas de nuestros clientes</p>
-            <h2>La experiencia BECKENHOGAR</h2>
-          </div>
-        </div>
-        <div className="testimonials-grid">
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p>« El horno pirolítico y el mobiliario han transformado por completo nuestra cocina. Acabados impecables y una atención al cliente de primer nivel. »</p>
-            <strong>— Alejandro &amp; Elena V., Madrid</strong>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p>« El conjunto de baño y la estufa superaron con creces nuestras expectativas. Materiales de primera calidad y entrega rápida con seguro. »</p>
-            <strong>— Carmen B., Barcelona</strong>
-          </div>
-          <div className="testimonial-card">
-            <div className="stars">★★★★★</div>
-            <p>« Piezas elegantes y robustas que aportan un toque único a nuestro hogar. La tramitación del pedido y la entrega fueron perfectas. »</p>
-            <strong>— Javier M., Valencia</strong>
-          </div>
-        </div>
-      </section>
+      <TestimonialsCarousel />
 
-      {/* Nouveautés Section (Grille Verticale - 4 produits par rangée) */}
+      {/* Nouveautes Section */}
       <section id="nouveautes" className="journal novedades-vertical-section">
         <div className="section-heading" style={{ alignItems: 'flex-end', marginBottom: '24px' }}>
           <div>
