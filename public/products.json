@@ -1,5 +1,27 @@
 [
   {
+    "id": "asus-geforce-rtx-3060",
+    "name": "Asus Geforce RTX 3060",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Reproducción a 1080p, compatible con RTX y DLSS. La Asus GeForce RTX 3060 Ti ROG STRIX OC se une a la serie RTX 3000 de tarjetas gráficas basadas en la arquitectura Ampere de NVIDIA. Las tarjetas RTX de segunda generación vienen con su propio conjunto de optimizaciones, de las que la RTX 3060 Ti se beneficiará de la mejor forma posible gracias a sus 8 GB de memoria GDDR6 y sus 4.864 núcleos CUDA. UGS: 745135",
+    "price": "410,00 €",
+    "raw_price": 410,
+    "image": "/uploads/tarjetas-graficas/asus-geforce-rtx-3060_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/asus-geforce-rtx-3060_1.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/asus-geforce-rtx-3060_1.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 410
+  },
+  {
     "id": "1-palet-de-pellet-de-arapellet-77-sacos",
     "name": "1 Palet de Pellet de Arapellet (77 sacos)",
     "category": "PELLETS DE MADERA",
