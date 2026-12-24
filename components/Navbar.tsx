@@ -304,7 +304,7 @@ export default function Navbar({ cartCount, onOpenCart }: NavbarProps) {
           </button>
 
           <Link href="/" className="brand" style={{ display: 'flex', alignItems: 'center' }}>
-            <ChristmasMercatumLogo height={38} />
+            <ChristmasMercatumLogo height={36} showWordmark darkBg={false} />
           </Link>
 
           <nav className={`nav ${menuOpen ? 'nav-open' : ''}`} aria-label="Navegación principal">

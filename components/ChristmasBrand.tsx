@@ -152,27 +152,33 @@ export function ChristmasMercatumText({
 export function ChristmasMercatumLogo({
   height = 40,
   showWordmark = false,
+  darkBg = true,
 }: {
   height?: number
   showWordmark?: boolean
+  darkBg?: boolean
 }) {
   return (
-    <span className="relative inline-flex items-center gap-2 select-none">
-      <span className="relative inline-flex items-center">
-        <SantaHatSvg className="w-6 h-5 absolute -top-2.5 -left-2 -rotate-12 pointer-events-none z-10 drop-shadow-sm" />
+    <span className="relative inline-flex items-center gap-1.5 sm:gap-2 select-none">
+      <span className="relative inline-flex items-center shrink-0">
+        <SantaHatSvg className="w-5 h-4 sm:w-6 sm:h-5 absolute -top-2.5 -left-2 -rotate-12 pointer-events-none z-10 drop-shadow-sm" />
         <img
           src="/logo.jpg"
           alt="BECKENHOGAR Logo Navidad"
           style={{ height: `${height}px`, objectFit: 'contain' }}
-          className="rounded-md shadow-sm"
+          className="rounded-md shadow-sm bg-white"
         />
       </span>
-      <PapaNoelSvg className="w-7 h-7 sm:w-8 sm:h-8 shrink-0 drop-shadow-sm" />
       {showWordmark && (
-        <span className="font-serif italic font-bold tracking-widest text-lg text-[#f4f0e9]">
+        <span
+          className={`font-serif italic font-bold tracking-wider sm:tracking-widest text-base sm:text-xl leading-none ${
+            darkBg ? 'text-[#f4f0e9]' : 'text-stone-950'
+          }`}
+        >
           BECKENHOGAR
         </span>
       )}
+      <PapaNoelSvg className="w-6 h-6 sm:w-7 sm:h-7 shrink-0 drop-shadow-sm" />
     </span>
   )
 }
