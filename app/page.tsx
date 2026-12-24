@@ -919,31 +919,30 @@ export default function HomePage() {
 
   const noveltyItems = useMemo(() => {
     const seen = new Set<string>()
-    const items = nouveautesList
-      .map((item) => {
-        if (!item?.productId || seen.has(item.productId)) return null
-        seen.add(item.productId)
-        const prod = productsList.find((p) => p.id === item.productId)
-        if (!prod) return null
-        return {
-          product: prod,
-          customLabel: item.customLabel || prod.tag || prod.type || 'Novedad',
-        }
-      })
-      .filter(Boolean) as { product: Product; customLabel: string }[]
+    const items: { product: Product; customLabel: string }[] = []
 
-    // Completar con productos estrella curados si la lista está vacía o incompleta
-    if (items.length < 4 && productsList.length > 0) {
-      for (const def of DEFAULT_NOUVEAUTES) {
-        if (seen.has(def.productId)) continue
-        const prod = productsList.find((p) => p.id === def.productId)
-        if (!prod) continue
-        seen.add(def.productId)
-        items.push({
-          product: prod,
-          customLabel: def.customLabel || prod.tag || prod.type || 'Destacado',
-        })
-      }
+    // 1. Siempre mostrar los productos estrella curados en las primeras filas de Novedades
+    for (const def of DEFAULT_NOUVEAUTES) {
+      if (!def?.productId || seen.has(def.productId)) continue
+      const prod = productsList.find((p) => p.id === def.productId)
+      if (!prod) continue
+      seen.add(def.productId)
+      items.push({
+        product: prod,
+        customLabel: def.customLabel || prod.tag || prod.type || 'Destacado',
+      })
+    }
+
+    // 2. Añadir el resto de novedades guardadas en Supabase / Admin (sin duplicados)
+    for (const item of nouveautesList) {
+      if (!item?.productId || seen.has(item.productId)) continue
+      const prod = productsList.find((p) => p.id === item.productId)
+      if (!prod) continue
+      seen.add(item.productId)
+      items.push({
+        product: prod,
+        customLabel: item.customLabel || prod.tag || prod.type || 'Novedad',
+      })
     }
 
     // Fallback final si aucun ID curé n'est trouvé
