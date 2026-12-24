@@ -1,5 +1,27 @@
 [
   {
+    "id": "asus-geforce-rtx-3060-ti-tuf-v2-lhr",
+    "name": "Asus Geforce RTX 3060 Ti Tuf V2 lhr",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Reproducción a 1080p, compatible con RTX y DLSS. La Asus GeForce RTX 3060 Ti TUF V2 se une a la serie RTX 3000 de tarjetas gráficas basadas en la arquitectura Ampere de NVIDIA. Las tarjetas RTX de segunda generación vienen con su propio conjunto de optimizaciones, de las que la RTX 3060 Ti se beneficiará de la mejor manera posible gracias a sus 8 GB de memoria GDDR6 y 4.864 núcleos CUDA. UGS: 15662",
+    "price": "330,00 €",
+    "raw_price": 330,
+    "image": "/uploads/tarjetas-graficas/asus-geforce-rtx-3060-ti-tuf-v2-lhr_1.jpg",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/asus-geforce-rtx-3060-ti-tuf-v2-lhr_1.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/asus-geforce-rtx-3060-ti-tuf-v2-lhr_1.jpg",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 330
+  },
+  {
     "id": "asus-geforce-rtx-3060-dual-lhr",
     "name": "Asus Geforce RTX 3060",
     "category": "TARJETAS GRÁFICAS",
