@@ -1,5 +1,27 @@
 [
   {
+    "id": "asus-geforce-tuf-gaming-rtx-4070ti-12gb-gddr6x-dlss3",
+    "name": "ASUS GeForce TUF Gaming RTX 4070Ti 12GB GDDR6X DLSS3",
+    "category": "TARJETAS GRÁFICAS",
+    "type": "Especificaciones: Núcleos CUDA: 7680 · OC mode: 2640 MHz · Default mode: 2610 MHz (Boost clock) · Velocidad de memoria: 21 Gbps · Memoria: 12GB GDDR6X · Interfaz de memoria: 192-bit · OpenGL 4.6 · Recommended PSU: 750W · Salidas: 4 pantallas (7680 x 4320) · Alimentación: 1 x 16-pin · PCI Express 4.0 x16 · Dimensiones: 305 x 138 x 65 mm. UGS: 61326",
+    "price": "505,00 €",
+    "raw_price": 505,
+    "image": "/uploads/tarjetas-graficas/asus-geforce-tuf-gaming-rtx-4070ti-12gb-gddr6x-dlss3_1.webp",
+    "tag": "Nuevo",
+    "rating": 5,
+    "reviews_count": 1,
+    "images": [
+      "/uploads/tarjetas-graficas/asus-geforce-tuf-gaming-rtx-4070ti-12gb-gddr6x-dlss3_1.webp"
+    ],
+    "media": [
+      {
+        "url": "/uploads/tarjetas-graficas/asus-geforce-tuf-gaming-rtx-4070ti-12gb-gddr6x-dlss3_1.webp",
+        "type": "image"
+      }
+    ],
+    "rawPrice": 505
+  },
+  {
     "id": "asus-geforce-rtx-3070-rog-strix-v2-lhr",
     "name": "Asus Geforce RTX 3070 Rog Strix v2 lhr",
     "category": "TARJETAS GRÁFICAS",
