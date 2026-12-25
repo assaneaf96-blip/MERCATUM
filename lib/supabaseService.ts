@@ -61,8 +61,8 @@ export async function fetchProductsFromDb(forceRefresh = false): Promise<Product
       const synced = await getClientCachedProducts().catch(() => null)
       if (synced && synced.length > 0) {
         clientCachedProducts = synced
-        // Rafraîchissement en arrière-plan sans bloquer l'affichage
-        fetch('/api/products', { cache: 'default' })
+        // Rafraîchissement en arrière-plan depuis Supabase sans bloquer l'affichage
+        fetch('/api/products?force_db=1', { cache: 'no-store' })
           .then((r) => r.ok ? r.json() : null)
           .then((json) => {
             if (json?.success && Array.isArray(json.products)) {
@@ -79,7 +79,7 @@ export async function fetchProductsFromDb(forceRefresh = false): Promise<Product
 
     try {
       // Utiliser le cache HTTP navigateur pour les lectures normales
-      const url = forceRefresh ? `/api/products?t=${Date.now()}` : '/api/products'
+      const url = forceRefresh ? `/api/products?force_db=1&t=${Date.now()}` : '/api/products?force_db=1'
       const fetchOpts: RequestInit = forceRefresh
         ? { cache: 'no-store', headers: { 'Cache-Control': 'no-cache' } }
         : { cache: 'default' }

@@ -175,8 +175,8 @@ export default function BoutiquePage() {
       }).catch(() => {})
     }
 
-    // Chargement non-bloquant : utiliser le cache HTTP du navigateur au premier affichage
-    loadProducts(false)
+    // Chargement non-bloquant : synchroniser les derniers produits ajoutés depuis Supabase
+    loadProducts(true)
 
     // 3. Écoute Supabase Realtime + Événements locaux
     const handleUpdate = () => {
