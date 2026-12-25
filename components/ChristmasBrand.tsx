@@ -129,9 +129,9 @@ export function ChristmasMercatumText({
       <span className="relative inline-flex items-center shrink-0">
         <SantaHatSvg className="w-5 h-4 sm:w-6 sm:h-5 absolute -top-2.5 -left-2 -rotate-12 pointer-events-none z-10 drop-shadow-sm" />
         <img
-          src="/logo.jpg?v=yellow2"
+          src="/logo.jpg?v=green1"
           alt="BECKENHOGAR Logo"
-          className="w-9 h-9 sm:w-10 sm:h-10 rounded-md object-cover shadow-md bg-[#0F172A] ring-1 ring-amber-400/60"
+          className="w-12 h-12 sm:w-14 sm:h-14 rounded-lg object-cover shadow-md bg-[#0F172A] ring-2 ring-emerald-400/70"
         />
       </span>
       <span
@@ -163,10 +163,10 @@ export function ChristmasMercatumLogo({
       <span className="relative inline-flex items-center shrink-0">
         <SantaHatSvg className="w-5 h-4 sm:w-6 sm:h-5 absolute -top-2.5 -left-2 -rotate-12 pointer-events-none z-10 drop-shadow-sm" />
         <img
-          src="/logo.jpg?v=yellow2"
+          src="/logo.jpg?v=green1"
           alt="BECKENHOGAR Logo Navidad"
-          style={{ height: `${height}px`, width: `${height}px`, objectFit: 'cover' }}
-          className="rounded-md shadow-md bg-[#0F172A] ring-1 ring-amber-400/60"
+          style={{ height: `${Math.max(height, 56)}px`, width: `${Math.max(height, 56)}px`, objectFit: 'cover' }}
+          className="rounded-lg shadow-md bg-[#0F172A] ring-2 ring-emerald-400/70"
         />
       </span>
       {showWordmark && (
