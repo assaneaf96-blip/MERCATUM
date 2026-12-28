@@ -22650,5 +22650,948 @@
     "contenance": "",
     "rating": 5,
     "reviewsCount": 101
+  },
+  {
+    "id": "samsung-17",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 68,5cm (27\") Samsung Odyssey G8 G80HF LS27HG806EFXEN, 5K 180Hz / QHD 360Hz - Negro",
+    "price": "325,00 €",
+    "rawPrice": 325,
+    "description": "",
+    "image": "/api/product-image?id=samsung-17&index=0",
+    "images": [
+      "/api/product-image?id=samsung-17&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-17&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 17
+  },
+  {
+    "id": "samsung-18",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming curvo 55\" (139,7 cm) Samsung Odyssey Ark, UHD, Smart TV Apps, - Blanco",
+    "price": "1200,00 €",
+    "rawPrice": 1200,
+    "description": "",
+    "image": "/api/product-image?id=samsung-18&index=0",
+    "images": [
+      "/api/product-image?id=samsung-18&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-18&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "philips-4",
+    "name": "Philips",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 124,3 cm (48,9\") Philips 49M2C8900L/00, 144 Hz, 5K, QD-OLED - Blanco",
+    "price": "400,00 €",
+    "rawPrice": 400,
+    "description": "",
+    "image": "/api/product-image?id=philips-4&index=0",
+    "images": [
+      "/api/product-image?id=philips-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=philips-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 34
+  },
+  {
+    "id": "irsap",
+    "name": "Irsap",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero radiador con 2 espacios Flauto Irsap - Blanco",
+    "price": "215,00 €",
+    "rawPrice": 215,
+    "description": "",
+    "image": "/api/product-image?id=irsap&index=0",
+    "images": [
+      "/api/product-image?id=irsap&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=irsap&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "haverland",
+    "name": "Haverland ",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero eléctrico cristal Hércules Blanco 300/1500 - Translúcido",
+    "price": "200,00 €",
+    "rawPrice": 200,
+    "description": "",
+    "image": "/api/product-image?id=haverland&index=0",
+    "images": [
+      "/api/product-image?id=haverland&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=haverland&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 91
+  },
+  {
+    "id": "roca",
+    "name": "Roca",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero eléctrico 120 x 50 Victoria Roca - Blanco",
+    "price": "150,00 €",
+    "rawPrice": 150,
+    "description": "",
+    "image": "/api/product-image?id=roca&index=0",
+    "images": [
+      "/api/product-image?id=roca&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=roca&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 139
+  },
+  {
+    "id": "irsap-2",
+    "name": "Irsap",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero radiador Novo Blanco Irsap - Blanco 40 cm",
+    "price": "175,00 €",
+    "rawPrice": 175,
+    "description": "",
+    "image": "/api/product-image?id=irsap-2&index=0",
+    "images": [
+      "/api/product-image?id=irsap-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=irsap-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 187
+  },
+  {
+    "id": "irsap-3",
+    "name": "Irsap",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Radiador toallero de agua - Blanco",
+    "price": "215,00 €",
+    "rawPrice": 215,
+    "description": "",
+    "image": "/api/product-image?id=irsap-3&index=0",
+    "images": [
+      "/api/product-image?id=irsap-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=irsap-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 31
+  },
+  {
+    "id": "gedy",
+    "name": "Gedy ",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero Eléctrico de Baño E-Alba 1130x500mm 300W Acabado Cromo - Blanco",
+    "price": "275,00 €",
+    "rawPrice": 275,
+    "description": "",
+    "image": "/api/product-image?id=gedy&index=0",
+    "images": [
+      "/api/product-image?id=gedy&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gedy&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 31
+  },
+  {
+    "id": "irsap-4",
+    "name": "Irsap",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero radiador Flauto con 3 espacios Irsap - Cromo",
+    "price": "650,00 €",
+    "rawPrice": 650,
+    "description": "",
+    "image": "/api/product-image?id=irsap-4&index=0",
+    "images": [
+      "/api/product-image?id=irsap-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=irsap-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 149
+  },
+  {
+    "id": "roca-2",
+    "name": "Roca",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero eléctrico 120 x 50 Hotels Roca - Blanco",
+    "price": "300,00 €",
+    "rawPrice": 300,
+    "description": "",
+    "image": "/api/product-image?id=roca-2&index=0",
+    "images": [
+      "/api/product-image?id=roca-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=roca-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 61
+  },
+  {
+    "id": "manillons-torrent",
+    "name": "Manillons Torrent",
+    "category": "RADIADORES TOALLEROS",
+    "type": " Toallero eléctrico con repisa Manillons Torrent - Cromo",
+    "price": "165,00 €",
+    "rawPrice": 165,
+    "description": "",
+    "image": "/api/product-image?id=manillons-torrent&index=0",
+    "images": [
+      "/api/product-image?id=manillons-torrent&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=manillons-torrent&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 15
+  },
+  {
+    "id": "gedy-2",
+    "name": "Gedy",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero Eléctrico de Baño E-ALBA 830x500mm 250W Acabado Cromo - Blanco",
+    "price": "260,00 €",
+    "rawPrice": 260,
+    "description": "",
+    "image": "/api/product-image?id=gedy-2&index=0",
+    "images": [
+      "/api/product-image?id=gedy-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gedy-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 14
+  },
+  {
+    "id": "roca-3",
+    "name": "Roca",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero eléctrico 120 x 50 Hotels Roca - Cromo",
+    "price": "455,00 €",
+    "rawPrice": 455,
+    "description": "",
+    "image": "/api/product-image?id=roca-3&index=0",
+    "images": [
+      "/api/product-image?id=roca-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=roca-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "haverland-2",
+    "name": "Haverland",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero electrico Onyx wifi Tuya 700 Haverland - Blanco",
+    "price": "155,00 €",
+    "rawPrice": 155,
+    "description": "",
+    "image": "/api/product-image?id=haverland-2&index=0",
+    "images": [
+      "/api/product-image?id=haverland-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=haverland-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 13
+  },
+  {
+    "id": "gedy-3",
+    "name": "Gedy ",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero Eléctrico de Baño E-Egadi 800x500mm 250W Acabado Cromo - Blanco",
+    "price": "214,00 €",
+    "rawPrice": 214,
+    "description": "",
+    "image": "/api/product-image?id=gedy-3&index=0",
+    "images": [
+      "/api/product-image?id=gedy-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gedy-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "aeg-4",
+    "name": "AEG",
+    "category": "LAVADORA SECADORA",
+    "type": "Lavadora de carga superior AEG 7 kg/ 1.200 rpm -LTA7E7231E - Blanco",
+    "price": "315,00 €",
+    "rawPrice": 315,
+    "description": "",
+    "image": "/api/product-image?id=aeg-4&index=0",
+    "images": [
+      "/api/product-image?id=aeg-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=aeg-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 16
+  },
+  {
+    "id": "facula",
+    "name": "Fácula",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero electrico wifi Tuya 300 Fácula - Oro",
+    "price": "185,00 €",
+    "rawPrice": 185,
+    "description": "",
+    "image": "/api/product-image?id=facula&index=0",
+    "images": [
+      "/api/product-image?id=facula&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=facula&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 14
+  },
+  {
+    "id": "electrolux",
+    "name": "Electrolux",
+    "category": "LAVADORA SECADORA",
+    "type": "Lavadora carga superior Electrolux 7 kg / 1.200 rpm - EN6T4722NF - Blanco",
+    "price": "205,00 €",
+    "rawPrice": 205,
+    "description": "",
+    "image": "/api/product-image?id=electrolux&index=0",
+    "images": [
+      "/api/product-image?id=electrolux&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=electrolux&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 119
+  },
+  {
+    "id": "roca-4",
+    "name": "Roca",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero eléctrico 120 x 50 Hotels Roca - Negro",
+    "price": "375,00 €",
+    "rawPrice": 375,
+    "description": "",
+    "image": "/api/product-image?id=roca-4&index=0",
+    "images": [
+      "/api/product-image?id=roca-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=roca-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 134
+  },
+  {
+    "id": "facula-2",
+    "name": "Fácula",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero agua Olimpo 1800/309 Antracita Fácula - Blanco",
+    "price": "165,00 €",
+    "rawPrice": 165,
+    "description": "",
+    "image": "/api/product-image?id=facula-2&index=0",
+    "images": [
+      "/api/product-image?id=facula-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=facula-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 178
+  },
+  {
+    "id": "irsap-5",
+    "name": "Irsap",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero secador con 3 espacios y 44 tubos Novo Irsap - Blanco",
+    "price": "405,00 €",
+    "rawPrice": 405,
+    "description": "",
+    "image": "/api/product-image?id=irsap-5&index=0",
+    "images": [
+      "/api/product-image?id=irsap-5&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=irsap-5&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 31
+  },
+  {
+    "id": "facula-3",
+    "name": "Fácula",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero agua Ocean 1188/500 GOLD Fácula - Oro",
+    "price": "185,00 €",
+    "rawPrice": 185,
+    "description": "",
+    "image": "/api/product-image?id=facula-3&index=0",
+    "images": [
+      "/api/product-image?id=facula-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=facula-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "candy-3",
+    "name": "Candy",
+    "category": "LAVADORA SECADORA",
+    "type": "Lavadora Candy Triple Tambor 10+1+1/1400 rpm, Motor Direct Motion, Multiwash - MQD 410CBL9-37 - Blanco",
+    "price": "415,00 €",
+    "rawPrice": 415,
+    "description": "",
+    "image": "/api/product-image?id=candy-3&index=0",
+    "images": [
+      "/api/product-image?id=candy-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=candy-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 143
+  },
+  {
+    "id": "whirlpool",
+    "name": "Whirlpool",
+    "category": "LAVADORA SECADORA",
+    "type": "Lavadora carga superior Whirlpool 6,5 kg / 1.200 rpm - TDLR65230SSSP/N - Blanco",
+    "price": "200,00 €",
+    "rawPrice": 200,
+    "description": "",
+    "image": "/api/product-image?id=whirlpool&index=0",
+    "images": [
+      "/api/product-image?id=whirlpool&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=whirlpool&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 10
+  },
+  {
+    "id": "hisense-7",
+    "name": "Hisense ",
+    "category": "LAVADORA SECADORA",
+    "type": "Secadora Hisense 10 Kg, Bomba de calor - DH5I104BWAB - Blanco",
+    "price": "355,00 €",
+    "rawPrice": 355,
+    "description": "",
+    "image": "/api/product-image?id=hisense-7&index=0",
+    "images": [
+      "/api/product-image?id=hisense-7&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=hisense-7&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 156
+  },
+  {
+    "id": "candy-4",
+    "name": "Candy",
+    "category": "LAVADORA SECADORA",
+    "type": "Lavadora carga superior Candy 7 kg / 1200 rpm ProWash 500 - TCAS274TMR5-S - Antracita",
+    "price": "215,00 €",
+    "rawPrice": 215,
+    "description": "",
+    "image": "/api/product-image?id=candy-4&index=0",
+    "images": [
+      "/api/product-image?id=candy-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=candy-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 194
+  },
+  {
+    "id": "roca-5",
+    "name": "Roca",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero de agua caliente 80 x 50 Hotels Roca - Blanco",
+    "price": "165,00 €",
+    "rawPrice": 165,
+    "description": "",
+    "image": "/api/product-image?id=roca-5&index=0",
+    "images": [
+      "/api/product-image?id=roca-5&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=roca-5&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 190
+  },
+  {
+    "id": "aeg-2",
+    "name": "AEG",
+    "category": "LAVADORA SECADORA",
+    "type": "Secadora AEG 9 kg, Bomba de calor, 3D Scan - TR939V4PB - Blanco",
+    "price": "455,00 €",
+    "rawPrice": 455,
+    "description": "",
+    "image": "/api/product-image?id=aeg-2&index=0",
+    "images": [
+      "/api/product-image?id=aeg-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=aeg-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1657
+  },
+  {
+    "id": "bosch-10",
+    "name": "Bosch",
+    "category": "LAVADORA SECADORA",
+    "type": "Secadora Bosch 9 Kg, Bomba de Calor, Cool Dry - WRB247D0ES - Blanco",
+    "price": "550,00 €",
+    "rawPrice": 550,
+    "description": "",
+    "image": "/api/product-image?id=bosch-10&index=0",
+    "images": [
+      "/api/product-image?id=bosch-10&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=bosch-10&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 199
+  },
+  {
+    "id": "aeg-3",
+    "name": "AEG",
+    "category": "LAVADORA SECADORA",
+    "type": "Secadora con Bomba de calor AEG 9 kg - TR839T4PBCP - Blanco",
+    "price": "300,00 €",
+    "rawPrice": 300,
+    "description": "",
+    "image": "/api/product-image?id=aeg-3&index=0",
+    "images": [
+      "/api/product-image?id=aeg-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=aeg-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 154
+  },
+  {
+    "id": "facula-4",
+    "name": "Fàcula",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero eléctrico Wifi Tuya Cromo T500TW - Metálico",
+    "price": "155,00 €",
+    "rawPrice": 155,
+    "description": "",
+    "image": "/api/product-image?id=facula-4&index=0",
+    "images": [
+      "/api/product-image?id=facula-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=facula-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 194
+  },
+  {
+    "id": "gedy-4",
+    "name": "Gedy",
+    "category": "RADIADORES TOALLEROS",
+    "type": "Toallero Eléctrico de Baño E-Egadi 1200x500mm 500W Acabado - Blanco",
+    "price": "250,00 €",
+    "rawPrice": 250,
+    "description": "",
+    "image": "/api/product-image?id=gedy-4&index=0",
+    "images": [
+      "/api/product-image?id=gedy-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=gedy-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 17
+  },
+  {
+    "id": "sofas",
+    "name": "Sofas",
+    "category": "SOFAS",
+    "type": "Módulo de 3 plazas con tejido impermeable para sofá de jardín Oasis - Beige",
+    "price": "300,00 €",
+    "rawPrice": 300,
+    "description": "",
+    "image": "/api/product-image?id=sofas&index=0",
+    "images": [
+      "/api/product-image?id=sofas&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=sofas&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 197
+  },
+  {
+    "id": "hyper-x-2",
+    "name": "Hyper x",
+    "category": "Monitores pc",
+    "type": "Monitor PC gaming 67,3 cm (27\") HyperX OMEN Hyper 27q, 240 Hz, QHD, Nvidia G-Sync - Negro",
+    "price": "175,00 €",
+    "rawPrice": 175,
+    "description": "",
+    "image": "/api/product-image?id=hyper-x-2&index=0",
+    "images": [
+      "/api/product-image?id=hyper-x-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=hyper-x-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 19
+  },
+  {
+    "id": "samsung-15",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming curvo 124,4 cm (49\") Samsung Odyssey G9 LS49CG954EUXEN. 240 Hz, DQHD, FreeSync Premium Pro - Negro",
+    "price": "405,00 €",
+    "rawPrice": 405,
+    "description": "",
+    "image": "/api/product-image?id=samsung-15&index=0",
+    "images": [
+      "/api/product-image?id=samsung-15&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-15&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 6
+  },
+  {
+    "id": "lg-11",
+    "name": "LG",
+    "category": "Monitores pc",
+    "type": "Monitor PC gaming 68 cm (27\") LG Ultragear 27GX704A, 240 Hz, QHD, OLED, AMD FreeSync Premium Pro - Gris",
+    "price": "200,00 €",
+    "rawPrice": 200,
+    "description": "",
+    "image": "/api/product-image?id=lg-11&index=0",
+    "images": [
+      "/api/product-image?id=lg-11&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-11&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 123
+  },
+  {
+    "id": "samsung-16",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming curvo 86,3cm (34\") Samsung Odyssey OLED G8 LS34DG850SUXEN, 175Hz, Ultra Wide QHD 21:9, FreeSync Premium Pro",
+    "price": "415,00 €",
+    "rawPrice": 415,
+    "description": "",
+    "image": "/api/product-image?id=samsung-16&index=0",
+    "images": [
+      "/api/product-image?id=samsung-16&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-16&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 18
+  },
+  {
+    "id": "msi",
+    "name": "MSI",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming curvo 86,8 cm (34\") MSI MAG 341CQP QD-OLED X28, 280 Hz, UWQHD - Negro",
+    "price": "355,00 €",
+    "rawPrice": 355,
+    "description": "",
+    "image": "/api/product-image?id=msi&index=0",
+    "images": [
+      "/api/product-image?id=msi&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=msi&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 18
+  },
+  {
+    "id": "lg-12",
+    "name": "LG",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 67,3cm (26,5\") LG UltraGear OLED 27GX790B-B.AEU, 540 Hz, QHD - Gris",
+    "price": "375,00 €",
+    "rawPrice": 375,
+    "description": "",
+    "image": "/api/product-image?id=lg-12&index=0",
+    "images": [
+      "/api/product-image?id=lg-12&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-12&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "hp-15",
+    "name": "HP",
+    "category": "Monitores pc",
+    "type": "Monitor Gaming HP OMEN Transcend 32, 240Hz, 31,5\" UHD QD-OLED, AMD FreeSync Premium Pro y compatible con NVIDIA G-SYNC - Blanco / Negro",
+    "price": "650,00 €",
+    "rawPrice": 650,
+    "description": "",
+    "image": "/api/product-image?id=hp-15&index=0",
+    "images": [
+      "/api/product-image?id=hp-15&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=hp-15&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 21
   }
 ]
