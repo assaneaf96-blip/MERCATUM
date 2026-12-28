@@ -23593,5 +23593,557 @@
     "contenance": "",
     "rating": 5,
     "reviewsCount": 21
+  },
+  {
+    "id": "apple-4",
+    "name": "Apple",
+    "category": "Monitores pc",
+    "type": "Monitor Apple Studio Display 27\" Retina XDR 5K vidrio nanotextirazado soporte con ajuste de inclinacion y altura",
+    "price": "2005,00 €",
+    "rawPrice": 2005,
+    "description": "",
+    "image": "/api/product-image?id=apple-4&index=0",
+    "images": [
+      "/api/product-image?id=apple-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=apple-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 15
+  },
+  {
+    "id": "lg-13",
+    "name": "LG",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 79,9cm (31,5\") LG UltraGear OLED 32GX870B-B.AEU, 240 Hz, UHD 4K - Gris",
+    "price": "505,00 €",
+    "rawPrice": 505,
+    "description": "",
+    "image": "/api/product-image?id=lg-13&index=0",
+    "images": [
+      "/api/product-image?id=lg-13&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-13&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "lenovo",
+    "name": "LENOVO",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 80cm (31,5\") Lenovo Legion Pro 32UD -10, 240Hz, UHD OLED - Black Raven",
+    "price": "405,00 €",
+    "rawPrice": 405,
+    "description": "",
+    "image": "/api/product-image?id=lenovo&index=0",
+    "images": [
+      "/api/product-image?id=lenovo&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lenovo&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 5
+  },
+  {
+    "id": "lg-14",
+    "name": "LG",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming curvo 99,1cm (38,6\") LG UltraGear 39GX950B-B, 165Hz, WUHD OLED 5K2K - Gris",
+    "price": "815,00 €",
+    "rawPrice": 815,
+    "description": "",
+    "image": "/api/product-image?id=lg-14&index=0",
+    "images": [
+      "/api/product-image?id=lg-14&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-14&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 51
+  },
+  {
+    "id": "appel",
+    "name": "Appel",
+    "category": "Monitores pc",
+    "type": "Monitor Apple Studio Display 27\" Retina XDR 5K vidrio estándar, soporte con ajuste de inclinación y altura",
+    "price": "1500,00 €",
+    "rawPrice": 1500,
+    "description": "",
+    "image": "/api/product-image?id=appel&index=0",
+    "images": [
+      "/api/product-image?id=appel&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=appel&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta -50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 18
+  },
+  {
+    "id": "lg-15",
+    "name": "LG",
+    "category": "Monitores pc",
+    "type": "LG Smart Monitor Swing, 80cm (31,5\"), 60 HZ, 4K UHD, táctil, LG webOS 24, peana portátil y flexible - Blanco",
+    "price": "450,00 €",
+    "rawPrice": 450,
+    "description": "",
+    "image": "/api/product-image?id=lg-15&index=0",
+    "images": [
+      "/api/product-image?id=lg-15&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-15&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 181
+  },
+  {
+    "id": "samsung-19",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 68,5cm (27\") Samsung Odyssey Oled G8 - G81SF, 240 Hz, UHD 4K - Plateado",
+    "price": "700,00 €",
+    "rawPrice": 700,
+    "description": "",
+    "image": "/api/product-image?id=samsung-19&index=0",
+    "images": [
+      "/api/product-image?id=samsung-19&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-19&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "samsung-20",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC Gaming 68,5cm (27\") Samsung Odyssey 3D-G90XF, 165 Hz, UHD 4K - Plateado",
+    "price": "1099,00 €",
+    "rawPrice": 1099,
+    "description": "",
+    "image": "/api/product-image?id=samsung-20&index=0",
+    "images": [
+      "/api/product-image?id=samsung-20&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-20&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "lg-16",
+    "name": "LG",
+    "category": "Monitores pc",
+    "type": "Monitor PC 124,46cm (49\") LG 49U950A, 144 Hz, 32:9 UltraWide curvo 5K - Blanco",
+    "price": "609,00 €",
+    "rawPrice": 609,
+    "description": "",
+    "image": "/api/product-image?id=lg-16&index=0",
+    "images": [
+      "/api/product-image?id=lg-16&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-16&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "samsung-21",
+    "name": "Samsung ",
+    "category": "Monitores pc",
+    "type": "Monitor PC 81,28cm (32\") Samsung Smart Monitor M8-M80F-LS32FM801UUXEN, 60 Hz UHD 4K, Funciones Smart - Blanco",
+    "price": "300,00 €",
+    "rawPrice": 300,
+    "description": "",
+    "image": "/api/product-image?id=samsung-21&index=0",
+    "images": [
+      "/api/product-image?id=samsung-21&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-21&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 127
+  },
+  {
+    "id": "lg-17",
+    "name": "LG",
+    "category": "Novedades televisores",
+    "type": "TV OLED evo 195 cm (77\") LG OLED77C66LB 4K, Smart TV, AI, C6 - Gris oscuro / Negro",
+    "price": "1006,00 €",
+    "rawPrice": 1006,
+    "description": "",
+    "image": "/api/product-image?id=lg-17&index=0",
+    "images": [
+      "/api/product-image?id=lg-17&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-17&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 129
+  },
+  {
+    "id": "lg-18",
+    "name": "LG",
+    "category": "Novedades televisores",
+    "type": "TV LED 80 cm (32\") LG Lifestyle Stanbyme LX6B6, UHD 4K, Smart TV 2026 - Blanco",
+    "price": "499,00 €",
+    "rawPrice": 499,
+    "description": "",
+    "image": "/api/product-image?id=lg-18&index=0",
+    "images": [
+      "/api/product-image?id=lg-18&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-18&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo -50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "philips-5",
+    "name": "Philips",
+    "category": "Novedades televisores",
+    "type": "TV LED 164 cm (65\") Philips Ambilight 65PUS8010/12 UHD 4K, Dolby Atmos, Titan OS, Smart TV - Negro mate",
+    "price": "450,00 €",
+    "rawPrice": 450,
+    "description": "",
+    "image": "/api/product-image?id=philips-5&index=0",
+    "images": [
+      "/api/product-image?id=philips-5&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=philips-5&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 134
+  },
+  {
+    "id": "lg-19",
+    "name": "LG",
+    "category": "Novedades televisores",
+    "type": "TV RGB Mini LED 217 cm (86\") LG 86MRGB88B6B 4K, Smart TV, AI, MRGB88 - Gris oscuro / Negro",
+    "price": "999,00 €",
+    "rawPrice": 999,
+    "description": "",
+    "image": "/api/product-image?id=lg-19&index=0",
+    "images": [
+      "/api/product-image?id=lg-19&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-19&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "hisense-8",
+    "name": "Hisense ",
+    "category": "Novedades televisores",
+    "type": "TV RGB Mini LED 75\" (189 cm) Hisense 75UR9S UHD 4K Smart TV con IA - Aluminio / Gris carbón",
+    "price": "1050,00 €",
+    "rawPrice": 1050,
+    "description": "",
+    "image": "/api/product-image?id=hisense-8&index=0",
+    "images": [
+      "/api/product-image?id=hisense-8&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=hisense-8&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 41
+  },
+  {
+    "id": "tcl-3",
+    "name": "TCL",
+    "category": "Novedades televisores",
+    "type": "TV QD-Mini LED 292,1 cm (115\") TCL 115C7K, 4K HDR Premium 3000, Smart TV con Google TV, control por voz, con soporte de pared incluido - Titanio",
+    "price": "6999,00 €",
+    "rawPrice": 6999,
+    "description": "",
+    "image": "/api/product-image?id=tcl-3&index=0",
+    "images": [
+      "/api/product-image?id=tcl-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=tcl-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 81
+  },
+  {
+    "id": "hisense-9",
+    "name": "Hisense ",
+    "category": "Novedades televisores",
+    "type": "TV RGB Mini LED 65\"(164 cm) Hisense 65UR9S UHD 4K Smart TV con IA - Aluminio / Gris carbón",
+    "price": "740,00 €",
+    "rawPrice": 740,
+    "description": "",
+    "image": "/api/product-image?id=hisense-9&index=0",
+    "images": [
+      "/api/product-image?id=hisense-9&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=hisense-9&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 19
+  },
+  {
+    "id": "hisense-10",
+    "name": "Hisense ",
+    "category": "Novedades televisores",
+    "type": "TV RGB Mini LED 253cm (100\") Hisense 100UXQ, UHD 4K, Smart TV con IA - Aluminio / Gris carbón",
+    "price": "3005,00 €",
+    "rawPrice": 3005,
+    "description": "",
+    "image": "/api/product-image?id=hisense-10&index=0",
+    "images": [
+      "/api/product-image?id=hisense-10&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=hisense-10&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 7
+  },
+  {
+    "id": "tcl-4",
+    "name": "TCL",
+    "category": "Novedades televisores",
+    "type": "TV RGB-MiniLED 292CM (115\") TCL 115RM9L, 4K HDR 9000 nits, Google TV, Dolby Vision IQ & Atmos, Audio by Bang & Olufsen, 144Hz - Acero oscuro",
+    "price": "9999,00 €",
+    "rawPrice": 9999,
+    "description": "",
+    "image": "/api/product-image?id=tcl-4&index=0",
+    "images": [
+      "/api/product-image?id=tcl-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=tcl-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 128
+  },
+  {
+    "id": "samsung-22",
+    "name": "Samsung ",
+    "category": "Novedades televisores",
+    "type": "TV Micro RGB 292cm (115\") Samsung MRE115MR95FXXC 4K AI Upscaling Pro con Inteligencia Artificial Smart TV - Negro",
+    "price": "14999,00 €",
+    "rawPrice": 14999,
+    "description": "",
+    "image": "/api/product-image?id=samsung-22&index=0",
+    "images": [
+      "/api/product-image?id=samsung-22&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=samsung-22&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "lg-20",
+    "name": "LG",
+    "category": "Novedades televisores",
+    "type": " TV Micro RGB evo 254 cm (100\") LG 100MRGB96B6 4K, Smart TV, AI, MRGB96 - Plata oscuro",
+    "price": "4999,00 €",
+    "rawPrice": 4999,
+    "description": "",
+    "image": "/api/product-image?id=lg-20&index=0",
+    "images": [
+      "/api/product-image?id=lg-20&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-20&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta-50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 31
+  },
+  {
+    "id": "lg-21",
+    "name": "LG",
+    "category": "Novedades televisores",
+    "type": "TV OLED evo 247 cm (97\") LG OLED97G64LW 4K, Smart TV, AI, G6, soporte pared incluido - Gris oscuro / Negro",
+    "price": "13999,00 €",
+    "rawPrice": 13999,
+    "description": "",
+    "image": "/api/product-image?id=lg-21&index=0",
+    "images": [
+      "/api/product-image?id=lg-21&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-21&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta -50%",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1482
+  },
+  {
+    "id": "lg-22",
+    "name": "LG",
+    "category": "Novedades televisores",
+    "type": "TV OLED evo AI M5 246cm (97\") LG OLED97M59LA, Smart TV 4K inalámbrico, soporte pared incluido - Negro",
+    "price": "15999,00 €",
+    "rawPrice": 15999,
+    "description": "",
+    "image": "/api/product-image?id=lg-22&index=0",
+    "images": [
+      "/api/product-image?id=lg-22&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=lg-22&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 157
+  },
+  {
+    "id": "tcl-5",
+    "name": "TCL",
+    "category": "Novedades televisores",
+    "type": "TV RGB-MiniLED 248cm (98\") TCL 98RM9L, 4K HDR 6000 nits, Google TV, Dolby Vision IQ & Atmos, Audio by Bang & Olufsen, 144Hz - Acero oscuro",
+    "price": "3999,00 €",
+    "rawPrice": 3999,
+    "description": "",
+    "image": "/api/product-image?id=tcl-5&index=0",
+    "images": [
+      "/api/product-image?id=tcl-5&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=tcl-5&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 61
   }
 ]
