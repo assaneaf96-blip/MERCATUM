@@ -24145,5 +24145,833 @@
     "contenance": "",
     "rating": 5,
     "reviewsCount": 61
+  },
+  {
+    "id": "canopia-8",
+    "name": "CANOPIA",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Iris 174,5x125 cm",
+    "price": "205,00 €",
+    "rawPrice": 205,
+    "description": "",
+    "image": "/api/product-image?id=canopia-8&index=0",
+    "images": [
+      "/api/product-image?id=canopia-8&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-8&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "canopy",
+    "name": "Canopy",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Canopy Amsterdam 670,5x139 cm",
+    "price": "999,00 €",
+    "rawPrice": 999,
+    "description": "",
+    "image": "/api/product-image?id=canopy&index=0",
+    "images": [
+      "/api/product-image?id=canopy&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopy&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 134
+  },
+  {
+    "id": "canopia-9",
+    "name": "CANOPIA ",
+    "category": "Toldos y pérgolas",
+    "type": "Veranda Aluminio San Remo 314 x 294 x 310 cm",
+    "price": "2225,00 €",
+    "rawPrice": 2225,
+    "description": "",
+    "image": "/api/product-image?id=canopia-9&index=0",
+    "images": [
+      "/api/product-image?id=canopia-9&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-9&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "canopia-10",
+    "name": "CANOPIA ",
+    "category": "Toldos y pérgolas",
+    "type": "Veranda Aluminio San Remo 435 x 380 x 310 cm",
+    "price": "3250,00 €",
+    "rawPrice": 3250,
+    "description": "",
+    "image": "/api/product-image?id=canopia-10&index=0",
+    "images": [
+      "/api/product-image?id=canopia-10&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-10&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "canopia-12",
+    "name": "CANOPIA",
+    "category": "Toldos y pérgolas",
+    "type": "Cochera Aluminio Arizona Breeze",
+    "price": "1700,00 €",
+    "rawPrice": 1700,
+    "description": "",
+    "image": "/api/product-image?id=canopia-12&index=0",
+    "images": [
+      "/api/product-image?id=canopia-12&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-12&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "serranova",
+    "name": "Serranova",
+    "category": "PELLETS DE MADERA",
+    "type": "Palet de 36 sacos de pellet Serranova 15Kg ENplus A1",
+    "price": "135,00 €",
+    "rawPrice": 135,
+    "description": "",
+    "image": "/api/product-image?id=serranova&index=0",
+    "images": [
+      "/api/product-image?id=serranova&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=serranova&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 341
+  },
+  {
+    "id": "serranova-2",
+    "name": " Serranova ",
+    "category": "PELLETS DE MADERA",
+    "type": "Palet de 72 sacos de pellet Serranova 15Kg ENplus A1",
+    "price": "205,00 €",
+    "rawPrice": 205,
+    "description": "",
+    "image": "/api/product-image?id=serranova-2&index=0",
+    "images": [
+      "/api/product-image?id=serranova-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=serranova-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 182
+  },
+  {
+    "id": "cochera-aluminio-atlas",
+    "name": "Cochera Aluminio Atlas",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "999,00 €",
+    "rawPrice": 999,
+    "description": "",
+    "image": "/api/product-image?id=cochera-aluminio-atlas&index=0",
+    "images": [
+      "/api/product-image?id=cochera-aluminio-atlas&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cochera-aluminio-atlas&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 16
+  },
+  {
+    "id": "canopia-13",
+    "name": "CANOPIA ",
+    "category": "Toldos y pérgolas",
+    "type": "Cochera Aluminio Alpine Altura Regulable 359x1290x352 cm",
+    "price": "4500,00 €",
+    "rawPrice": 4500,
+    "description": "",
+    "image": "/api/product-image?id=canopia-13&index=0",
+    "images": [
+      "/api/product-image?id=canopia-13&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-13&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "cenador-aluminio-dallas-425-x-363-cm",
+    "name": "Cenador Aluminio Dallas 425 x 363 cm",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "1499,00 €",
+    "rawPrice": 1499,
+    "description": "",
+    "image": "/api/product-image?id=cenador-aluminio-dallas-425-x-363-cm&index=0",
+    "images": [
+      "/api/product-image?id=cenador-aluminio-dallas-425-x-363-cm&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cenador-aluminio-dallas-425-x-363-cm&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 19
+  },
+  {
+    "id": "cenador-aluminio-dallas-611-x-363-cm",
+    "name": "Cenador Aluminio Dallas 611 x 363 cm",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "2499,00 €",
+    "rawPrice": 2499,
+    "description": "",
+    "image": "/api/product-image?id=cenador-aluminio-dallas-611-x-363-cm&index=0",
+    "images": [
+      "/api/product-image?id=cenador-aluminio-dallas-611-x-363-cm&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cenador-aluminio-dallas-611-x-363-cm&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 18
+  },
+  {
+    "id": "cenador-aluminio-palermo-295-x-295-cm",
+    "name": "Cenador Aluminio Palermo 295 x 295 cm",
+    "category": "Toldos y pérgolas",
+    "type": "Cenador Aluminio Palermo 295 x 295 cm",
+    "price": "705,00 €",
+    "rawPrice": 705,
+    "description": "",
+    "image": "/api/product-image?id=cenador-aluminio-palermo-295-x-295-cm&index=0",
+    "images": [
+      "/api/product-image?id=cenador-aluminio-palermo-295-x-295-cm&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cenador-aluminio-palermo-295-x-295-cm&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 112
+  },
+  {
+    "id": "cortinas-para-cenadores-martinique-493-x-360-y-milano-426-x-309-6-piezas",
+    "name": "Cortinas para Cenadores Martinique 493 x 360 y Milano 426 x 309 - 6 piezas",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "150,00 €",
+    "rawPrice": 150,
+    "description": "",
+    "image": "/api/product-image?id=cortinas-para-cenadores-martinique-493-x-360-y-milano-426-x-309-6-piezas&index=0",
+    "images": [
+      "/api/product-image?id=cortinas-para-cenadores-martinique-493-x-360-y-milano-426-x-309-6-piezas&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cortinas-para-cenadores-martinique-493-x-360-y-milano-426-x-309-6-piezas&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 178
+  },
+  {
+    "id": "cortinas-para-cenador-dallas-611-x-363-4-piezas",
+    "name": "Cortinas para Cenador Dallas 611 x 363 - 4 piezas",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "205,00 €",
+    "rawPrice": 205,
+    "description": "",
+    "image": "/api/product-image?id=cortinas-para-cenador-dallas-611-x-363-4-piezas&index=0",
+    "images": [
+      "/api/product-image?id=cortinas-para-cenador-dallas-611-x-363-4-piezas&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cortinas-para-cenador-dallas-611-x-363-4-piezas&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 17
+  },
+  {
+    "id": "canopia-2",
+    "name": "CANOPIA",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Aquila 302x91,5 cm",
+    "price": "299,00 €",
+    "rawPrice": 299,
+    "description": "",
+    "image": "/api/product-image?id=canopia-2&index=0",
+    "images": [
+      "/api/product-image?id=canopia-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 491
+  },
+  {
+    "id": "mosquitera-para-cenador-dallas-611-x-363-4-piezas",
+    "name": "Mosquitera para Cenador Dallas 611 x 363 - 4 piezas",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "165,00 €",
+    "rawPrice": 165,
+    "description": "",
+    "image": "/api/product-image?id=mosquitera-para-cenador-dallas-611-x-363-4-piezas&index=0",
+    "images": [
+      "/api/product-image?id=mosquitera-para-cenador-dallas-611-x-363-4-piezas&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=mosquitera-para-cenador-dallas-611-x-363-4-piezas&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 123
+  },
+  {
+    "id": "pergola-biohort-3x3-gris-cuarzo-metalico-con-equipamiento-basico",
+    "name": "Pérgola Biohort 3x3 Gris cuarzo metálico con equipamiento básico",
+    "category": "Toldos y pérgolas",
+    "type": "Protección solar y mobiliario de exterior",
+    "price": "2005,00 €",
+    "rawPrice": 2005,
+    "description": "",
+    "image": "/api/product-image?id=pergola-biohort-3x3-gris-cuarzo-metalico-con-equipamiento-basico&index=0",
+    "images": [
+      "/api/product-image?id=pergola-biohort-3x3-gris-cuarzo-metalico-con-equipamiento-basico&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-biohort-3x3-gris-cuarzo-metalico-con-equipamiento-basico&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 134
+  },
+  {
+    "id": "cenador-aluminio-cuadrado-cerrado-ledro-295-x-295-cm",
+    "name": "Cenador Aluminio Cuadrado Cerrado Ledro 295 x 295 cm",
+    "category": "Toldos y pérgolas",
+    "type": "Cenador Aluminio Cuadrado Cerrado Ledro 295 x 295 cm",
+    "price": "2050,00 €",
+    "rawPrice": 2050,
+    "description": "",
+    "image": "/api/product-image?id=cenador-aluminio-cuadrado-cerrado-ledro-295-x-295-cm&index=0",
+    "images": [
+      "/api/product-image?id=cenador-aluminio-cuadrado-cerrado-ledro-295-x-295-cm&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cenador-aluminio-cuadrado-cerrado-ledro-295-x-295-cm&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 13
+  },
+  {
+    "id": "cenador-aluminio-rectangular-cerrado-ledro-430-x-295-cm",
+    "name": "Cenador Aluminio Rectangular Cerrado Ledro 430 x 295 cm",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "2999,00 €",
+    "rawPrice": 2999,
+    "description": "",
+    "image": "/api/product-image?id=cenador-aluminio-rectangular-cerrado-ledro-430-x-295-cm&index=0",
+    "images": [
+      "/api/product-image?id=cenador-aluminio-rectangular-cerrado-ledro-430-x-295-cm&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cenador-aluminio-rectangular-cerrado-ledro-430-x-295-cm&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "pergola-biohort-3x3-blanco-con-equipamiento-basico",
+    "name": "Pergola Biohort 3x3 Blanco con equipamiento básico",
+    "category": "Toldos y pérgolas",
+    "type": "Protección solar y mobiliario de exterior",
+    "price": "2005,00 €",
+    "rawPrice": 2005,
+    "description": "",
+    "image": "/api/product-image?id=pergola-biohort-3x3-blanco-con-equipamiento-basico&index=0",
+    "images": [
+      "/api/product-image?id=pergola-biohort-3x3-blanco-con-equipamiento-basico&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-biohort-3x3-blanco-con-equipamiento-basico&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 31
+  },
+  {
+    "id": "pergola-biohort-3x3-gris-oscuro-metalico-con-equipamiento-basico",
+    "name": "Pérgola Biohort 3x3 Gris oscuro metálico con equipamiento básico",
+    "category": "Toldos y pérgolas",
+    "type": "Protección solar y mobiliario de exterior",
+    "price": "2005,00 €",
+    "rawPrice": 2005,
+    "description": "",
+    "image": "/api/product-image?id=pergola-biohort-3x3-gris-oscuro-metalico-con-equipamiento-basico&index=0",
+    "images": [
+      "/api/product-image?id=pergola-biohort-3x3-gris-oscuro-metalico-con-equipamiento-basico&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-biohort-3x3-gris-oscuro-metalico-con-equipamiento-basico&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 81
+  },
+  {
+    "id": "pergola-biohort-4x3-gris-cuarzo-metalico-con-equipamiento-basico",
+    "name": "Pérgola Biohort 4x3 Gris cuarzo metálico con equipamiento básico",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "2550,00 €",
+    "rawPrice": 2550,
+    "description": "",
+    "image": "/api/product-image?id=pergola-biohort-4x3-gris-cuarzo-metalico-con-equipamiento-basico&index=0",
+    "images": [
+      "/api/product-image?id=pergola-biohort-4x3-gris-cuarzo-metalico-con-equipamiento-basico&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-biohort-4x3-gris-cuarzo-metalico-con-equipamiento-basico&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "caseta-machihembrada-de-madera-natural-paolo",
+    "name": "Caseta machihembrada de madera natural Paolo",
+    "category": "Jardín & Exterior",
+    "type": "",
+    "price": "1090,00 €",
+    "rawPrice": 1090,
+    "description": "",
+    "image": "/api/product-image?id=caseta-machihembrada-de-madera-natural-paolo&index=0",
+    "images": [
+      "/api/product-image?id=caseta-machihembrada-de-madera-natural-paolo&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=caseta-machihembrada-de-madera-natural-paolo&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 157
+  },
+  {
+    "id": "pergola-biohort-4x3-blanco-con-equipamiento-basico",
+    "name": "Pérgola Biohort 4x3 Blanco con equipamiento básico",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "2250,00 €",
+    "rawPrice": 2250,
+    "description": "",
+    "image": "/api/product-image?id=pergola-biohort-4x3-blanco-con-equipamiento-basico&index=0",
+    "images": [
+      "/api/product-image?id=pergola-biohort-4x3-blanco-con-equipamiento-basico&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-biohort-4x3-blanco-con-equipamiento-basico&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 19
+  },
+  {
+    "id": "keter",
+    "name": "Keter ",
+    "category": "Jardín & Exterior",
+    "type": "Caseta Signature 7 X 7 Walnut",
+    "price": "799,00 €",
+    "rawPrice": 799,
+    "description": "",
+    "image": "/api/product-image?id=keter&index=0",
+    "images": [
+      "/api/product-image?id=keter&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=keter&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "pergola-biohort-4x3-5-blanco-con-equipamiento-basico",
+    "name": "Pérgola Biohort 4x3,5 Blanco con equipamiento básico",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "3000,00 €",
+    "rawPrice": 3000,
+    "description": "",
+    "image": "/api/product-image?id=pergola-biohort-4x3-5-blanco-con-equipamiento-basico&index=0",
+    "images": [
+      "/api/product-image?id=pergola-biohort-4x3-5-blanco-con-equipamiento-basico&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-biohort-4x3-5-blanco-con-equipamiento-basico&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 187
+  },
+  {
+    "id": "keter-2",
+    "name": "Keter",
+    "category": "Jardín & Exterior",
+    "type": "Caseta Signature 7511/1175 Walnut keter",
+    "price": "1199,00 €",
+    "rawPrice": 1199,
+    "description": "",
+    "image": "/api/product-image?id=keter-2&index=0",
+    "images": [
+      "/api/product-image?id=keter-2&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=keter-2&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 11
+  },
+  {
+    "id": "pergola-adosada-aluminio-stockholm-gris-oscuro-341-x-370-cm",
+    "name": "Pérgola Adosada Aluminio Stockholm - Gris oscuro 341 x 370 cm",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "1999,00 €",
+    "rawPrice": 1999,
+    "description": "",
+    "image": "/api/product-image?id=pergola-adosada-aluminio-stockholm-gris-oscuro-341-x-370-cm&index=0",
+    "images": [
+      "/api/product-image?id=pergola-adosada-aluminio-stockholm-gris-oscuro-341-x-370-cm&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=pergola-adosada-aluminio-stockholm-gris-oscuro-341-x-370-cm&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 18
+  },
+  {
+    "id": "beatbot",
+    "name": "Beatbot",
+    "category": "LIMPIADORES DE PISCINAS",
+    "type": "Robot limpiafondos Sora P3",
+    "price": "400,00 €",
+    "rawPrice": 400,
+    "description": "",
+    "image": "/api/product-image?id=beatbot&index=0",
+    "images": [
+      "/api/product-image?id=beatbot&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=beatbot&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Nuevo",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 1
+  },
+  {
+    "id": "canopia-4",
+    "name": "CANOPIA",
+    "category": "Toldos y pérgolas",
+    "type": "Pérgola Adosada Aluminio Olympia - Blanco 295 x 307 cm",
+    "price": "700,00 €",
+    "rawPrice": 700,
+    "description": "",
+    "image": "/api/product-image?id=canopia-4&index=0",
+    "images": [
+      "/api/product-image?id=canopia-4&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-4&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 61
+  },
+  {
+    "id": "canopia-6",
+    "name": "CANOPIA",
+    "category": "Toldos y pérgolas",
+    "type": "Pérgola Adosada Aluminio Capri - Gris oscuro 299 x 484 cm",
+    "price": "650,00 €",
+    "rawPrice": 650,
+    "description": "",
+    "image": "/api/product-image?id=canopia-6&index=0",
+    "images": [
+      "/api/product-image?id=canopia-6&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-6&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 41
+  },
+  {
+    "id": "canopia-7",
+    "name": "CANOPIA ",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Bordeaux 223,5x139 cm",
+    "price": "304,00 €",
+    "rawPrice": 304,
+    "description": "",
+    "image": "/api/product-image?id=canopia-7&index=0",
+    "images": [
+      "/api/product-image?id=canopia-7&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-7&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
+  },
+  {
+    "id": "canopia-3",
+    "name": "CANOPIA",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Canopy Sophia 215x95 cm",
+    "price": "305,00 €",
+    "rawPrice": 305,
+    "description": "",
+    "image": "/api/product-image?id=canopia-3&index=0",
+    "images": [
+      "/api/product-image?id=canopia-3&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-3&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 123
+  },
+  {
+    "id": "canopia-5",
+    "name": "CANOPIA ",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Aquila 453,5x91,5 cm",
+    "price": "415,00 €",
+    "rawPrice": 415,
+    "description": "",
+    "image": "/api/product-image?id=canopia-5&index=0",
+    "images": [
+      "/api/product-image?id=canopia-5&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-5&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 112
+  },
+  {
+    "id": "canopia-11",
+    "name": "CANOPIA ",
+    "category": "Toldos y pérgolas",
+    "type": "Marquesina para Puerta Lily XL 473x88 cm",
+    "price": "600,00 €",
+    "rawPrice": 600,
+    "description": "",
+    "image": "/api/product-image?id=canopia-11&index=0",
+    "images": [
+      "/api/product-image?id=canopia-11&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=canopia-11&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 154
+  },
+  {
+    "id": "cochera-aluminio-arizona-breeze-x2-2-posibilidades-de-montaje",
+    "name": "Cochera Aluminio Arizona Breeze x2 - 2 Posibilidades de montaje",
+    "category": "Toldos y pérgolas",
+    "type": "",
+    "price": "3499,00 €",
+    "rawPrice": 3499,
+    "description": "",
+    "image": "/api/product-image?id=cochera-aluminio-arizona-breeze-x2-2-posibilidades-de-montaje&index=0",
+    "images": [
+      "/api/product-image?id=cochera-aluminio-arizona-breeze-x2-2-posibilidades-de-montaje&index=0"
+    ],
+    "media": [
+      {
+        "url": "/api/product-image?id=cochera-aluminio-arizona-breeze-x2-2-posibilidades-de-montaje&index=0",
+        "type": "image"
+      }
+    ],
+    "tag": "Oferta ",
+    "contenance": "",
+    "rating": 5,
+    "reviewsCount": 12
   }
 ]
