@@ -365,53 +365,14 @@ export function saveSiteSettings(settings: SiteSettings): void {
 // TABLEAU DE VENTES & COMMANDES
 // ─────────────────────────────────────────────
 
-const DEFAULT_ORDERS: Order[] = [
-  {
-    id: 'ML-849201',
-    customerName: 'Éléonore de Montmirail',
-    customerEmail: 'eleonore.montmirail@gmail.com',
-    customerPhone: '+33 6 12 34 56 78',
-    customerAddress: '14 rue de Rivoli, 75004 Paris',
-    productId: 'creme-supreme-anti-age',
-    productName: 'Crème Suprême Jeunesse Absolue',
-    totalPrice: 125.00,
-    currency: 'EUR',
-    paymentMethod: 'Virement Bancaire',
-    status: 'Paiement reçu',
-    createdAt: new Date(Date.now() - 3600 * 1000 * 4).toISOString(),
-  },
-  {
-    id: 'ML-932145',
-    customerName: 'Camille Laurent',
-    customerEmail: 'camille.laurent@outlook.fr',
-    customerPhone: '+33 7 89 01 23 45',
-    customerAddress: '8 place Bellecour, 69002 Lyon',
-    productId: 'idole-now-lancome',
-    productName: 'Idôle Now — Lancôme Paris',
-    totalPrice: 98.00,
-    currency: 'EUR',
-    paymentMethod: 'Virement Bancaire',
-    status: 'En attente de virement',
-    createdAt: new Date(Date.now() - 3600 * 1000 * 12).toISOString(),
-  },
-  {
-    id: 'ML-715309',
-    customerName: 'Alexandre Beaulieu',
-    customerEmail: 'a.beaulieu@free.fr',
-    customerPhone: '+33 6 98 76 54 32',
-    customerAddress: '27 boulevard de la Croisette, 06400 Cannes',
-    productId: 'serum-eclat-botanique',
-    productName: 'Sérum Infusion Régénérant Nuit',
-    totalPrice: 95.00,
-    currency: 'EUR',
-    paymentMethod: 'Virement Bancaire',
-    status: 'Expédiée',
-    createdAt: new Date(Date.now() - 3600 * 1000 * 28).toISOString(),
-  }
-]
+const DEFAULT_ORDERS: Order[] = []
+
+const LEGACY_DEMO_ORDER_IDS = new Set(['ML-849201', 'ML-932145', 'ML-715309'])
 
 export function getOrders(): Order[] {
-  return safeRead<Order[]>(STORAGE_KEYS.ORDERS, DEFAULT_ORDERS)
+  const saved = safeRead<Order[]>(STORAGE_KEYS.ORDERS, DEFAULT_ORDERS)
+  if (!Array.isArray(saved)) return []
+  return saved.filter((o) => o && !LEGACY_DEMO_ORDER_IDS.has(o.id))
 }
 
 export function saveOrder(order: Order): void {
