@@ -6311,26 +6311,31 @@
     "type": "Estufa de pellets air slim astral 12,2 kw negro sannover",
     "price": "399,00 €",
     "raw_price": 699,
-    "image": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg.jpg",
+    "image": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-1.webp",
     "tag": "PRECIO EXCEPCIONAL",
     "rating": 5,
     "reviews_count": 1,
     "images": [
-      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg.jpg",
-      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg_2.webp",
-      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg_3.jpg"
+      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-1.webp",
+      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-2.webp",
+      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-3.webp",
+      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-4.webp"
     ],
     "media": [
       {
-        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg.jpg",
+        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-1.webp",
         "type": "image"
       },
       {
-        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg_2.webp",
+        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-2.webp",
         "type": "image"
       },
       {
-        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg_3.jpg",
+        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-3.webp",
+        "type": "image"
+      },
+      {
+        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg-v2-4.webp",
         "type": "image"
       }
     ],
