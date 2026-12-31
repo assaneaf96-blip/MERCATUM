@@ -6311,12 +6311,19 @@
     "type": "Estufa de pellets air slim astral 12,2 kw negro sannover",
     "price": "399,00 €",
     "raw_price": 699,
-    "image": "/api/product-image?id=estufa-de-pellets-air-slim-astral-12-2-kw-negro-sannover&index=0",
+    "image": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg.jpg",
     "tag": "PRECIO EXCEPCIONAL",
     "rating": 5,
     "reviews_count": 1,
-    "images": [],
-    "media": [],
+    "images": [
+      "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg.jpg"
+    ],
+    "media": [
+      {
+        "url": "/uploads/estufa-de-pellets-air-slim-astral-12-2-kw-neg.jpg",
+        "type": "image"
+      }
+    ],
     "rawPrice": 399
   },
   {
