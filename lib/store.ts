@@ -97,7 +97,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
   bizumPhone: '631 974 038',
   bizumHolder: 'MARIA LLANOS GALLEGO MEDINA',
   facebookPixelId: '1629592038644959',
-  tiktokPixelId: '',
+  tiktokPixelId: 'DCRRMI3C77UFETKD7LEG',
   googleTagId: '',
   pinterestTagId: '',
   customPixelScript: '',
