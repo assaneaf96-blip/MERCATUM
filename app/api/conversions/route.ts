@@ -120,6 +120,86 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    // 2. TikTok Events API (server-side)
+    const tiktokPixelId = process.env.TIKTOK_PIXEL_ID || process.env.NEXT_PUBLIC_TIKTOK_PIXEL_ID || 'DCRRMI3C77UFETKD7LEG'
+    const tiktokAccessToken = process.env.TIKTOK_ACCESS_TOKEN || ''
+    const tiktokTestCode = body.tiktokTestEventCode || process.env.TIKTOK_TEST_EVENT_CODE || ''
+    const tiktokEventMap: Record<string, string> = {
+      PageView: 'PageView',
+      ViewContent: 'ViewContent',
+      AddToCart: 'AddToCart',
+      InitiateCheckout: 'InitiateCheckout',
+      Purchase: 'CompletePayment',
+      CompletePayment: 'CompletePayment',
+    }
+    const tiktokEventName = tiktokEventMap[eventName] || eventName
+
+    let tiktokResult: any = null
+    let tiktokSent = false
+
+    if (tiktokAccessToken && tiktokPixelId) {
+      try {
+        const ttp = (userData?.ttp || req.cookies.get('_ttp')?.value || '').trim()
+        const ttclid = (userData?.ttclid || req.cookies.get('ttclid')?.value || '').trim()
+        const ttUser: Record<string, any> = {}
+        if (clientIpAddress) ttUser.ip = clientIpAddress
+        if (clientUserAgent) ttUser.user_agent = clientUserAgent
+        if (ttp) ttUser.ttp = ttp
+        if (ttclid) ttUser.ttclid = ttclid
+        if (userData.email) ttUser.email = hashSha256(userData.email)
+        if (userData.phone) ttUser.phone = hashPhone(userData.phone)
+
+        const ttPayload: Record<string, any> = {
+          event_source: 'web',
+          event_source_id: tiktokPixelId,
+          data: [
+            {
+              event: tiktokEventName,
+              event_time: eventPayload.event_time,
+              event_id: eventPayload.event_id,
+              user: ttUser,
+              page: {
+                url: eventPayload.event_source_url,
+              },
+              properties: {
+                currency: customData.currency || 'EUR',
+                value: Number(customData.value || 0),
+                ...(customData.order_id ? { order_id: String(customData.order_id) } : {}),
+                ...(customData.content_ids
+                  ? {
+                      contents: (Array.isArray(customData.content_ids)
+                        ? customData.content_ids
+                        : [customData.content_ids]
+                      ).map((id: string) => ({
+                        content_id: String(id),
+                        content_type: customData.content_type || 'product',
+                        ...(customData.content_name ? { content_name: customData.content_name } : {}),
+                      })),
+                    }
+                  : {}),
+              },
+            },
+          ],
+        }
+        if (tiktokTestCode) {
+          ttPayload.test_event_code = tiktokTestCode
+        }
+
+        const ttRes = await fetch('https://business-api.tiktok.com/open_api/v1.3/event/track/', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Access-Token': tiktokAccessToken,
+          },
+          body: JSON.stringify(ttPayload),
+        })
+        tiktokResult = await ttRes.json()
+        tiktokSent = ttRes.ok && tiktokResult?.code === 0
+      } catch (err: any) {
+        console.warn('TikTok Events API fetch error:', err.message)
+      }
+    }
+
     const res = NextResponse.json({
       success: true,
       eventName,
@@ -127,6 +207,9 @@ export async function POST(req: NextRequest) {
       capiConfigured: Boolean(accessToken),
       capiSent,
       metaResponse: metaResult,
+      tiktokConfigured: Boolean(tiktokAccessToken),
+      tiktokSent,
+      tiktokResponse: tiktokResult,
     })
 
     // Définir des cookies HTTP 1st-party pour pérenniser fbc et fbp contre les blocages Safari ITP
